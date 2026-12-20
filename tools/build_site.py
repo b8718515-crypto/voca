@@ -62,9 +62,9 @@ for day, items in sorted(days.items()):
     next_a = f'<a href="../{day+1}/">{day+1}회차 ▶</a>' if day < N else '<span></span>'
     data = {"title": f"{BOOK_NAME} {day}회차", "duration": cues["duration"],
             "cues": cues["cues"]}
-    page = HEAD.format(title=f"{BOOK_NAME} {day}회차 발음 듣기 · {ACADEMY}", root="../../../") + f"""
+    page = HEAD.format(title=f"{BOOK_NAME} {day}회차 발음 듣기 · {ACADEMY}", root="../../") + f"""
 <header class="top">
-  <img class="logo" src="../../../assets/logo.png" alt="{ACADEMY}">
+  <img class="logo" src="../../assets/logo.png" alt="{ACADEMY}">
   <div class="book">{BOOK_NAME}</div>
   <h1><b>{day}회차</b> 원어민 발음 듣기</h1>
   <p class="meta">{len(items)}단어 · 약 {minutes}분 · 단어마다 2번씩</p>
@@ -88,7 +88,7 @@ for day, items in sorted(days.items()):
 <audio id="all" src="all.mp3" preload="metadata"></audio>
 <audio id="one" preload="none"></audio>
 <script>window.DATA = {json.dumps(data, ensure_ascii=False)};</script>
-<script src="../../../assets/app.js"></script>
+<script src="../../assets/app.js"></script>
 </body>
 </html>
 """
