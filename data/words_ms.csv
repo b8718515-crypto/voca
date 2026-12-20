@@ -1,0 +1,601 @@
+﻿회차,번호,뜻,영어,발음
+1,1,~하게 보이다 (s),seem,씨임
+1,2,겉보기에,seemingly,씨밍리
+1,3,다양한 (v),various,베어리어스
+1,4,다양한 (a),a variety of,어 버라이어티 어브
+1,5,다르다 (v),vary,베어리
+1,6,"품종, 다양성",variety,버라이어티
+1,7,~라기 보다는,rather than,래더 댄
+1,8,"꽤, 상당히 (r)",rather,래더
+1,9,~하는 경향이 있다,tend to,텐드 투
+1,10,경향,tendency,텐던시
+1,11,"확실한, 어떤",certain,설튼
+1,12,확실히 (c),certainly,설튼리
+1,13,확실함 (c),certainty,설턴티
+1,14,"요구하다, 필요하다 (r)",require,리콰이어
+1,15,"필요조건, 자격",requirement,리콰이어먼트
+1,16,"끝마치다, 완전한 (c)",complete,컴플리트
+1,17,완료 (c),completion,컴플리션
+1,18,완전히 (c),completely,컴플리틀리
+1,19,"유기농의, 유기체의",organic,올개닉
+1,20,유기체(생물체),organism,올거니즘
+1,21,조직하다 (o),organize,올거나이즈
+1,22,"조직, 단체",organization,올거니제이션
+1,23,"성격, 등장인물",character,캐릭터
+1,24,특징 (c),characteristic,캐릭터리스틱
+1,25,특징짓다,characterize,캐릭터라이즈
+1,26,"측정하다, 척도, 조치",measure,메저
+1,27,측정,measurement,메저먼트
+1,28,특정한 (p),particular,파티큘러
+1,29,특히 (p),particularly,파티큘러리
+1,30,만족시키다 (s),satisfy,새티스파이
+1,31,만족 (s),satisfaction,새티스팩션
+1,32,반대하다 (o),oppose,어포우즈
+1,33,"반대의, 맞은편의",opposite,아퍼짓
+1,34,"경쟁자, 반대자",opponent,어포우넌트
+1,35,결과 (c),consequence,칸시퀀스
+1,36,그 결과 (c),consequently,칸시퀀틀리
+1,37,비어 있는 (v),vacant,베이컨트
+1,38,"공석, 빈자리",vacancy,베이컨시
+1,39,완화시키다 (r),relieve,릴리브
+1,40,안도하는,relieved,릴리브드
+1,41,"안심, 안도",relief,릴리프
+1,42,효율성,efficiency,이피션시
+1,43,효율적인,efficient,이피션트
+1,44,비효율적인,inefficient,이니피션트
+1,45,읽고 쓸 줄 아는,literate,리터럿
+1,46,문맹의,illiterate,일리터럿
+1,47,문해력,literacy,리터러시
+1,48,깊은 인상을 주다,impress,임프레스
+1,49,인상적인 (i),impressive,임프레시브
+1,50,"인상, 감명 (i)",impression,임프레션
+2,1,~에 관계없이 (r),regardless of,리가들리스 어브
+2,2,~에 관하여 (r),regarding,리가딩
+2,3,대표하다 (r),represent,레프리젠트
+2,4,대표자 (r),representative,레프리젠터티브
+2,5,연관짓다 (a),associate,어쏘우시에이트
+2,6,"연관, 협회 (뜻2개)",association,어쏘시에이션
+2,7,다양성 (d),diversity,다이버서티
+2,8,다양한 (d),diverse,다이버스
+2,9,익숙한 (f),familiar,퍼밀리어
+2,10,익숙함 (f),familiarity,퍼밀리애러티
+2,11,위협하다 (t),threaten,쓰레튼
+2,12,위협 (t),threat,쓰렛
+2,13,결론 (c),conclusion,컨클루전
+2,14,결론짓다 (c),conclude,컨클루드
+2,15,"분리하다, 별도의",separate,v. 세퍼레이트 a. 세퍼럿
+2,16,분리 (s),separation,세퍼레이션
+2,17,유전자,gene,진
+2,18,유전적인,genetic,저네틱
+2,19,끊임없는 (c),constant,칸스턴트
+2,20,끊임없이 (c),constantly,칸스턴틀리
+2,21,서식하다,inhabit,인해빗
+2,22,서식지,habitat,해비탯
+2,23,우울하게하다 (d),depress,디프레스
+2,24,우울증,depression,디프레션
+2,25,우울한,depressed,디프레스트
+2,26,인식하다 (p),perceive,퍼시브
+2,27,인식 (p),perception,퍼셉션
+2,28,단순한 (m),mere,미어
+2,29,단지 (m),merely,미얼리
+2,30,불안해하는 (a),anxious,앵셔스
+2,31,불안 (a),anxiety,앵자이어티
+2,32,빈번한 (f),frequent,프리퀀트
+2,33,빈번하게 (f),frequently,프리퀀틀리
+2,34,지배하다 (d),dominate,다미네이트
+2,35,지배적인 (d),dominant,다미넌트
+2,36,"촉구하다, 충동",urge,얼지
+2,37,긴급한 (u),urgent,얼전트
+2,38,억누르다 (s),suppress,써프레스
+2,39,억압 (s),suppression,써프레션
+2,40,"~에 속하다, ~의 것이다",belong to,빌롱 투
+2,41,"소지품, 소유물 (b)",belongings,빌롱잉즈
+2,42,소유하다 (p),possess,퍼제스
+2,43,"소유, 소지품 (p)",possession,퍼제션
+2,44,"(일을) 맡기다, 할당하다 (a)",assign,어싸인
+2,45,"과제, 임무 (a)",assignment,어싸인먼트
+2,46,해석하다,interpret,인터프릿
+2,47,해석,interpretation,인터프리테이션
+2,48,영양소,nutrient,뉴트리언트
+2,49,영양분이 많은,nutritious,뉴트리셔스
+2,50,영양실조,malnutrition,맬뉴트리션
+3,1,찬성/승인하다 (a),approve,어프루브
+3,2,"찬성, 승인",approval,어프루벌
+3,3,"많은, 다수의 (m)",multiple,멀티플
+3,4,곱하다 (m),multiply,멀티플라이
+3,5,겁먹게 하다 (f),frighten,프라이튼
+3,6,겁먹은 (f),frightened,프라이튼드
+3,7,묘사하다 (p),portray,포트레이
+3,8,초상화,portrait,포트릿
+3,9,위반하다 (v),violate,바이얼레이트
+3,10,"위반, 침해",violation,바이얼레이션
+3,11,폭력 (v),violence,바이얼런스
+3,12,폭력적인 (v),violent,바이얼런트
+3,13,알고 있는 (a),aware,어웨어
+3,14,~을 알고 있다 (be a),be aware of,비 어웨어 어브
+3,15,강조하다 (e),emphasize,엠퍼사이즈
+3,16,강조 (e),emphasis,엠퍼시스
+3,17,죄책감,guilt,길트
+3,18,죄책감이 드는,guilty,길티
+3,19,비만,obesity,오비서티
+3,20,비만인 (ob),obese,오비스
+3,21,"과체중의, 비만의 (ov)",overweight,오버웨이트
+3,22,당황스럽게 하다 (e),embarrass,임배러스
+3,23,"당황한, 창피한, 민망한",embarrassed,임배러스트
+3,24,저항하다 (r),resist,리지스트
+3,25,~에 대한 저항 (2단어),resistance to,리지스턴스 투
+3,26,"연장하다, *시간/길이",extend,익스텐드
+3,27,"연장, 확장 (ext)",extension,익스텐션
+3,28,광범위한 (ext),extensive,익스텐시브
+3,29,확대/확장/팽창하다 *공간/크기,expand,익스팬드
+3,30,"확대, 확장, 팽창 (exp)",expansion,익스팬션
+3,31,"광활한, 팽창하는 (exp)",expansive,익스팬시브
+3,32,유혹하다 (t),tempt,템프트
+3,33,유혹 (t),temptation,템테이션
+3,34,지능,intelligence,인텔리전스
+3,35,지적인 (i),intellectual,인털렉추얼
+3,36,침입/침략하다 (i),invade,인베이드
+3,37,"침입, 침략",invasion,인베이전
+3,38,감염 시키다,infect,인펙트
+3,39,"감염, 전염 (i)",infection,인펙션
+3,40,전염성의 (i),infectious,인펙셔스
+3,41,오염시키다 (c),contaminate,컨태머네이트
+3,42,오염 (c),contamination,컨태머네이션
+3,43,손상시키다 (i),impair,임페어
+3,44,손상된 (i),impaired,임페어드
+3,45,"빼앗다, 박탈하다",deprive,디프라이브
+3,46,박탈,deprivation,데프러베이션
+3,47,"궁핍한, 불우한",deprived,디프라이브드
+3,48,"안정적인, 마구간",stable,스테이블
+3,49,"안정, 안정성 (s)",stability,스터빌러티
+3,50,안정시키다 (s),stabilize,스테이블라이즈
+4,1,물리학,physics,피직스
+4,2,내과의사,physician,피지션
+4,3,물리학자,physicist,피지시스트
+4,4,경제,economy,이카너미
+4,5,경제의 (경제와 관련된),economic,이커나믹
+4,6,"경제적인, 절약하는",economical,이커나미컬
+4,7,상상하다,imagine,이매진
+4,8,"상상력, 상상",imagination,이매지네이션
+4,9,"가상의, 상상의",imaginary,이매지네리
+4,10,상상력이 풍부한,imaginative,이매지너티브
+4,11,v.삼키다 n.제비(새),swallow,스왈로우
+4,12,얕은 (s),shallow,섈로우
+4,13,심리학,psychology,사이칼러지
+4,14,심리학자,psychologist,사이칼러지스트
+4,15,"원리, 원칙 (p)",principle,프린서플
+4,16,"주요한, 교장 선생님",principal,프린서플
+4,17,지역 (r),region,리전
+4,18,종교 (r),religion,릴리전
+4,19,"방식, 태도",manner,매너
+4,20,"예절, 매너",manners,매너즈
+4,21,"의미하다, 못된",mean,민
+4,22,"수단, 방법 (m)",means,민즈
+4,23,원자 (a),atom,애텀
+4,24,입자 (p),particle,파티클
+4,25,분자 (물질의 기본단위),molecule,말러큘
+4,26,지위 (s),status,스태터스
+4,27,"동상, 조각상 (s)",statue,스태추
+4,28,(사람의) 키 (s),stature,스태처
+4,29,"법률, 법규 (s)",statute,스태추트
+4,30,"국가, 상태, 진술하다 (뜻3개)",state,스테이트
+4,31,물질 (s),substance,섭스턴스
+4,32,상당한 (s),substantial,섭스탠셜
+4,33,생물학적인,biological,바이얼라지컬
+4,34,"전기, 일대기 (타인이 써줌)",biography,바이아그러피
+4,35,자서전,autobiography,오토바이아그러피
+4,36,사춘기,puberty,퓨버티
+4,37,"치명적인, 죽음을 초래하는",fatal,페이털
+4,38,"썩은, 부패한",rotten,라튼
+4,39,신진대사,metabolism,머태벌리즘
+4,40,섭취량,intake,인테이크
+4,41,"기근, 굶주림",famine,패민
+4,42,쓰레기 매립지,landfill,랜드필
+4,43,매료된,fascinated,패서네이티드
+4,44,"기민한, 정신이 초롱초롱한",alert,얼러트
+4,45,"보증서, 증명, 보증, 인증",certification,설티피케이션
+4,46,"폐지하다, 없애다 (a)",abolish,어발리쉬
+4,47,(지구의) 반구,hemisphere,헤미스피어
+4,48,반도의 (삼면이 바다),peninsular,퍼닌설러
+4,49,"발굴하다, 파내다 (e)",excavate,엑스커베이트
+4,50,가축,livestock,라이브스탁
+5,1,타고난 (h),hardwired,하드와이어드
+5,2,타고난 (i-e),innate,이네이트
+5,3,타고난 (i-t),inherent,인히어런트
+5,4,타고난 (i-n),inborn,인본
+5,5,타고난 (n),natural,내처럴
+5,6,(지나다니는) 길 (p),path,패쓰
+5,7,"길, 통로 (a)",aisle,아일
+5,8,악화되다 (w),worsen,워슨
+5,9,악화되다 (d),deteriorate,디티리어레이트
+5,10,향상시키다 (i),improve,임프루브
+5,11,향상시키다 (en),enhance,인핸스
+5,12,향상시키다 (el),elevate,엘러베이트
+5,13,"향상시키다, 강화하다 (s)",strengthen,스트렝쓴
+5,14,평판,reputation,레퓨테이션
+5,15,악명높은,notorious,노토리어스
+5,16,"명성있는, 유명한",renowned,리나운드
+5,17,알려지지 않은,unknown,언노운
+5,18,"중요한, 중대한 (c)",crucial,크루셜
+5,19,"중요한, 필수적인 (v)",vital,바이털
+5,20,"중요한, 필수적인 (e)",essential,이센셜
+5,21,"필수적인, 없어서는 안될 (i)",indispensable,인디스펜서블
+5,22,"독특한, 유일한 (u)",unique,유니크
+5,23,"독특한, 특이한 (u)",unusual,언유주얼
+5,24,설득하다 (p),persuade,퍼스웨이드
+5,25,설득하다 (c),convince,컨빈스
+5,26,"부서지기 쉬운, 섬세한 (d)",delicate,델러킷
+5,27,"부서지기 쉬운, 섬세한 (f)",fragile,프래절
+5,28,"편견, 편향된 (b)",bias,바이어스
+5,29,편견 (p),prejudice,프레저디스
+5,30,편견 (s),stereotype,스테리어타입
+5,31,모방하다 (i),imitate,이미테이트
+5,32,모방 (i),imitation,이미테이션
+5,33,모방하다 (e),emulate,에뮬레이트
+5,34,정확한 (ac),accurate,애큐럿
+5,35,정확성 (a),accuracy,애큐러시
+5,36,부정확한 (i),inaccurate,이내큐럿
+5,37,정확한 (e),exact,이그잭트
+5,38,정확한 (p),precise,프리사이스
+5,39,정확함 (p),precision,프리시전
+5,40,전략 (s),strategy,스트래터지
+5,41,전략적인 (s),strategic,스트러티직
+5,42,전략적인 (t),tactical,택티컬
+5,43,좌절시키다 (f),frustrate,프러스트레이트
+5,44,좌절한 (f),frustrated,프러스트레이티드
+5,45,강한 (i),intense,인텐스
+5,46,강도 (i),intensity,인텐서티
+5,47,땀을 흘리다 (s),sweat,스웻
+5,48,땀을 흘리다 (p),perspire,퍼스파이어
+5,49,짜증나게 하다 (a),annoy,어노이
+5,50,짜증나게 하다 (i),irritate,이러테이트
+6,1,"다써버리다, 배기가스",exhaust,이그조스트
+6,2,"지친, 기진맥진한 (e)",exhausted,이그조스티드
+6,3,"지친, 피곤한 (w)",weary,위어리
+6,4,"칭찬하다, 칭찬 (p)",praise,프레이즈
+6,5,"칭찬하다, 칭찬 (c)",compliment,캄플리먼트
+6,6,장애물 (o),obstacle,압스터클
+6,7,장벽,barrier,배리어
+6,8,"좌절, 난관",setback,셋백
+6,9,명백한 (o),obvious,아비어스
+6,10,명백한 (d),distinct,디스팅트
+6,11,방해하다 (d),disturb,디스털브
+6,12,방해하다 (h),hinder,힌더
+6,13,방해하다 (o),obstruct,업스트럭트
+6,14,주의를 산만하게하다,distract,디스트랙트
+6,15,"고난, 어려움 (h)",hardship,하드쉽
+6,16,"고난, 역경 (a)",adversity,애드벌서티
+6,17,"고난, 시련 (o)",ordeal,오디일
+6,18,위험 (p),peril,페럴
+6,19,위험 (h),hazard,해저드
+6,20,위험 (p),pitfall,핏폴
+6,21,보호/보존하다 (p),preserve,프리절브
+6,22,보호/보존하다 (c),conserve,컨설브
+6,23,애매모호한 (o),obscure,업스큐어
+6,24,애매모호한 (v),vague,베이그
+6,25,애매모호한 (a),ambiguous,앰비규어스
+6,26,유산 (l),legacy,레거시
+6,27,(문화적) 유산,heritage,헤리티지
+6,28,위험에 빠뜨리다 (e),endanger,인데인저
+6,29,위험에 빠뜨리다 (j),jeopardize,제퍼다이즈
+6,30,절약하는 (t),thrifty,쓰리프티
+6,31,절약하는 (f),frugal,프루걸
+6,32,"인색한, 구두쇠의",stingy,스틴지
+6,33,낭비하는 (e),extravagant,익스트래버건트
+6,34,낭비하는 (p),prodigal,프라디걸
+6,35,"헛된, 소용없는 (v)",vain,베인
+6,36,"헛된, 소용없는 (f)",futile,퓨틀
+6,37,"마비시키다, 감각을 잃은 (n)",numb,넘
+6,38,마비시키다 (p),paralyze,패럴라이즈
+6,39,터무니없는 (a),absurd,업설드
+6,40,터무니없는 (r),ridiculous,리디큘러스
+6,41,"구식의, 시대에 뒤진 (ou)",outdated,아웃데이티드
+6,42,"구식의, 시대에 뒤진 (ob)",obsolete,압설리트
+6,43,"구식의, 시대에 뒤진 (ol)",old-fashioned,올드패션드
+6,44,동시에 일어나다 (c),coincide,코인사이드
+6,45,동시에 일어나다 (s),synchronize,싱크러나이즈
+6,46,"연이은, 연속적인 (s)",successive,석세시브
+6,47,"연이은, 연속적인 (c-e)",consecutive,컨세큐티브
+6,48,"연이은, 연속적인 (c-s)",continuous,컨티뉴어스
+6,49,연속으로 (i),in a row,인 어 로우
+6,50,"그 다음의, 차후의",subsequent,섭시퀀트
+7,1,나타나다 (a),appear,어피어
+7,2,사라지다 (d),disappear,디서피어
+7,3,"모습, 출현 (a)",appearance,어피어런스
+7,4,참을성,patience,페이션스
+7,5,성급함,impatience,임페이션스
+7,6,신중한 (p),prudent,프루던트
+7,7,무모한 (r),reckless,레클리스
+7,8,"정상적인, 보통의 (n)",normal,노멀
+7,9,비정상적인 (a),abnormal,앱노멀
+7,10,언어적인,verbal,버벌
+7,11,비언어적인,nonverbal,난버벌
+7,12,의존하는 (d),dependent,디펜던트
+7,13,독립적인 (i),independent,인디펜던트
+7,14,국제적인 (i),international,인터내셔널
+7,15,"국내의, 가정의 (d)",domestic,더메스틱
+7,16,"합리적인, 이성적인 (r)",rational,래셔널
+7,17,비이성적인,irrational,이래셔널
+7,18,우수한 (s),superior,수피리어
+7,19,열등한 (i),inferior,인피리어
+7,20,고립된,isolated,아이설레이티드
+7,21,"연합된, 단결된 (u)",united,유나이티드
+7,22,영구적인 (p),permanent,펄머넌트
+7,23,일시적인 (t),temporary,템퍼레리
+7,24,외부의,external,익스터널
+7,25,내부의,internal,인터널
+7,26,소매 (↔도매),retail,리테일
+7,27,도매,wholesale,호울세일
+7,28,망원경,telescope,텔러스코프
+7,29,현미경,microscope,마이크러스코프
+7,30,합법적인,legal,리걸
+7,31,불법적인,illegal,일리걸
+7,32,공격적인,aggressive,어그레시브
+7,33,수동적인,passive,패시브
+7,34,낙관적인,optimistic,압터미스틱
+7,35,비관적인,pessimistic,페서미스틱
+7,36,보수적인 (c),conservative,컨설버티브
+7,37,진보적인 (p),progressive,프러그레시브
+7,38,"동맹국, 동맹하다",ally,n. 앨라이 v. 얼라이
+7,39,"적군, 적수 (f)",foe,포우
+7,40,조상 (a),ancestor,앤세스터
+7,41,조상 (f),forefather,포어파더
+7,42,"자손, 후손",descendant,디센던트
+7,43,"흑자, 초과분",surplus,설플러스
+7,44,"적자, 부족액",deficit,데퍼싯
+7,45,"유형의, 실체가 있는",tangible,탠저블
+7,46,"무형의, 실체가 없는",intangible,인탠저블
+7,47,위도 (가로로 위치 나타냄),latitude,래터튜드
+7,48,경도 (세로로 위치 나타냄),longitude,란저튜드
+7,49,남극,antarctic,앤탈틱
+7,50,북극,arctic,알틱
+8,1,(생물의) 종,species,스피시즈
+8,2,"대안, 대안의",alternative,올터너티브
+8,3,바꾸다 (a),alter,올터
+8,4,복잡함,complexity,컴플렉서티
+8,5,물물교환,barter,바터
+8,6,대략 (a),approximately,어프락서멋리
+8,7,추구하다,seek,시크
+8,8,"극히, 매우 (e)",extremely,익스트림리
+8,9,"갈등, 충돌하다",conflict,n. 칸플릭트 v. 컨플릭트
+8,10,인구과잉,overpopulation,오버파퓰레이션
+8,11,안타깝게도 (u),unfortunately,언포처넛리
+8,12,적절한 (a),appropriate,어프로프리엇
+8,13,혁신 (i),innovation,이너베이션
+8,14,가난하게 하다,impoverish,임파버리쉬
+8,15,생태계,ecosystem,이코시스텀
+8,16,평가하다 (e),evaluate,이밸류에이트
+8,17,재정적인 (f),financial,파이낸셜
+8,18,"신화, 통념",myth,미쓰
+8,19,정도 (e),extent,익스텐트
+8,20,"후보자, 지원자 (c)",candidate,캔디데이트
+8,21,상황 (c),circumstance,설컴스탠스
+8,22,방출하다 (e),emit,이미트
+8,23,"관점, 원근법",perspective,퍼스펙티브
+8,24,"떨리다, 떨림 (t)",tremble,트렘블
+8,25,정말로 (i),indeed,인디드
+8,26,"살, 고기 (↔spirit)",flesh,플레쉬
+8,27,"고마움, 감사",gratitude,그래터튜드
+8,28,조사하다 (i),investigate,인베스터게이트
+8,29,장학금 (s),scholarship,스칼러쉽
+8,30,"현대의, 동시대의",contemporary,컨템퍼레리
+8,31,정리/배열하다 (a),arrange,어레인지
+8,32,무시하다 (d),disregard,디스리가드
+8,33,나오다 (모습이 드러남) (e),emerge,이멀지
+8,34,현상 (p),phenomenon,퍼나미넌
+8,35,궁극적인 (u),ultimate,얼터밋
+8,36,수행하다 (c),conduct,컨덕트
+8,37,십년 (10년),decade,데케이드
+8,38,"걸작, 명작",masterpiece,매스터피스
+8,39,항생제,antibiotic,앤티바이아틱
+8,40,불안한 (u),uneasy,언이지
+8,41,"만연하다, 승리하다",prevail,프리베일
+8,42,감소/거절하다 (d),decline,디클라인
+8,43,"투쟁, 몸부림치다",struggle,스트러글
+8,44,"매년의, 연례의",annual,애뉴얼
+8,45,"친밀한, 친한 (i)",intimate,인터밋
+8,46,시설 (f),facility,퍼실러티
+8,47,복사/번식하다 (r),reproduce,리프러듀스
+8,48,"직관, 직관력",intuition,인투이션
+8,49,공감하는 (s),sympathetic,심퍼쎄틱
+8,50,저작권,copyright,카피라이트
+9,1,보장하다 (e),ensure,인슈어
+9,2,포식자,predator,프레더터
+9,3,성별,gender,젠더
+9,4,정당화하다,justify,저스터파이
+9,5,자격을 갖춘,qualified,콸러파이드
+9,6,주제 (t),theme,띰
+9,7,농업의,agricultural,애그러컬처럴
+9,8,자동적인 (a),automatic,오터매틱
+9,9,"상업적인, 광고",commercial,커멀셜
+9,10,확인하다 (c),confirm,컨펌
+9,11,이상적인,ideal,아이디얼
+9,12,박수갈채 하다,applaud,어플로드
+9,13,과도한 (exc),excessive,익세시브
+9,14,추가의 (e),extra,엑스트러
+9,15,"본능, 직감",instinct,인스팅트
+9,16,질투하는,jealous,젤러스
+9,17,"황야, 황무지",wilderness,윌더니스
+9,18,"경우, 행사 (o)",occasion,어케이전
+9,19,풍부한 (a),abundant,어번던트
+9,20,구별/구분하다 (d),distinguish,디스팅귀쉬
+9,21,"마주치다, 만남 (e)",encounter,인카운터
+9,22,분명히 (d),definitely,데퍼닛리
+9,23,"관련된, 적절한 (r)",relevant,렐러번트
+9,24,"뛰다, 도약",leap,리입
+9,25,요리 (c),cuisine,퀴진
+9,26,"분위기, (지구의) 대기",atmosphere,앳머스피어
+9,27,이용할 수 있는,available,어베일러블
+9,28,"인류, 인문학",humanity,휴매너티
+9,29,"불가피한, 피할 수 없는",inevitable,이네비터블
+9,30,원시적인,primitive,프리머티브
+9,31,엄청난 (t),tremendous,트리멘더스
+9,32,"서서히, 점진적으로 (g)",gradually,그래주얼리
+9,33,"이정표, 획기적 사건",milestone,마일스톤
+9,34,초과하다 (e),exceed,익시드
+9,35,"극심한, 심각한 (s)",severe,씨비어
+9,36,"시력, 시야",sight,사이트
+9,37,"헌신, 약속 (c)",commitment,커밋먼트
+9,38,열정 (e),enthusiasm,인쑤지애즘
+9,39,"뛰어나다, 탁월하다 (e)",excel,익셀
+9,40,수정/개정하다 (r),revise,리바이즈
+9,41,(종교적) 의식,ritual,리추얼
+9,42,"가라앉다, 싱크대",sink,싱크
+9,43,자극하다 (s),stimulate,스티뮬레이트
+9,44,위험한 (h),hazardous,해저더스
+9,45,"착각, 오해, 환상 (i)",illusion,일루전
+9,46,"통찰, 통찰력",insight,인사이트
+9,47,"군대, 부대",troop,트룹
+9,48,경작/재배하다,cultivate,컬티베이트
+9,49,"바꾸다, 수정하다 (m)",modify,마더파이
+9,50,수많은 (n),numerous,누머러스
+10,1,가치 없는 (v),valueless,밸류리스
+10,2,"단언하다, (단호하게) 주장하다",assert,어설트
+10,3,예산 (b),budget,버짓
+10,4,해안가,coast,코우스트
+10,5,"식민지, 무리",colony,칼러니
+10,6,"배회하다, 돌아다니다 (r)",roam,로움
+10,7,엄청난 (e),enormous,이노머스
+10,8,"추정하다, 견적",estimate,v. 에스터메이트 n. 에스터밋
+10,9,"희미해지다, 바래다",fade,페이드
+10,10,중력,gravity,그래버티
+10,11,통합하다 (i),integrate,인터그레이트
+10,12,충분한 (s),sufficient,서피션트
+10,13,알맞은 (s),suitable,수터블
+10,14,인정하다 (ac),acknowledge,애크날리지
+10,15,권위 (a),authority,어쏘러티
+10,16,소중히 여기다 (c),cherish,체리쉬
+10,17,꾸준한 (s),steady,스테디
+10,18,미묘한 (s),subtle,서틀
+10,19,비극 (t),tragedy,트래저디
+10,20,청각적인,auditory,오디토리
+10,21,기대/예상하다 (a),anticipate,앤티서페이트
+10,22,피로 (f),fatigue,퍼티그
+10,23,소득 (i),income,인컴
+10,24,"유지하다, 지탱하다",sustain,서스테인
+10,25,버리다 (a),abandon,어밴던
+10,26,감탄/존경하다 (a),admire,어드마이어
+10,27,"껴안다, 수용하다",embrace,임브레이스
+10,28,"짜다, 엮다",weave,위브
+10,29,임신한,pregnant,프레그넌트
+10,30,"만성의, 고질의",chronic,크라닉
+10,31,오만한,arrogant,애러건트
+10,32,탐욕스러운,greedy,그리디
+10,33,적대적인 (h),hostile,하스털
+10,34,급격하게 (d),dramatically,드러매티컬리
+10,35,"슬픔, 비애 (s)",sorrow,사로우
+10,36,"필사적인, 절망적인 (d)",desperate,데스퍼릿
+10,37,아주 흥미로운 (i),intriguing,인트리깅
+10,38,먹을 수 있는,edible,에더블
+10,39,"남은, 남은 음식",leftover,레프트오버
+10,40,"닦다, 광을 내다",polish,팔리쉬
+10,41,"새다, 누출",leak,리크
+10,42,통계학,statistics,스떠티스틱스
+10,43,"심오한, 깊은 (p)",profound,프러파운드
+10,44,은퇴/퇴직하다,retire,리타이어
+10,45,통근/통학하다,commute,커뮤트
+10,46,융통성 있는,flexible,플렉서블
+10,47,단조로운,monotonous,머나터너스
+10,48,"결점, 문제점 (d)",drawback,드로백
+10,49,위생의 (s),sanitary,새너테리
+10,50,"떠맡다, 착수하다 (u)",undertake,언더테이크
+11,1,비율 (p),proportion,프러포션
+11,2,"조립하다, 모으다 (a)",assemble,어셈블
+11,3,희생하다,sacrifice,새크러파이스
+11,4,협상하다 (n),negotiate,니고시에이트
+11,5,민주주의,democracy,디마크러시
+11,6,활성화시키다,activate,액티베이트
+11,7,"기관, 단체 (i)",institution,인스티투션
+11,8,"위계질서, 계층",hierarchy,하이어라키
+11,9,분배하다 (d),distribute,디스트리뷰트
+11,10,이국적인,exotic,이그자틱
+11,11,"순찰하다, 순찰대",patrol,퍼트로울
+11,12,"의무적인, 강제적인 (m)",mandatory,맨더토리
+11,13,"꿰뚫다, 관통하다",pierce,피어스
+11,14,(출판물의) 원고,manuscript,매뉴스크립트
+11,15,미신,superstition,수퍼스티션
+11,16,"독점(권), 독점품",monopoly,머나펄리
+11,17,"물품, 상품 (c)",commodity,커마더티
+11,18,가격이 적당한 (a),affordable,어포더블
+11,19,할당하다 (a),allocate,앨러케이트
+11,20,"회수하다, 되찾아오다",retrieve,리트리브
+11,21,"파산한, 파산자, 파산시키다",bankrupt,뱅크럽트
+11,22,"고갈된, 기진맥진한",exhausted,이그조스티드
+11,23,"노력, 노력하다 (e)",endeavor,인데버
+11,24,"유망한, 장래가 밝은",promising,프라미싱
+11,25,건설적인,constructive,컨스트럭티브
+11,26,외교관,diplomat,디플러맷
+11,27,"선구자, 개척하다",pioneer,파이어니어
+11,28,동료,colleague,칼리그
+11,29,"사상자, 피해자",casualty,캐주얼티
+11,30,생태학자,ecologist,이칼러지스트
+11,31,운동선수,athlete,애쓸리트
+11,32,독재자,dictator,딕테이터
+11,33,황제,emperor,엠퍼러
+11,34,변호사 (a),attorney,어털니
+11,35,"증인, 목격자",witness,윗니스
+11,36,배심원단,jury,쥬어리
+11,37,"단골손님, 후원자",patron,페이트런
+11,38,민간인,civilian,서빌리언
+11,39,상인,merchant,멀천트
+11,40,"(신문,잡지) 기자",journalist,저널리스트
+11,41,유목민,nomad,노우매드
+11,42,"성직자, 사제",priest,프리스트
+11,43,구두쇠,miser,마이저
+11,44,제조업자,manufacturer,매뉴팩처러
+11,45,"정비사, 수리공",mechanic,머캐닉
+11,46,동료,colleague,칼리그
+11,47,보행자,pedestrian,퍼데스트리언
+11,48,"군중, 무리(떼)",mob,맙
+11,49,"부족, 종족",tribe,트라이브
+11,50,"지인, 아는 사람",acquaintance,어퀘인턴스
+12,1,"촉발시키다, 방아쇠",trigger,트리거
+12,2,"정도, 도(온도), 학위",degree,디그리
+12,3,"산출/양보하다, 수확량",yield,일드
+12,4,"회사, 확실한",firm,펌
+12,5,"홍보/촉진하다, 승진시키다",promote,프러모우트
+12,6,"재산, 부동산, 특성",property,프라퍼티
+12,7,"피난처, 숨겨주다",shelter,쉘터
+12,8,"(신문)기사, 물건, (법)조항",article,아티클
+12,9,정착/해결하다,settle,세틀
+12,10,"내용물, 함량, 목차, 만족하는",content,n. v. 칸텐트 a. 컨텐트
+12,11,"제출하다, 복종하다",submit,섭밋
+12,12,"확보하다, 안전한",secure,시큐어
+12,13,"(예금을) 인출하다, 물러나다",withdraw,위드드로
+12,14,"실행하다, 처형하다",execute,엑시큐트
+12,15,"고의적인, 신중한, 심사숙고하다",deliberate,a. 딜리버럿 v. 딜리버레이트
+12,16,"양육하다, 촉진하다",foster,파스터
+12,17,"적용하다, 신청하다, 바르다",apply,어플라이
+12,18,"운동, 행사/발휘 하다",exercise,엑서사이즈
+12,19,"꼭 맞다, 어울리다, 정장, 소송",suit,수트
+12,20,"파업, 때리다",strike,스트라이크
+12,21,"이력서, 다시 시작하다",resume,n. 레저메이 v. 리줌
+12,22,"해고하다, 묵살하다",dismiss,디스미스
+12,23,"새로운 계획, 주도권, 진취성",initiative,이니셔티브
+12,24,"(모양을 만들기 위한) 틀, 곰팡이",mold,모울드
+12,25,"목표, 객관적인",objective,업젝티브
+12,26,"눈동자, 학생",pupil,퓨플
+12,27,"관찰하다, (법을) 준수하다",observe,업절브
+12,28,"응시하다, 또래",peer,피어
+12,29,"묶다, 넥타이, 유대관계",tie,타이
+12,30,연구에 따르면 (a),a study found that,어 스터디 파운드 댓
+12,31,"~을 희생하여, ~을 잃어가며",at the expense of,앳 디 익스펜스 어브
+12,32,~을 위해서 (4단어),for the sake of,포 더 세이크 어브
+12,33,일반적으로 말하면,generally speaking,제너럴리 스피킹
+12,34,솔직히 말하면,frankly speaking,프랭클리 스피킹
+12,35,엄격히 말하면,strictly speaking,스트릭틀리 스피킹
+12,36,~을 고려하면,considering,컨시더링
+12,37,~로 판단하건대,judging from,저징 프럼
+12,38,만약 ~라면 (p),provided that,프러바이디드 댓
+12,39,~에 관한 (c),concerning,컨설닝
+12,40,~의 경우에 (i),in the case of,인 더 케이스 어브
+12,41,멸종위기종 (2단어),endangered species,인데인저드 스피시즈
+12,42,이자율,interest rate,인터레스트 레이트
+12,43,대안책 (2단어),alternative solution,올터너티브 설루션
+12,44,기후변화,climate change,클라이밋 체인지
+12,45,방사성 물질,radioactive substance,레이디오우액티브 섭스턴스
+12,46,탄소 배출,carbon emission,카번 이미션
+12,47,면역 체계,immune system,이뮨 시스텀
+12,48,~을 갖추다 (be),be equipped with,비 이큅트 위드
+12,49,~에 책임이 있다 (be),be responsible for,비 리스판서블 포
+12,50,~을 할 수 있다 (be c),be capable of,비 케이퍼블 어브

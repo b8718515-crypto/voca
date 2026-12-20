@@ -1,0 +1,13 @@
+{
+ "urge": "cap",
+ "state": "cut",
+ "emerge": "cap",
+ "acknowledge": "cap",
+ "cherish": "cut",
+ "steady": "cut:0",
+ "greedy": "cap",
+ "sorrow": "cap",
+ "article": "cap",
+ "obese": "cap:0",
+ "subtle": "cut:0"
+}

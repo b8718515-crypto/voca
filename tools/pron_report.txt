@@ -1,0 +1,12 @@
+voice=af_heart speed=1.0
+separate: 1) /sˈɛpəɹˌAt/  2) /sˈɛpəɹət/  (기본: /sˈɛpəɹət/)
+ally: 1) /ˈælˌI/  2) /əlˈI/  (기본: /ˈælˌI/)
+conflict: 1) /kˈɑnflˌɪkt/  2) /kənflˈɪkt/  (기본: /kˈɑnflˌɪkt/)
+estimate: 1) /ˈɛstəmˌAt/  2) /ˈɛstəmət/  (기본: /ˈɛstəmət/)
+content: 1) /kˈɑntɛnt/  2) /kəntˈɛnt/  (기본: /kˈɑntɛnt/)
+deliberate: 1) /dəlˈɪbəɹət/  2) /dəlˈɪbəɹˌAt/  (기본: /dəlˈɪbəɹət/)
+resume: 1) /ɹˈɛzəmˌA/  2) /ɹəzˈum/  (기본: /ɹəzˈum/)
+conduct: /kəndˈʌkt/  (기본: /kˈɑndˌʌkt/)
+associate: /əsˈOsiˌAt/  (기본: /əsˈOsiət/)
+appropriate: /əpɹˈOpɹiət/  (기본: /əpɹˈOpɹiət/)
+intimate: /ˈɪntəmət/  (기본: /ˈɪntəmət/)
