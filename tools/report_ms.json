@@ -2,93 +2,58 @@
  "code": "ms",
  "name": "엘보카 중등심화",
  "total": 600,
- "same_text": 585,
+ "same_text": 586,
  "same_sound": 12,
- "remaining": [
-  {
-   "day": 1,
-   "n": 9,
-   "eng": "tend to",
-   "kind": "plain",
-   "method": "long:0",
-   "judge": "no",
-   "heard": [
-    "10-2",
-    "10-2"
-   ],
-   "sec": 0.7,
-   "tried": [
-    "long:0=10-2",
-    "long2:0=10-2",
-    "tail:0=10-2",
-    "tail2:0=10-2",
-    "long:1=10-2",
-    "long2:1=10-2",
-    "tail:1=10-2",
-    "long:2=10-2",
-    "cap:0=10-2",
-    "long2:2=10-2",
-    "long:3=10-2"
-   ]
-  },
-  {
-   "day": 3,
-   "n": 38,
-   "eng": "infect",
-   "kind": "plain",
-   "method": "long:0",
-   "judge": "no",
-   "heard": [
-    "In fact,",
-    "In fact,"
-   ],
-   "sec": 0.67,
-   "tried": [
-    "long:0=In fact,",
-    "long2:0=In fact,",
-    "tail:0=In fact,",
-    "tail2:0=In fact,",
-    "long:1=In fact,",
-    "long2:1=In fact,",
-    "tail:1=In fact,",
-    "long:2=In fact,",
-    "cap:0=In fact,",
-    "long2:2=In fact,",
-    "long:3=In fact,"
-   ]
-  },
-  {
-   "day": 6,
-   "n": 36,
-   "eng": "futile",
-   "kind": "plain",
-   "method": "long:0",
-   "judge": "no",
-   "heard": [
-    "Feudal.",
-    "Feudal"
-   ],
-   "sec": 0.58,
-   "tried": [
-    "long:0=Feudal",
-    "long2:0=Feudal",
-    "tail:0=feudal",
-    "tail2:0=Feudal",
-    "long:1=Feudal",
-    "long2:1=Feudal",
-    "tail:1=Feudal",
-    "long:2=Feudal",
-    "cap:0=Feudal",
-    "long2:2=Feudal",
-    "long:3=Feudal"
-   ]
-  }
+ "by_ear": [
+  [
+   "1-9",
+   "tend to",
+   "10-2"
+  ],
+  [
+   "6-36",
+   "futile",
+   "Feudal"
+  ]
  ],
+ "ear_ok": 600,
+ "both_ok": 600,
+ "remaining": [],
  "other_method": {
   "1-21 organize": "long2:0",
-  "2-28 mere": "long2:2",
-  "5-15 notorious": "long2:0",
-  "7-12 dependent": "long2:0"
+  "1-23 character": "verb:0",
+  "1-24 characteristic": "me@0.9:0",
+  "1-25 characterize": "cap:0",
+  "2-7 diversity": "long2:0",
+  "2-23 depress": "long2:0",
+  "2-25 depressed": "long2:0",
+  "2-28 mere": "tail:0",
+  "2-50 malnutrition": "long2:0",
+  "3-1 approve": "me:1",
+  "3-33 temptation": "tail:0",
+  "3-38 infect": "story+e:1",
+  "3-39 infection": "me@0.9:0",
+  "3-45 deprive": "long2:0",
+  "3-47 deprived": "long2:0",
+  "5-13 strengthen": "me:0",
+  "6-13 obstruct": "metail@0.9:0",
+  "6-14 distract": "long2:0",
+  "7-1 appear": "metail:1",
+  "7-12 dependent": "long2:0",
+  "7-35 pessimistic": "story:1",
+  "7-44 deficit": "long2:0",
+  "8-16 evaluate": "long2:1",
+  "8-22 emit": "me@0.85:0",
+  "9-32 gradually": "long2:0",
+  "10-8 estimate": "long2+e:0",
+  "10-9 fade": "long2:0",
+  "10-34 dramatically": "long2:0",
+  "10-41 leak": "tail:0",
+  "11-16 monopoly": "long2:0",
+  "11-41 nomad": "tail:0",
+  "11-47 pedestrian": "tail2:0",
+  "12-2 degree": "long2:0",
+  "12-50 be capable of": "long2:0"
  },
  "sound_list": [
   [
@@ -180,19 +145,25 @@
   "2-25 depressed",
   "2-41 belongings",
   "3-21 overweight",
+  "3-22 embarrass",
   "3-23 embarrassed",
   "3-24 resist",
   "3-45 deprive",
   "3-47 deprived",
   "4-2 physician",
+  "4-5 economic",
+  "4-6 economical",
   "4-18 religion",
   "4-26 status",
+  "4-32 substantial",
   "5-3 inherent",
   "5-9 deteriorate",
+  "5-15 notorious",
   "5-16 renowned",
   "5-20 essential",
   "6-5 compliment",
   "6-6 obstacle",
+  "6-9 obvious",
   "6-10 distinct",
   "6-11 disturb",
   "6-14 distract",
@@ -209,6 +180,7 @@
   "8-42 decline",
   "8-45 intimate",
   "9-20 distinguish",
+  "9-31 tremendous",
   "9-35 severe",
   "9-40 revise",
   "10-27 embrace",
@@ -220,6 +192,8 @@
   "12-2 degree",
   "12-12 secure",
   "12-22 dismiss",
-  "12-38 provided that"
+  "12-38 provided that",
+  "12-46 carbon emission",
+  "12-48 be equipped with"
  ]
 }

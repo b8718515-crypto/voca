@@ -67,8 +67,8 @@
 "day": 1,
 "n": 9,
 "eng": "our school",
-"kind": "plain",
-"A": "our school",
+"kind": "forced",
+"A": "[our](/ˈWəɹ/) school",
 "B": null
 },
 {
@@ -1579,8 +1579,8 @@
 "day": 4,
 "n": 48,
 "eng": "eraser",
-"kind": "plain",
-"A": "eraser",
+"kind": "forced",
+"A": "[eraser](/ɪɹˈAsəɹ/)",
 "B": null
 },
 {
@@ -1915,8 +1915,8 @@
 "day": 5,
 "n": 40,
 "eng": "president",
-"kind": "plain",
-"A": "president",
+"kind": "forced",
+"A": "[president](/pɹˈɛzɪdᵊnt/)",
 "B": null
 },
 {

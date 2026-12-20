@@ -1531,8 +1531,8 @@
 "day": 4,
 "n": 42,
 "eng": "fall behind",
-"kind": "plain",
-"A": "fall behind",
+"kind": "forced",
+"A": "fall [behind](/bɪhˈInd/)",
 "B": null
 },
 {
@@ -1915,8 +1915,8 @@
 "day": 5,
 "n": 40,
 "eng": "emergency room",
-"kind": "plain",
-"A": "emergency room",
+"kind": "forced",
+"A": "[emergency](/ɪmˈɜɹʤənsi/) room",
 "B": null
 },
 {

@@ -2,92 +2,45 @@
  "code": "cp",
  "name": "엘보카 콜로케이션",
  "total": 360,
- "same_text": 350,
- "same_sound": 7,
- "remaining": [
-  {
-   "day": 1,
-   "n": 23,
-   "eng": "considerate person",
-   "kind": "plain",
-   "method": "long:0",
-   "judge": "no",
-   "heard": [
-    "Consider it person.",
-    "Consider it person."
-   ],
-   "sec": 1.07,
-   "tried": [
-    "long:0=Consider it person.",
-    "long2:0=Consider it person.",
-    "tail:0=Consider it person.",
-    "tail2:0=Consider it person.",
-    "long:1=Consider it person.",
-    "long2:1=Consider it person.",
-    "tail:1=Consider it person.",
-    "long:2=Consider it person.",
-    "cap:0=Consider it person.",
-    "long2:2=Consider it person.",
-    "long:3=Consider it person."
-   ]
-  },
-  {
-   "day": 7,
-   "n": 26,
-   "eng": "endure loneliness",
-   "kind": "plain",
-   "method": "long:0",
-   "judge": "no",
-   "heard": [
-    "indoor loneliness.",
-    "Indoor loneliness."
-   ],
-   "sec": 1.14,
-   "tried": [
-    "long:0=Indoor loneliness.",
-    "long2:0=Indoor loneliness.",
-    "tail:0=Indoor loneliness",
-    "tail2:0=Indoor loneliness.",
-    "long:1=Indoor loneliness.",
-    "long2:1=Indoor loneliness.",
-    "tail:1=Indoor loneliness.",
-    "long:2=Indoor loneliness.",
-    "cap:0=Indoor loneliness.",
-    "long2:2=Indoor loneliness.",
-    "long:3=Indoor loneliness."
-   ]
-  },
-  {
-   "day": 10,
-   "n": 9,
-   "eng": "marry in haste",
-   "kind": "plain",
-   "method": "long:0",
-   "judge": "no",
-   "heard": [
-    "Mary and Haste",
-    "Mary and Haste."
-   ],
-   "sec": 1.01,
-   "tried": [
-    "long:0=Mary and Haste.",
-    "long2:0=Merry and haste.",
-    "tail:0=Merry and haste.",
-    "tail2:0=Marianne Haest",
-    "long:1=Marianne Haest",
-    "long2:1=Mary and Haste",
-    "tail:1=Merry and haste.",
-    "long:2=Marianne Haest",
-    "cap:0=Merry and haste.",
-    "long2:2=Marianne Haest",
-    "long:3=Mary and Haste."
-   ]
-  }
+ "same_text": 353,
+ "same_sound": 5,
+ "by_ear": [
+  [
+   "1-23",
+   "considerate person",
+   "Consider it person."
+  ],
+  [
+   "10-9",
+   "marry in haste",
+   "Mary and Haste."
+  ]
  ],
+ "ear_ok": 360,
+ "both_ok": 360,
+ "remaining": [],
  "other_method": {
+  "1-7 dead body": "long2:0",
+  "1-12 passion for music": "metail:0",
   "1-15 steady decrease": "long2:0",
-  "6-9 postpone a meeting": "cap:0",
-  "12-26 considerate attitude": "cap:0"
+  "1-17 social status": "me+t:0",
+  "3-22 embarrassing situation": "metail@0.9:0",
+  "4-1 superior intelligence": "me+e:0",
+  "4-16 infect another person": "long2:0",
+  "5-3 support for agriculture": "tail:0",
+  "5-8 natural musician": "tail:0",
+  "6-9 postpone a meeting": "tail:0",
+  "6-26 disabled people": "long2:0",
+  "8-15 declare bankruptcy": "long2:0",
+  "9-25 visible and invisible stars": "tail:0",
+  "10-16 adapt to the environment to survive": "verb@0.9:0",
+  "10-30 fight for democracy": "metail:0",
+  "11-8 I really appreciate your help.": "long@0.85+e:0",
+  "11-11 keep students from smoking": "long2:0",
+  "11-12 maintain the status quo": "metail+t:0",
+  "11-13 identify fake news online": "long2:0",
+  "12-26 considerate attitude": "me@0.85:0",
+  "12-30 dedicate yourself to learning from mistakes": "tail2:0"
  },
  "sound_list": [
   [
@@ -101,19 +54,9 @@
    "Very considerably."
   ],
   [
-   "7-15",
-   "emit smoke",
-   "a mitt smoke"
-  ],
-  [
    "7-17",
    "sow seeds",
    "So seeds."
-  ],
-  [
-   "8-3",
-   "obey the speed limit",
-   "Abay the speed limit."
   ],
   [
    "10-2",
@@ -131,23 +74,44 @@
   "1-14 price increase",
   "1-15 steady decrease",
   "2-10 official record",
+  "2-13 accept defeat",
+  "2-14 election defeat",
   "2-23 advocate peace",
+  "2-24 translate the report into English",
   "2-28 appropriate solution",
   "2-30 consist of hydrogen and oxygen",
+  "3-22 embarrassing situation",
   "3-23 sign the contract",
+  "5-10 environmental protection",
+  "5-11 environmental destruction",
+  "5-29 believe in a religion",
+  "6-11 neglect advice",
   "6-14 digest food",
+  "6-20 emit greenhouse gases",
+  "6-23 effective strategy",
+  "7-12 establish a university",
   "7-13 classify the document",
+  "7-15 emit smoke",
   "7-17 sow seeds",
+  "7-20 negotiate a price",
+  "7-24 run for election",
+  "7-26 endure loneliness",
+  "8-3 obey the speed limit",
   "8-13 content with the result",
+  "8-14 latest economic crisis",
   "8-22 excessive pesticide use",
   "8-26 tend to avoid conflict",
   "9-2 Don't stare at me like that!",
   "9-3 object to eating meat",
+  "9-4 the effect of stress on health",
+  "9-17 suppress emotion",
   "10-1 deserve a compliment",
   "10-2 complement each other's weaknesses",
+  "10-16 adapt to the environment to survive",
   "10-22 separate fact from opinion",
   "10-23 separate rooms",
   "11-14 associate cultural heritage with national identity",
+  "11-18 remind me of my childhood",
   "11-24 How long does it take from Seoul to Busan?",
   "12-5 release a record",
   "12-9 deliberate mistake",
@@ -157,6 +121,7 @@
   "12-14 overlook his mistake",
   "12-17 sign a contract",
   "12-18 contract a virus",
-  "12-19 constantly contract and expand"
+  "12-19 constantly contract and expand",
+  "12-21 complimentary remark"
  ]
 }

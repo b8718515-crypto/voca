@@ -28,15 +28,32 @@
 | `assets/` | 화면 모양(`app.css`), 동작(`app.js`), 학원 로고 |
 | `data/words_<교재>.csv` | 교재 PDF에서 뽑은 단어 (회차, 번호, 뜻, 영어, 발음) |
 | `tools/plan_<교재>.json` | 단어마다 어떤 발음으로 읽힐지 정한 계획 |
-| `tools/report_<교재>.json` | 받아쓰기 검사 결과 |
+| `tools/report_<교재>.json` | 발음 검사 결과 (두 검사 모두 통과한 개수, 남은 낱말) |
+| `tools/grader.py`, `tools/phone_ear.py` | 소리를 하나하나 채점하는 검사기 |
+| `tools/hint_check.py` | 교재 한글 발음과 실제로 읽힌 발음 기호를 맞대어 보는 도구 |
 
 ## 다시 만들기
 
 1. `tools/extract_words.py <교재.pdf> data/words_<교재>.csv`: PDF 표에서 단어 뽑기
 2. `tools/voca_pipeline.py plan <config.json>`: 발음 계획 만들기 (품사마다 발음이 다른 단어를 교재 뜻과 한글 발음으로 고름)
-3. `tools/voca_pipeline.py run <config.json>`: MP3 만들기와 받아쓰기 검사 (중간에 꺼져도 이어서 함)
+3. `tools/voca_pipeline.py run <config.json>`: MP3 만들기와 발음 검사 (중간에 꺼져도 이어서 함)
 4. `tools/build_site.py . assets/logo.png`: 듣기 페이지 만들기
-5. `tools/make_pdf.py <교재.pdf> <로고> <글꼴> <라이브러리 폴더> https://<주소>/voca/<교재>/ <결과.pdf> <미리보기 폴더> 4 4`: 로고와 QR을 넣은 PDF 만들기
+5. `tools/make_pdf.py <교재.pdf> <로고> <글꼴> <라이브러리 폴더> https://<주소>/voca/<교재>/ <결과.pdf> <미리보기 폴더> 4 6.5`: 로고와 QR을 넣은 PDF 만들기
 
-목소리는 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)(Apache-2.0), 검사는 [faster-whisper](https://github.com/SYSTRAN/faster-whisper)를 써요.
+## 발음 검사
+
+낱말마다 아래 두 검사를 **모두** 통과한 소리만 써요. 떨어지면 읽히는 문장·빠르기·표기를 바꿔 다시 만들어요(최대 30가지).
+
+1. **받아쓰기**: 힌트 없이 듣고 적은 말이 교재 영어와 글자까지 같거나, 소리가 완전히 같은 말(seem = seam)이어야 해요.
+2. **소리 채점**: 들린 소리를 0.02초마다 사전 발음과 맞춰 봐서, 바뀐 소리·빠진 소리·끼어든 소리가 없어야 해요. 받아쓰기는 앞뒤 사정으로 낱말을 짐작해서 작은 흠을 놓치는데(infect를 in fact처럼 읽은 것), 이 검사는 짐작하지 않아요.
+
+끝이 잘린 소리와 앞에 묻은 잡소리도 파일마다 재서 걸러요.
+
+고를 때 쓰지 않은 검사로 한 번 더 확인해요.
+
+- 더 큰 받아쓰기(medium.en)로 2,760개를 전부 다시 들어요.
+- 짐작 없이 들린 소리를 그대로 적어, 앞에 낀 소리·약한 끝소리·흐린 모음을 찾아요.
+- 헷갈리기 쉬운 모음(look/luck, infect/in fact)은 미국 사람 녹음과 같은 잣대로 재서, 사람 범위보다 흐린 것은 더 또렷하게 읽힌 소리를 골라요(`voca_pipeline.py`의 `PREFER`).
+
+목소리는 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)(Apache-2.0), 받아쓰기는 [faster-whisper](https://github.com/SYSTRAN/faster-whisper), 소리 채점은 [wav2vec2 음소 인식 모델](https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft)을 써요.
 이 목소리는 낱말 하나만 읽히면 끝소리를 흐려서(strange가 strain처럼 들림), 긴 문장 속에서 읽히고 그 낱말만 오려 내요.

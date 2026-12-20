@@ -99,8 +99,8 @@
 "day": 1,
 "n": 13,
 "eng": "proceed",
-"kind": "plain",
-"A": "proceed",
+"kind": "forced",
+"A": "[proceed](/pɹOsˈid/)",
 "B": null
 },
 {
@@ -340,7 +340,7 @@
 "n": 43,
 "eng": "visa extension",
 "kind": "plain",
-"A": "visa extension",
+"A": "visa, extension",
 "B": null
 },
 {
@@ -699,8 +699,8 @@
 "day": 2,
 "n": 38,
 "eng": "charity event",
-"kind": "plain",
-"A": "charity event",
+"kind": "forced",
+"A": "charity [event](/ɪvˈɛnt/)",
 "B": null
 },
 {
@@ -1483,8 +1483,8 @@
 "day": 4,
 "n": 36,
 "eng": "emergency room",
-"kind": "plain",
-"A": "emergency room",
+"kind": "forced",
+"A": "[emergency](/ɪmˈɜɹʤənsi/) room",
 "B": null
 },
 {
@@ -1499,8 +1499,8 @@
 "day": 4,
 "n": 38,
 "eng": "greenhouse effect",
-"kind": "plain",
-"A": "greenhouse effect",
+"kind": "forced",
+"A": "greenhouse [effect](/ɪfˈɛkt/)",
 "B": null
 },
 {
@@ -1723,8 +1723,8 @@
 "day": 5,
 "n": 16,
 "eng": "employee",
-"kind": "plain",
-"A": "employee",
+"kind": "forced",
+"A": "[employee](/ɪmplˈYi/)",
 "B": null
 },
 {
@@ -1923,8 +1923,8 @@
 "day": 5,
 "n": 41,
 "eng": "defeat an enemy",
-"kind": "plain",
-"A": "defeat an enemy",
+"kind": "forced",
+"A": "[defeat](/dɪfˈit/) an enemy",
 "B": null
 },
 {
@@ -2723,8 +2723,8 @@
 "day": 7,
 "n": 41,
 "eng": "annual report",
-"kind": "plain",
-"A": "annual report",
+"kind": "forced",
+"A": "annual [report](/ɹɪpˈɔɹt/)",
 "B": null
 },
 {
@@ -2747,8 +2747,8 @@
 "day": 7,
 "n": 44,
 "eng": "ancient civilization",
-"kind": "plain",
-"A": "ancient civilization",
+"kind": "forced",
+"A": "[ancient](/ˈAnʃᵊnt/) civilization",
 "B": null
 },
 {
@@ -2771,8 +2771,8 @@
 "day": 7,
 "n": 47,
 "eng": "idle employee",
-"kind": "plain",
-"A": "idle employee",
+"kind": "forced",
+"A": "idle [employee](/ɪmplˈYi/)",
 "B": null
 },
 {
@@ -3491,8 +3491,8 @@
 "day": 9,
 "n": 37,
 "eng": "side effect",
-"kind": "plain",
-"A": "side effect",
+"kind": "forced",
+"A": "side [effect](/ɪfˈɛkt/)",
 "B": null
 },
 {
@@ -4428,7 +4428,7 @@
 "n": 4,
 "eng": "object",
 "kind": "forced",
-"A": "[object](/ˈɑbʤəkt/)",
+"A": "[object](/ˈɑbʤɛkt/)",
 "B": null
 },
 {

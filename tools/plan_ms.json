@@ -971,8 +971,8 @@
 "day": 3,
 "n": 22,
 "eng": "embarrass",
-"kind": "plain",
-"A": "embarrass",
+"kind": "forced",
+"A": "[embarrass](/ɪmbˈɛɹəs/)",
 "B": null
 },
 {
@@ -1235,16 +1235,16 @@
 "day": 4,
 "n": 5,
 "eng": "economic",
-"kind": "plain",
-"A": "economic",
+"kind": "forced",
+"A": "[economic](/ˌikənˈɑmɪk/)",
 "B": null
 },
 {
 "day": 4,
 "n": 6,
 "eng": "economical",
-"kind": "plain",
-"A": "economical",
+"kind": "forced",
+"A": "[economical](/ˌikənˈɑməkᵊl/)",
 "B": null
 },
 {
@@ -1451,8 +1451,8 @@
 "day": 4,
 "n": 32,
 "eng": "substantial",
-"kind": "plain",
-"A": "substantial",
+"kind": "forced",
+"A": "[substantial](/səbstˈænʃᵊl/)",
 "B": null
 },
 {
@@ -1715,8 +1715,8 @@
 "day": 5,
 "n": 15,
 "eng": "notorious",
-"kind": "plain",
-"A": "notorious",
+"kind": "forced",
+"A": "[notorious](/nOtˈɔɹiəs/)",
 "B": null
 },
 {
@@ -2067,8 +2067,8 @@
 "day": 6,
 "n": 9,
 "eng": "obvious",
-"kind": "plain",
-"A": "obvious",
+"kind": "forced",
+"A": "[obvious](/ˈɑb.viəs/)",
 "B": null
 },
 {
@@ -2972,7 +2972,7 @@
 "n": 22,
 "eng": "emit",
 "kind": "forced",
-"A": "[emit](/ɪmˈɪt/)",
+"A": "[emit](/imˈɪt/)",
 "B": null
 },
 {
@@ -3443,8 +3443,8 @@
 "day": 9,
 "n": 31,
 "eng": "tremendous",
-"kind": "plain",
-"A": "tremendous",
+"kind": "forced",
+"A": "[tremendous](/tɹɪmˈɛndəs/)",
 "B": null
 },
 {
@@ -3661,7 +3661,7 @@
 "eng": "estimate",
 "kind": "two",
 "A": "[estimate](/ˈɛstəmˌAt/)",
-"B": "[estimate](/ˈɛstəmət/)"
+"B": "[estimate](/ˈɛstəmɪt/)"
 },
 {
 "day": 10,
@@ -4763,8 +4763,8 @@
 "day": 12,
 "n": 46,
 "eng": "carbon emission",
-"kind": "plain",
-"A": "carbon emission",
+"kind": "forced",
+"A": "carbon [emission](/ɪmˈɪʃən/)",
 "B": null
 },
 {
@@ -4779,8 +4779,8 @@
 "day": 12,
 "n": 48,
 "eng": "be equipped with",
-"kind": "plain",
-"A": "be equipped with",
+"kind": "forced",
+"A": "be [equipped](/ɪkwˈɪpt/) with",
 "B": null
 },
 {

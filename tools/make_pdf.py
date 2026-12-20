@@ -83,7 +83,7 @@ for pno, (tx0, tx1, ty0, title) in enumerate(geo):
 
     # 안내 글씨 + 스피커
     cy = (rect.y0 + rect.y1) / 2
-    right = rect.x0 - 5
+    right = rect.x0 - max(5, gap)   # QR 둘레 흰 여백(표준은 네 칸)을 글씨 쪽에도 지킨다
     l1, f1 = "원어민 발음 듣기", 8.2
     l2, f2 = "폰 카메라로 찍어 보세요", 6.2
     w1, w2 = font.text_length(l1, f1), font.text_length(l2, f2)
