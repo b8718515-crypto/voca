@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5b4bd0">
+<title>엘보카 초등필수 1회차 발음 듣기 · 엘영어학원</title>
+<link rel="stylesheet" href="../../assets/app.css">
+</head>
+<body>
+
+<header class="top">
+  <img class="logo" src="../../assets/logo.png" alt="엘영어학원">
+  <div class="book">엘보카 초등필수</div>
+  <h1><b>1회차</b> 원어민 발음 듣기</h1>
+  <p class="meta">50단어 · 약 3분 · 단어마다 2번씩</p>
+</header>
+<section class="player" aria-label="재생">
+  <button type="button" id="play" class="play">▶ 전체 듣기</button>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <div class="row">
+    <span id="pos" class="pos">0 / 50</span>
+    <div class="speed" role="group" aria-label="빠르기">
+      <button type="button" data-rate="0.8">느리게</button><button type="button" data-rate="1" class="on">보통</button>
+    </div>
+  </div>
+  <p class="tip">단어를 누르면 그 단어만 다시 들려줘요.</p>
+</section>
+<ol class="words" id="words">
+<li><button type="button" data-i="0" aria-label="I am busy. 듣기"><span class="n">1</span><span class="en">I am busy.</span><span class="ko">나는 바빠.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="1" aria-label="You are brave. 듣기"><span class="n">2</span><span class="en">You are brave.</span><span class="ko">너는 용감해.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="2" aria-label="She is honest. 듣기"><span class="n">3</span><span class="en">She is honest.</span><span class="ko">그녀는 정직해.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="3" aria-label="He is lazy. 듣기"><span class="n">4</span><span class="en">He is lazy.</span><span class="ko">그는 게을러.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="4" aria-label="It is useful. 듣기"><span class="n">5</span><span class="en">It is useful.</span><span class="ko">그것은 유용해.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="5" aria-label="We are lucky. 듣기"><span class="n">6</span><span class="en">We are lucky.</span><span class="ko">우리는 운이 좋아.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="6" aria-label="They are tired. 듣기"><span class="n">7</span><span class="en">They are tired.</span><span class="ko">그들은 피곤하다.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="7" aria-label="my pencil 듣기"><span class="n">8</span><span class="en">my pencil</span><span class="ko">나의 연필</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="8" aria-label="our school 듣기"><span class="n">9</span><span class="en">our school</span><span class="ko">우리의 학교</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="9" aria-label="your friend 듣기"><span class="n">10</span><span class="en">your friend</span><span class="ko">너의 친구</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="10" aria-label="his attitude 듣기"><span class="n">11</span><span class="en">his attitude</span><span class="ko">그의 태도</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="11" aria-label="her umbrella 듣기"><span class="n">12</span><span class="en">her umbrella</span><span class="ko">그녀의 우산</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="12" aria-label="its tail 듣기"><span class="n">13</span><span class="en">its tail</span><span class="ko">그것의 꼬리</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="13" aria-label="their homework 듣기"><span class="n">14</span><span class="en">their homework</span><span class="ko">그들의 숙제</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="14" aria-label="You love me. 듣기"><span class="n">15</span><span class="en">You love me.</span><span class="ko">너는 나를 사랑해.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="15" aria-label="I trust you. 듣기"><span class="n">16</span><span class="en">I trust you.</span><span class="ko">나는 너를 믿어.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="16" aria-label="He loves her. 듣기"><span class="n">17</span><span class="en">He loves her.</span><span class="ko">그는 그녀를 사랑해.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="17" aria-label="I remember him. 듣기"><span class="n">18</span><span class="en">I remember him.</span><span class="ko">나는 그를 기억해.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="18" aria-label="I want it. 듣기"><span class="n">19</span><span class="en">I want it.</span><span class="ko">나는 그것을 원해.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="19" aria-label="He helped us. 듣기"><span class="n">20</span><span class="en">He helped us.</span><span class="ko">그가 우리를 도와줬다.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="20" aria-label="I saw them. 듣기"><span class="n">21</span><span class="en">I saw them.</span><span class="ko">나는 그들을 보았다.</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="21" aria-label="this book 듣기"><span class="n">22</span><span class="en">this book</span><span class="ko">이 책 (가까울 때)</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="22" aria-label="these books 듣기"><span class="n">23</span><span class="en">these books</span><span class="ko">이 책들 (가까울 때)</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="23" aria-label="that building 듣기"><span class="n">24</span><span class="en">that building</span><span class="ko">저 건물 (멀 때)</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="24" aria-label="those buildings 듣기"><span class="n">25</span><span class="en">those buildings</span><span class="ko">저 건물들 (멀 때)</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="25" aria-label="I 듣기"><span class="n">26</span><span class="en">I</span><span class="ko">나는</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="26" aria-label="my 듣기"><span class="n">27</span><span class="en">my</span><span class="ko">나의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="27" aria-label="me 듣기"><span class="n">28</span><span class="en">me</span><span class="ko">나를, 나에게</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="28" aria-label="mine 듣기"><span class="n">29</span><span class="en">mine</span><span class="ko">나의 것</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="29" aria-label="you 듣기"><span class="n">30</span><span class="en">you</span><span class="ko">너는, 너를</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="30" aria-label="your 듣기"><span class="n">31</span><span class="en">your</span><span class="ko">너의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="31" aria-label="yours 듣기"><span class="n">32</span><span class="en">yours</span><span class="ko">너의 것</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="32" aria-label="he 듣기"><span class="n">33</span><span class="en">he</span><span class="ko">그는</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="33" aria-label="his 듣기"><span class="n">34</span><span class="en">his</span><span class="ko">그의, 그의 것</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="34" aria-label="him 듣기"><span class="n">35</span><span class="en">him</span><span class="ko">그를, 그에게</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="35" aria-label="she 듣기"><span class="n">36</span><span class="en">she</span><span class="ko">그녀는</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="36" aria-label="her 듣기"><span class="n">37</span><span class="en">her</span><span class="ko">그녀를, 그녀의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="37" aria-label="hers 듣기"><span class="n">38</span><span class="en">hers</span><span class="ko">그녀의 것</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="38" aria-label="it 듣기"><span class="n">39</span><span class="en">it</span><span class="ko">그것은, 그것을</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="39" aria-label="its 듣기"><span class="n">40</span><span class="en">its</span><span class="ko">그것의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="40" aria-label="we 듣기"><span class="n">41</span><span class="en">we</span><span class="ko">우리는</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="41" aria-label="our 듣기"><span class="n">42</span><span class="en">our</span><span class="ko">우리의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="42" aria-label="us 듣기"><span class="n">43</span><span class="en">us</span><span class="ko">우리를, 우리에게</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="43" aria-label="ours 듣기"><span class="n">44</span><span class="en">ours</span><span class="ko">우리의 것</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="44" aria-label="they 듣기"><span class="n">45</span><span class="en">they</span><span class="ko">그들은, 그것들은</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="45" aria-label="their 듣기"><span class="n">46</span><span class="en">their</span><span class="ko">그들의, 그것들의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="46" aria-label="them 듣기"><span class="n">47</span><span class="en">them</span><span class="ko">그들을, 그들에게</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="47" aria-label="theirs 듣기"><span class="n">48</span><span class="en">theirs</span><span class="ko">그들의 것</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="48" aria-label="half 듣기"><span class="n">49</span><span class="en">half</span><span class="ko">반, 절반</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="49" aria-label="quarter 듣기"><span class="n">50</span><span class="en">quarter</span><span class="ko">4분의 1, 15분</span><span class="spk" aria-hidden="true"></span></button></li>
+</ol>
+<nav class="nav"><span></span><a href="../">전체 회차</a><a href="../2/">2회차 ▶</a></nav>
+<footer>엘영어학원 · 엘보카 초등필수<br><small>발음은 AI 음성으로 만들었어요.</small></footer>
+<audio id="all" src="all.mp3" preload="metadata"></audio>
+<audio id="one" preload="none"></audio>
+<script>window.DATA = {"title": "엘보카 초등필수 1회차", "duration": 180.58, "cues": [{"n": 1, "s": 0.6, "e": 2.84}, {"n": 2, "s": 4.44, "e": 6.866}, {"n": 3, "s": 8.466, "e": 11.036}, {"n": 4, "s": 12.636, "e": 15.17}, {"n": 5, "s": 16.77, "e": 19.12}, {"n": 6, "s": 20.72, "e": 23.104}, {"n": 7, "s": 24.704, "e": 27.165}, {"n": 8, "s": 28.765, "e": 30.991}, {"n": 9, "s": 32.591, "e": 34.713}, {"n": 10, "s": 36.313, "e": 38.432}, {"n": 11, "s": 40.032, "e": 42.462}, {"n": 12, "s": 44.062, "e": 46.316}, {"n": 13, "s": 47.916, "e": 50.02}, {"n": 14, "s": 51.62, "e": 53.893}, {"n": 15, "s": 55.493, "e": 57.626}, {"n": 16, "s": 59.226, "e": 61.451}, {"n": 17, "s": 63.051, "e": 65.122}, {"n": 18, "s": 66.722, "e": 69.155}, {"n": 19, "s": 70.755, "e": 72.685}, {"n": 20, "s": 74.285, "e": 76.554}, {"n": 21, "s": 78.154, "e": 80.308}, {"n": 22, "s": 81.908, "e": 84.019}, {"n": 23, "s": 85.619, "e": 87.87}, {"n": 24, "s": 89.47, "e": 91.582}, {"n": 25, "s": 93.182, "e": 95.729}, {"n": 26, "s": 97.329, "e": 98.732}, {"n": 27, "s": 100.332, "e": 102.074}, {"n": 28, "s": 103.674, "e": 105.43}, {"n": 29, "s": 107.03, "e": 108.825}, {"n": 30, "s": 110.425, "e": 112.138}, {"n": 31, "s": 113.738, "e": 115.529}, {"n": 32, "s": 117.129, "e": 119.108}, {"n": 33, "s": 120.708, "e": 122.393}, {"n": 34, "s": 123.993, "e": 125.821}, {"n": 35, "s": 127.421, "e": 129.074}, {"n": 36, "s": 130.674, "e": 132.419}, {"n": 37, "s": 134.019, "e": 135.742}, {"n": 38, "s": 137.342, "e": 139.196}, {"n": 39, "s": 140.796, "e": 142.326}, {"n": 40, "s": 143.926, "e": 145.566}, {"n": 41, "s": 147.166, "e": 148.903}, {"n": 42, "s": 150.503, "e": 152.244}, {"n": 43, "s": 153.844, "e": 155.514}, {"n": 44, "s": 157.114, "e": 159.043}, {"n": 45, "s": 160.643, "e": 162.298}, {"n": 46, "s": 163.898, "e": 165.551}, {"n": 47, "s": 167.151, "e": 168.876}, {"n": 48, "s": 170.476, "e": 172.312}, {"n": 49, "s": 173.912, "e": 175.58}, {"n": 50, "s": 177.18, "e": 178.975}]};</script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

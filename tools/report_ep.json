@@ -1,0 +1,301 @@
+{
+ "code": "ep",
+ "name": "엘보카 초등필수",
+ "total": 600,
+ "same_text": 557,
+ "same_sound": 43,
+ "remaining": [],
+ "other_method": {
+  "1-26 I": "tail:0",
+  "3-19 December": "long2:0",
+  "5-19 niece": "tail:0",
+  "5-22 doctor": "long2:0",
+  "6-46 different": "long2:0",
+  "11-6 between": "long2:0",
+  "11-14 than": "long2:0",
+  "11-19 because": "long2:0",
+  "12-33 be interested in": "long2:0"
+ },
+ "sound_list": [
+  [
+   "1-26",
+   "I",
+   "Aye."
+  ],
+  [
+   "1-31",
+   "your",
+   "You're"
+  ],
+  [
+   "1-42",
+   "our",
+   "hour."
+  ],
+  [
+   "1-44",
+   "ours",
+   "Hours."
+  ],
+  [
+   "1-46",
+   "their",
+   "There."
+  ],
+  [
+   "2-8",
+   "whose",
+   "Who's?"
+  ],
+  [
+   "3-20",
+   "zero",
+   "0"
+  ],
+  [
+   "3-22",
+   "two",
+   "2."
+  ],
+  [
+   "3-25",
+   "five",
+   "5."
+  ],
+  [
+   "3-26",
+   "six",
+   "6."
+  ],
+  [
+   "3-27",
+   "seven",
+   "7"
+  ],
+  [
+   "3-29",
+   "nine",
+   "9."
+  ],
+  [
+   "3-30",
+   "ten",
+   "10."
+  ],
+  [
+   "3-31",
+   "eleven",
+   "11"
+  ],
+  [
+   "3-32",
+   "twelve",
+   "12."
+  ],
+  [
+   "3-33",
+   "thirteen",
+   "13."
+  ],
+  [
+   "3-34",
+   "fourteen",
+   "14"
+  ],
+  [
+   "3-35",
+   "fifteen",
+   "15."
+  ],
+  [
+   "3-36",
+   "sixteen",
+   "16."
+  ],
+  [
+   "3-37",
+   "seventeen",
+   "17"
+  ],
+  [
+   "3-38",
+   "eighteen",
+   "18."
+  ],
+  [
+   "3-39",
+   "nineteen",
+   "19"
+  ],
+  [
+   "3-40",
+   "twenty",
+   "20."
+  ],
+  [
+   "3-41",
+   "thirty",
+   "30."
+  ],
+  [
+   "3-42",
+   "forty",
+   "40."
+  ],
+  [
+   "3-43",
+   "fifty",
+   "50"
+  ],
+  [
+   "3-44",
+   "sixty",
+   "60"
+  ],
+  [
+   "3-45",
+   "seventy",
+   "70"
+  ],
+  [
+   "3-46",
+   "eighty",
+   "80"
+  ],
+  [
+   "3-47",
+   "ninety",
+   "90."
+  ],
+  [
+   "3-48",
+   "one hundred",
+   "100."
+  ],
+  [
+   "3-49",
+   "one thousand",
+   "1,000"
+  ],
+  [
+   "3-50",
+   "one million",
+   "1 million"
+  ],
+  [
+   "5-15",
+   "aunt",
+   "Ant."
+  ],
+  [
+   "5-22",
+   "doctor",
+   "Dr."
+  ],
+  [
+   "6-27",
+   "bored",
+   "Board."
+  ],
+  [
+   "7-34",
+   "high",
+   "Hi."
+  ],
+  [
+   "7-39",
+   "meat",
+   "Meet."
+  ],
+  [
+   "8-24",
+   "fill",
+   "Phil."
+  ],
+  [
+   "9-8",
+   "roll",
+   "Role."
+  ],
+  [
+   "10-31",
+   "tear",
+   "Tier. Tear."
+  ],
+  [
+   "11-10",
+   "by",
+   "Bye."
+  ],
+  [
+   "11-11",
+   "for",
+   "Four."
+  ]
+ ],
+ "two_forms": [
+  "10-1 address",
+  "10-14 present",
+  "10-31 tear"
+ ],
+ "forced": [
+  "1-28 me",
+  "1-30 you",
+  "1-31 your",
+  "1-33 he",
+  "1-34 his",
+  "1-35 him",
+  "1-36 she",
+  "1-37 her",
+  "1-39 it",
+  "1-40 its",
+  "1-41 we",
+  "1-42 our",
+  "1-43 us",
+  "1-45 they",
+  "1-46 their",
+  "1-47 them",
+  "2-1 who",
+  "2-2 when",
+  "2-3 where",
+  "2-4 what",
+  "2-5 which",
+  "2-6 why",
+  "2-7 how",
+  "2-8 whose",
+  "2-11 cannot",
+  "2-17 should",
+  "2-25 used to",
+  "3-31 eleven",
+  "4-49 mouth",
+  "5-46 designer",
+  "5-50 guitar",
+  "6-42 complex",
+  "7-37 result",
+  "8-3 deliver",
+  "8-4 mistake",
+  "9-5 remember",
+  "9-6 repeat",
+  "9-17 perfect",
+  "9-19 delicious",
+  "9-31 use",
+  "9-37 receive",
+  "9-44 believe",
+  "9-48 develop",
+  "10-29 subject",
+  "11-4 before",
+  "11-6 between",
+  "11-11 for",
+  "11-12 from",
+  "11-14 than",
+  "11-16 with",
+  "11-17 on",
+  "11-19 because",
+  "11-20 but",
+  "11-21 and",
+  "11-22 or",
+  "11-23 if",
+  "11-24 so",
+  "12-22 electricity"
+ ]
+}

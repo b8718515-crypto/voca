@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5b4bd0">
+<title>엘보카 중등필수 3회차 발음 듣기 · 엘영어학원</title>
+<link rel="stylesheet" href="../../assets/app.css">
+</head>
+<body>
+
+<header class="top">
+  <img class="logo" src="../../assets/logo.png" alt="엘영어학원">
+  <div class="book">엘보카 중등필수</div>
+  <h1><b>3회차</b> 원어민 발음 듣기</h1>
+  <p class="meta">50단어 · 약 3분 · 단어마다 2번씩</p>
+</header>
+<section class="player" aria-label="재생">
+  <button type="button" id="play" class="play">▶ 전체 듣기</button>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <div class="row">
+    <span id="pos" class="pos">0 / 50</span>
+    <div class="speed" role="group" aria-label="빠르기">
+      <button type="button" data-rate="0.8">느리게</button><button type="button" data-rate="1" class="on">보통</button>
+    </div>
+  </div>
+  <p class="tip">단어를 누르면 그 단어만 다시 들려줘요.</p>
+</section>
+<ol class="words" id="words">
+<li><button type="button" data-i="0" aria-label="frustrate 듣기"><span class="n">1</span><span class="en">frustrate</span><span class="ko">좌절시키다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="1" aria-label="emotional 듣기"><span class="n">2</span><span class="en">emotional</span><span class="ko">감정적인</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="2" aria-label="capacity 듣기"><span class="n">3</span><span class="en">capacity</span><span class="ko">(받아들이는)양, 수용력</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="3" aria-label="in order to 듣기"><span class="n">4</span><span class="en">in order to</span><span class="ko">~하기 위해서</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="4" aria-label="response 듣기"><span class="n">5</span><span class="en">response</span><span class="ko">반응, 대답</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="5" aria-label="respond 듣기"><span class="n">6</span><span class="en">respond</span><span class="ko">반응/대답하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="6" aria-label="necessary 듣기"><span class="n">7</span><span class="en">necessary</span><span class="ko">필요한</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="7" aria-label="unnecessary 듣기"><span class="n">8</span><span class="en">unnecessary</span><span class="ko">불필요한</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="8" aria-label="continent 듣기"><span class="n">9</span><span class="en">continent</span><span class="ko">대륙</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="9" aria-label="pause 듣기"><span class="n">10</span><span class="en">pause</span><span class="ko">멈추다, 멈춤</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="10" aria-label="evaluate 듣기"><span class="n">11</span><span class="en">evaluate</span><span class="ko">평가하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="11" aria-label="be located in 듣기"><span class="n">12</span><span class="en">be located in</span><span class="ko">~에 위치해 있다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="12" aria-label="emphasize 듣기"><span class="n">13</span><span class="en">emphasize</span><span class="ko">강조하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="13" aria-label="tense 듣기"><span class="n">14</span><span class="en">tense</span><span class="ko">긴장한</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="14" aria-label="adequate 듣기"><span class="n">15</span><span class="en">adequate</span><span class="ko">충분한</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="15" aria-label="costly 듣기"><span class="n">16</span><span class="en">costly</span><span class="ko">비싼, 대가가 큰</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="16" aria-label="accommodation 듣기"><span class="n">17</span><span class="en">accommodation</span><span class="ko">숙소, 숙박시설</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="17" aria-label="similarity 듣기"><span class="n">18</span><span class="en">similarity</span><span class="ko">유사성</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="18" aria-label="enormous 듣기"><span class="n">19</span><span class="en">enormous</span><span class="ko">엄청난</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="19" aria-label="explanation 듣기"><span class="n">20</span><span class="en">explanation</span><span class="ko">설명</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="20" aria-label="moment 듣기"><span class="n">21</span><span class="en">moment</span><span class="ko">순간, 잠시</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="21" aria-label="departure 듣기"><span class="n">22</span><span class="en">departure</span><span class="ko">떠남, 출발</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="22" aria-label="frequent 듣기"><span class="n">23</span><span class="en">frequent</span><span class="ko">빈번한</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="23" aria-label="priority 듣기"><span class="n">24</span><span class="en">priority</span><span class="ko">우선순위</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="24" aria-label="attractive 듣기"><span class="n">25</span><span class="en">attractive</span><span class="ko">매력적인</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="25" aria-label="interact 듣기"><span class="n">26</span><span class="en">interact</span><span class="ko">상호작용하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="26" aria-label="interaction 듣기"><span class="n">27</span><span class="en">interaction</span><span class="ko">상호작용</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="27" aria-label="manufacture 듣기"><span class="n">28</span><span class="en">manufacture</span><span class="ko">생산하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="28" aria-label="manufacturer 듣기"><span class="n">29</span><span class="en">manufacturer</span><span class="ko">제조업자</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="29" aria-label="destroy 듣기"><span class="n">30</span><span class="en">destroy</span><span class="ko">파괴하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="30" aria-label="destruction 듣기"><span class="n">31</span><span class="en">destruction</span><span class="ko">파괴</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="31" aria-label="sense of belonging 듣기"><span class="n">32</span><span class="en">sense of belonging</span><span class="ko">소속감</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="32" aria-label="brief summary 듣기"><span class="n">33</span><span class="en">brief summary</span><span class="ko">간단한 요약</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="33" aria-label="accurate analysis 듣기"><span class="n">34</span><span class="en">accurate analysis</span><span class="ko">정확한 분석</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="34" aria-label="establish 듣기"><span class="n">35</span><span class="en">establish</span><span class="ko">설립/확립하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="35" aria-label="bow and arrow 듣기"><span class="n">36</span><span class="en">bow and arrow</span><span class="ko">활과 화살</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="36" aria-label="demand and supply 듣기"><span class="n">37</span><span class="en">demand and supply</span><span class="ko">수요와 공급</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="37" aria-label="vending machine 듣기"><span class="n">38</span><span class="en">vending machine</span><span class="ko">자동 판매기</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="38" aria-label="lost and found 듣기"><span class="n">39</span><span class="en">lost and found</span><span class="ko">분실물 보관소</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="39" aria-label="tip of iceberg 듣기"><span class="n">40</span><span class="en">tip of iceberg</span><span class="ko">빙산의 일각</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="40" aria-label="demand apology 듣기"><span class="n">41</span><span class="en">demand apology</span><span class="ko">사과를 요구하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="41" aria-label="raise a child 듣기"><span class="n">42</span><span class="en">raise a child</span><span class="ko">아이를 기르다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="42" aria-label="retire early 듣기"><span class="n">43</span><span class="en">retire early</span><span class="ko">일찍 은퇴하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="43" aria-label="dry soil 듣기"><span class="n">44</span><span class="en">dry soil</span><span class="ko">건조한 토양</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="44" aria-label="follow tradition 듣기"><span class="n">45</span><span class="en">follow tradition</span><span class="ko">전통을 따르다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="45" aria-label="run the restaurant 듣기"><span class="n">46</span><span class="en">run the restaurant</span><span class="ko">그 식당을 운영하다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="46" aria-label="expensive jewelry 듣기"><span class="n">47</span><span class="en">expensive jewelry</span><span class="ko">비싼 보석</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="47" aria-label="nature conservation 듣기"><span class="n">48</span><span class="en">nature conservation</span><span class="ko">자연보호</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="48" aria-label="something positive 듣기"><span class="n">49</span><span class="en">something positive</span><span class="ko">긍정적인 어떤 것</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="49" aria-label="principal theory 듣기"><span class="n">50</span><span class="en">principal theory</span><span class="ko">주요한 이론</span><span class="spk" aria-hidden="true"></span></button></li>
+</ol>
+<nav class="nav"><a href="../2/">◀ 2회차</a><a href="../">전체 회차</a><a href="../4/">4회차 ▶</a></nav>
+<footer>엘영어학원 · 엘보카 중등필수<br><small>발음은 AI 음성으로 만들었어요.</small></footer>
+<audio id="all" src="all.mp3" preload="metadata"></audio>
+<audio id="one" preload="none"></audio>
+<script>window.DATA = {"title": "엘보카 중등필수 3회차", "duration": 201.51, "cues": [{"n": 1, "s": 0.6, "e": 2.654}, {"n": 2, "s": 4.254, "e": 6.395}, {"n": 3, "s": 7.995, "e": 10.217}, {"n": 4, "s": 11.817, "e": 14.222}, {"n": 5, "s": 15.822, "e": 18.046}, {"n": 6, "s": 19.645, "e": 21.834}, {"n": 7, "s": 23.434, "e": 25.645}, {"n": 8, "s": 27.245, "e": 29.829}, {"n": 9, "s": 31.429, "e": 33.616}, {"n": 10, "s": 35.216, "e": 37.158}, {"n": 11, "s": 38.758, "e": 40.978}, {"n": 12, "s": 42.578, "e": 45.155}, {"n": 13, "s": 46.755, "e": 49.116}, {"n": 14, "s": 50.716, "e": 52.527}, {"n": 15, "s": 54.127, "e": 55.998}, {"n": 16, "s": 57.598, "e": 59.62}, {"n": 17, "s": 61.22, "e": 63.847}, {"n": 18, "s": 65.447, "e": 67.794}, {"n": 19, "s": 69.394, "e": 71.665}, {"n": 20, "s": 73.264, "e": 75.873}, {"n": 21, "s": 77.473, "e": 79.313}, {"n": 22, "s": 80.913, "e": 83.059}, {"n": 23, "s": 84.659, "e": 86.767}, {"n": 24, "s": 88.367, "e": 90.544}, {"n": 25, "s": 92.144, "e": 94.381}, {"n": 26, "s": 95.981, "e": 98.075}, {"n": 27, "s": 99.675, "e": 101.989}, {"n": 28, "s": 103.589, "e": 106.026}, {"n": 29, "s": 107.626, "e": 110.092}, {"n": 30, "s": 111.692, "e": 113.77}, {"n": 31, "s": 115.37, "e": 117.64}, {"n": 32, "s": 119.24, "e": 122.076}, {"n": 33, "s": 123.676, "e": 126.069}, {"n": 34, "s": 127.669, "e": 130.711}, {"n": 35, "s": 132.311, "e": 134.507}, {"n": 36, "s": 136.107, "e": 138.426}, {"n": 37, "s": 140.026, "e": 143.299}, {"n": 38, "s": 144.899, "e": 147.61}, {"n": 39, "s": 149.21, "e": 152.256}, {"n": 40, "s": 153.856, "e": 156.468}, {"n": 41, "s": 158.068, "e": 160.84}, {"n": 42, "s": 162.44, "e": 165.01}, {"n": 43, "s": 166.61, "e": 169.362}, {"n": 44, "s": 170.962, "e": 173.237}, {"n": 45, "s": 174.837, "e": 177.61}, {"n": 46, "s": 179.21, "e": 181.928}, {"n": 47, "s": 183.528, "e": 186.689}, {"n": 48, "s": 188.289, "e": 191.58}, {"n": 49, "s": 193.18, "e": 195.856}, {"n": 50, "s": 197.456, "e": 199.914}]};</script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

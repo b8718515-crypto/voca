@@ -1,0 +1,4802 @@
+[
+{
+"day": 1,
+"n": 1,
+"eng": "aggressive",
+"kind": "plain",
+"A": "aggressive",
+"B": null
+},
+{
+"day": 1,
+"n": 2,
+"eng": "purchase",
+"kind": "plain",
+"A": "purchase",
+"B": null
+},
+{
+"day": 1,
+"n": 3,
+"eng": "reveal",
+"kind": "forced",
+"A": "[reveal](/ɹɪvˈil/)",
+"B": null
+},
+{
+"day": 1,
+"n": 4,
+"eng": "surround",
+"kind": "plain",
+"A": "surround",
+"B": null
+},
+{
+"day": 1,
+"n": 5,
+"eng": "surrounding",
+"kind": "plain",
+"A": "surrounding",
+"B": null
+},
+{
+"day": 1,
+"n": 6,
+"eng": "surroundings",
+"kind": "plain",
+"A": "surroundings",
+"B": null
+},
+{
+"day": 1,
+"n": 7,
+"eng": "behavior",
+"kind": "forced",
+"A": "[behavior](/bɪhˈAvjəɹ/)",
+"B": null
+},
+{
+"day": 1,
+"n": 8,
+"eng": "behave",
+"kind": "forced",
+"A": "[behave](/bɪhˈAv/)",
+"B": null
+},
+{
+"day": 1,
+"n": 9,
+"eng": "consumer",
+"kind": "plain",
+"A": "consumer",
+"B": null
+},
+{
+"day": 1,
+"n": 10,
+"eng": "consumption",
+"kind": "plain",
+"A": "consumption",
+"B": null
+},
+{
+"day": 1,
+"n": 11,
+"eng": "consume",
+"kind": "plain",
+"A": "consume",
+"B": null
+},
+{
+"day": 1,
+"n": 12,
+"eng": "process",
+"kind": "plain",
+"A": "process",
+"B": null
+},
+{
+"day": 1,
+"n": 13,
+"eng": "proceed",
+"kind": "plain",
+"A": "proceed",
+"B": null
+},
+{
+"day": 1,
+"n": 14,
+"eng": "provide",
+"kind": "plain",
+"A": "provide",
+"B": null
+},
+{
+"day": 1,
+"n": 15,
+"eng": "interpret",
+"kind": "plain",
+"A": "interpret",
+"B": null
+},
+{
+"day": 1,
+"n": 16,
+"eng": "concentrate on",
+"kind": "plain",
+"A": "concentrate on",
+"B": null
+},
+{
+"day": 1,
+"n": 17,
+"eng": "consider",
+"kind": "plain",
+"A": "consider",
+"B": null
+},
+{
+"day": 1,
+"n": 18,
+"eng": "consideration",
+"kind": "plain",
+"A": "consideration",
+"B": null
+},
+{
+"day": 1,
+"n": 19,
+"eng": "considerable",
+"kind": "plain",
+"A": "considerable",
+"B": null
+},
+{
+"day": 1,
+"n": 20,
+"eng": "considerate",
+"kind": "plain",
+"A": "considerate",
+"B": null
+},
+{
+"day": 1,
+"n": 21,
+"eng": "cancer cell",
+"kind": "plain",
+"A": "cancer cell",
+"B": null
+},
+{
+"day": 1,
+"n": 22,
+"eng": "loss",
+"kind": "plain",
+"A": "loss",
+"B": null
+},
+{
+"day": 1,
+"n": 23,
+"eng": "be aware of",
+"kind": "plain",
+"A": "be aware of",
+"B": null
+},
+{
+"day": 1,
+"n": 24,
+"eng": "eliminate",
+"kind": "forced",
+"A": "[eliminate](/ɪlˈɪmənˌAt/)",
+"B": null
+},
+{
+"day": 1,
+"n": 25,
+"eng": "identical",
+"kind": "plain",
+"A": "identical",
+"B": null
+},
+{
+"day": 1,
+"n": 26,
+"eng": "urban",
+"kind": "plain",
+"A": "urban",
+"B": null
+},
+{
+"day": 1,
+"n": 27,
+"eng": "rural",
+"kind": "plain",
+"A": "rural",
+"B": null
+},
+{
+"day": 1,
+"n": 28,
+"eng": "incredible",
+"kind": "plain",
+"A": "incredible",
+"B": null
+},
+{
+"day": 1,
+"n": 29,
+"eng": "heavy atmosphere",
+"kind": "plain",
+"A": "heavy atmosphere",
+"B": null
+},
+{
+"day": 1,
+"n": 30,
+"eng": "fundamental cause",
+"kind": "plain",
+"A": "fundamental cause",
+"B": null
+},
+{
+"day": 1,
+"n": 31,
+"eng": "death penalty",
+"kind": "plain",
+"A": "death penalty",
+"B": null
+},
+{
+"day": 1,
+"n": 32,
+"eng": "greedy businessman",
+"kind": "plain",
+"A": "greedy businessman",
+"B": null
+},
+{
+"day": 1,
+"n": 33,
+"eng": "reject the offer",
+"kind": "forced",
+"A": "[reject](/ɹəʤˈɛkt/) the offer",
+"B": null
+},
+{
+"day": 1,
+"n": 34,
+"eng": "except for Sunday",
+"kind": "plain",
+"A": "except for Sunday",
+"B": null
+},
+{
+"day": 1,
+"n": 35,
+"eng": "open a bank account",
+"kind": "plain",
+"A": "open a bank account",
+"B": null
+},
+{
+"day": 1,
+"n": 36,
+"eng": "sunrise and sunset",
+"kind": "plain",
+"A": "sunrise and sunset",
+"B": null
+},
+{
+"day": 1,
+"n": 37,
+"eng": "vacuum cleaner",
+"kind": "plain",
+"A": "vacuum cleaner",
+"B": null
+},
+{
+"day": 1,
+"n": 38,
+"eng": "practical knowledge",
+"kind": "plain",
+"A": "practical knowledge",
+"B": null
+},
+{
+"day": 1,
+"n": 39,
+"eng": "old monk",
+"kind": "plain",
+"A": "old monk",
+"B": null
+},
+{
+"day": 1,
+"n": 40,
+"eng": "disgusting taste",
+"kind": "plain",
+"A": "disgusting taste",
+"B": null
+},
+{
+"day": 1,
+"n": 41,
+"eng": "first attempt",
+"kind": "plain",
+"A": "first attempt",
+"B": null
+},
+{
+"day": 1,
+"n": 42,
+"eng": "bold explorer",
+"kind": "plain",
+"A": "bold explorer",
+"B": null
+},
+{
+"day": 1,
+"n": 43,
+"eng": "visa extension",
+"kind": "plain",
+"A": "visa extension",
+"B": null
+},
+{
+"day": 1,
+"n": 44,
+"eng": "vain hope",
+"kind": "plain",
+"A": "vain hope",
+"B": null
+},
+{
+"day": 1,
+"n": 45,
+"eng": "raw fish",
+"kind": "plain",
+"A": "raw fish",
+"B": null
+},
+{
+"day": 1,
+"n": 46,
+"eng": "raw material",
+"kind": "plain",
+"A": "raw material",
+"B": null
+},
+{
+"day": 1,
+"n": 47,
+"eng": "living creature",
+"kind": "plain",
+"A": "living creature",
+"B": null
+},
+{
+"day": 1,
+"n": 48,
+"eng": "cold audience",
+"kind": "plain",
+"A": "cold audience",
+"B": null
+},
+{
+"day": 1,
+"n": 49,
+"eng": "detailed information",
+"kind": "plain",
+"A": "detailed information",
+"B": null
+},
+{
+"day": 1,
+"n": 50,
+"eng": "serious misunderstanding",
+"kind": "plain",
+"A": "serious misunderstanding",
+"B": null
+},
+{
+"day": 2,
+"n": 1,
+"eng": "product",
+"kind": "plain",
+"A": "product",
+"B": null
+},
+{
+"day": 2,
+"n": 2,
+"eng": "produce",
+"kind": "forced",
+"A": "[produce](/pɹədˈus/)",
+"B": null
+},
+{
+"day": 2,
+"n": 3,
+"eng": "production",
+"kind": "plain",
+"A": "production",
+"B": null
+},
+{
+"day": 2,
+"n": 4,
+"eng": "productive",
+"kind": "plain",
+"A": "productive",
+"B": null
+},
+{
+"day": 2,
+"n": 5,
+"eng": "create",
+"kind": "plain",
+"A": "create",
+"B": null
+},
+{
+"day": 2,
+"n": 6,
+"eng": "creative",
+"kind": "plain",
+"A": "creative",
+"B": null
+},
+{
+"day": 2,
+"n": 7,
+"eng": "creativity",
+"kind": "plain",
+"A": "creativity",
+"B": null
+},
+{
+"day": 2,
+"n": 8,
+"eng": "creature",
+"kind": "plain",
+"A": "creature",
+"B": null
+},
+{
+"day": 2,
+"n": 9,
+"eng": "creation",
+"kind": "plain",
+"A": "creation",
+"B": null
+},
+{
+"day": 2,
+"n": 10,
+"eng": "ethic",
+"kind": "plain",
+"A": "ethic",
+"B": null
+},
+{
+"day": 2,
+"n": 11,
+"eng": "ethics",
+"kind": "plain",
+"A": "ethics",
+"B": null
+},
+{
+"day": 2,
+"n": 12,
+"eng": "relationship",
+"kind": "forced",
+"A": "[relationship](/ɹɪlˈAʃənʃˌɪp/)",
+"B": null
+},
+{
+"day": 2,
+"n": 13,
+"eng": "relative",
+"kind": "plain",
+"A": "relative",
+"B": null
+},
+{
+"day": 2,
+"n": 14,
+"eng": "candidate",
+"kind": "plain",
+"A": "candidate",
+"B": null
+},
+{
+"day": 2,
+"n": 15,
+"eng": "infect",
+"kind": "plain",
+"A": "infect",
+"B": null
+},
+{
+"day": 2,
+"n": 16,
+"eng": "objective",
+"kind": "plain",
+"A": "objective",
+"B": null
+},
+{
+"day": 2,
+"n": 17,
+"eng": "subjective",
+"kind": "plain",
+"A": "subjective",
+"B": null
+},
+{
+"day": 2,
+"n": 18,
+"eng": "practical",
+"kind": "plain",
+"A": "practical",
+"B": null
+},
+{
+"day": 2,
+"n": 19,
+"eng": "actually",
+"kind": "plain",
+"A": "actually",
+"B": null
+},
+{
+"day": 2,
+"n": 20,
+"eng": "insult",
+"kind": "forced",
+"A": "[insult](/ˈɪnsˌʌlt/)",
+"B": null
+},
+{
+"day": 2,
+"n": 21,
+"eng": "simulate",
+"kind": "plain",
+"A": "simulate",
+"B": null
+},
+{
+"day": 2,
+"n": 22,
+"eng": "disappointed",
+"kind": "plain",
+"A": "disappointed",
+"B": null
+},
+{
+"day": 2,
+"n": 23,
+"eng": "equipment",
+"kind": "forced",
+"A": "[equipment](/ɪkwˈɪpmənt/)",
+"B": null
+},
+{
+"day": 2,
+"n": 24,
+"eng": "timber",
+"kind": "plain",
+"A": "timber",
+"B": null
+},
+{
+"day": 2,
+"n": 25,
+"eng": "exchange",
+"kind": "plain",
+"A": "exchange",
+"B": null
+},
+{
+"day": 2,
+"n": 26,
+"eng": "tourist",
+"kind": "plain",
+"A": "tourist",
+"B": null
+},
+{
+"day": 2,
+"n": 27,
+"eng": "tourist attraction",
+"kind": "plain",
+"A": "tourist attraction",
+"B": null
+},
+{
+"day": 2,
+"n": 28,
+"eng": "tourism",
+"kind": "plain",
+"A": "tourism",
+"B": null
+},
+{
+"day": 2,
+"n": 29,
+"eng": "compose",
+"kind": "plain",
+"A": "compose",
+"B": null
+},
+{
+"day": 2,
+"n": 30,
+"eng": "composer",
+"kind": "plain",
+"A": "composer",
+"B": null
+},
+{
+"day": 2,
+"n": 31,
+"eng": "correct",
+"kind": "plain",
+"A": "correct",
+"B": null
+},
+{
+"day": 2,
+"n": 32,
+"eng": "device",
+"kind": "forced",
+"A": "[device](/dɪvˈIs/)",
+"B": null
+},
+{
+"day": 2,
+"n": 33,
+"eng": "devise",
+"kind": "forced",
+"A": "[devise](/dɪvˈIz/)",
+"B": null
+},
+{
+"day": 2,
+"n": 34,
+"eng": "ripe fruits",
+"kind": "plain",
+"A": "ripe fruits",
+"B": null
+},
+{
+"day": 2,
+"n": 35,
+"eng": "employ a lawyer",
+"kind": "plain",
+"A": "employ a lawyer",
+"B": null
+},
+{
+"day": 2,
+"n": 36,
+"eng": "expert advice",
+"kind": "plain",
+"A": "expert advice",
+"B": null
+},
+{
+"day": 2,
+"n": 37,
+"eng": "soccer referee",
+"kind": "plain",
+"A": "soccer referee",
+"B": null
+},
+{
+"day": 2,
+"n": 38,
+"eng": "charity event",
+"kind": "plain",
+"A": "charity event",
+"B": null
+},
+{
+"day": 2,
+"n": 39,
+"eng": "bride and groom",
+"kind": "plain",
+"A": "bride and groom",
+"B": null
+},
+{
+"day": 2,
+"n": 40,
+"eng": "washing machine",
+"kind": "plain",
+"A": "washing machine",
+"B": null
+},
+{
+"day": 2,
+"n": 41,
+"eng": "odd number",
+"kind": "plain",
+"A": "odd number",
+"B": null
+},
+{
+"day": 2,
+"n": 42,
+"eng": "even number",
+"kind": "plain",
+"A": "even number",
+"B": null
+},
+{
+"day": 2,
+"n": 43,
+"eng": "regular exercise",
+"kind": "plain",
+"A": "regular exercise",
+"B": null
+},
+{
+"day": 2,
+"n": 44,
+"eng": "tropical island",
+"kind": "plain",
+"A": "tropical island",
+"B": null
+},
+{
+"day": 2,
+"n": 45,
+"eng": "work and leisure",
+"kind": "plain",
+"A": "work and leisure",
+"B": null
+},
+{
+"day": 2,
+"n": 46,
+"eng": "heavy traffic",
+"kind": "plain",
+"A": "heavy traffic",
+"B": null
+},
+{
+"day": 2,
+"n": 47,
+"eng": "traffic jam",
+"kind": "plain",
+"A": "traffic jam",
+"B": null
+},
+{
+"day": 2,
+"n": 48,
+"eng": "dairy product",
+"kind": "plain",
+"A": "dairy product",
+"B": null
+},
+{
+"day": 2,
+"n": 49,
+"eng": "wide range",
+"kind": "plain",
+"A": "wide range",
+"B": null
+},
+{
+"day": 2,
+"n": 50,
+"eng": "include tax",
+"kind": "plain",
+"A": "include tax",
+"B": null
+},
+{
+"day": 3,
+"n": 1,
+"eng": "frustrate",
+"kind": "plain",
+"A": "frustrate",
+"B": null
+},
+{
+"day": 3,
+"n": 2,
+"eng": "emotional",
+"kind": "forced",
+"A": "[emotional](/ɪmˈOʃᵊnəl/)",
+"B": null
+},
+{
+"day": 3,
+"n": 3,
+"eng": "capacity",
+"kind": "plain",
+"A": "capacity",
+"B": null
+},
+{
+"day": 3,
+"n": 4,
+"eng": "in order to",
+"kind": "plain",
+"A": "in order to",
+"B": null
+},
+{
+"day": 3,
+"n": 5,
+"eng": "response",
+"kind": "forced",
+"A": "[response](/ɹɪspˈɑns/)",
+"B": null
+},
+{
+"day": 3,
+"n": 6,
+"eng": "respond",
+"kind": "forced",
+"A": "[respond](/ɹɪspˈɑnd/)",
+"B": null
+},
+{
+"day": 3,
+"n": 7,
+"eng": "necessary",
+"kind": "plain",
+"A": "necessary",
+"B": null
+},
+{
+"day": 3,
+"n": 8,
+"eng": "unnecessary",
+"kind": "plain",
+"A": "unnecessary",
+"B": null
+},
+{
+"day": 3,
+"n": 9,
+"eng": "continent",
+"kind": "plain",
+"A": "continent",
+"B": null
+},
+{
+"day": 3,
+"n": 10,
+"eng": "pause",
+"kind": "plain",
+"A": "pause",
+"B": null
+},
+{
+"day": 3,
+"n": 11,
+"eng": "evaluate",
+"kind": "forced",
+"A": "[evaluate](/ɪvˈæljʊˌAt/)",
+"B": null
+},
+{
+"day": 3,
+"n": 12,
+"eng": "be located in",
+"kind": "plain",
+"A": "be located in",
+"B": null
+},
+{
+"day": 3,
+"n": 13,
+"eng": "emphasize",
+"kind": "plain",
+"A": "emphasize",
+"B": null
+},
+{
+"day": 3,
+"n": 14,
+"eng": "tense",
+"kind": "plain",
+"A": "tense",
+"B": null
+},
+{
+"day": 3,
+"n": 15,
+"eng": "adequate",
+"kind": "plain",
+"A": "adequate",
+"B": null
+},
+{
+"day": 3,
+"n": 16,
+"eng": "costly",
+"kind": "plain",
+"A": "costly",
+"B": null
+},
+{
+"day": 3,
+"n": 17,
+"eng": "accommodation",
+"kind": "plain",
+"A": "accommodation",
+"B": null
+},
+{
+"day": 3,
+"n": 18,
+"eng": "similarity",
+"kind": "plain",
+"A": "similarity",
+"B": null
+},
+{
+"day": 3,
+"n": 19,
+"eng": "enormous",
+"kind": "plain",
+"A": "enormous",
+"B": null
+},
+{
+"day": 3,
+"n": 20,
+"eng": "explanation",
+"kind": "plain",
+"A": "explanation",
+"B": null
+},
+{
+"day": 3,
+"n": 21,
+"eng": "moment",
+"kind": "plain",
+"A": "moment",
+"B": null
+},
+{
+"day": 3,
+"n": 22,
+"eng": "departure",
+"kind": "forced",
+"A": "[departure](/dɪpˈɑɹʧəɹ/)",
+"B": null
+},
+{
+"day": 3,
+"n": 23,
+"eng": "frequent",
+"kind": "plain",
+"A": "frequent",
+"B": null
+},
+{
+"day": 3,
+"n": 24,
+"eng": "priority",
+"kind": "plain",
+"A": "priority",
+"B": null
+},
+{
+"day": 3,
+"n": 25,
+"eng": "attractive",
+"kind": "plain",
+"A": "attractive",
+"B": null
+},
+{
+"day": 3,
+"n": 26,
+"eng": "interact",
+"kind": "plain",
+"A": "interact",
+"B": null
+},
+{
+"day": 3,
+"n": 27,
+"eng": "interaction",
+"kind": "plain",
+"A": "interaction",
+"B": null
+},
+{
+"day": 3,
+"n": 28,
+"eng": "manufacture",
+"kind": "plain",
+"A": "manufacture",
+"B": null
+},
+{
+"day": 3,
+"n": 29,
+"eng": "manufacturer",
+"kind": "plain",
+"A": "manufacturer",
+"B": null
+},
+{
+"day": 3,
+"n": 30,
+"eng": "destroy",
+"kind": "forced",
+"A": "[destroy](/dɪstɹˈY/)",
+"B": null
+},
+{
+"day": 3,
+"n": 31,
+"eng": "destruction",
+"kind": "forced",
+"A": "[destruction](/dɪstɹˈʌkʃən/)",
+"B": null
+},
+{
+"day": 3,
+"n": 32,
+"eng": "sense of belonging",
+"kind": "plain",
+"A": "sense of belonging",
+"B": null
+},
+{
+"day": 3,
+"n": 33,
+"eng": "brief summary",
+"kind": "plain",
+"A": "brief summary",
+"B": null
+},
+{
+"day": 3,
+"n": 34,
+"eng": "accurate analysis",
+"kind": "plain",
+"A": "accurate analysis",
+"B": null
+},
+{
+"day": 3,
+"n": 35,
+"eng": "establish",
+"kind": "forced",
+"A": "[establish](/ɪstˈæblɪʃ/)",
+"B": null
+},
+{
+"day": 3,
+"n": 36,
+"eng": "bow and arrow",
+"kind": "forced",
+"A": "[bow](/bˈO/) and arrow",
+"B": null
+},
+{
+"day": 3,
+"n": 37,
+"eng": "demand and supply",
+"kind": "plain",
+"A": "demand and supply",
+"B": null
+},
+{
+"day": 3,
+"n": 38,
+"eng": "vending machine",
+"kind": "plain",
+"A": "vending machine",
+"B": null
+},
+{
+"day": 3,
+"n": 39,
+"eng": "lost and found",
+"kind": "plain",
+"A": "lost and found",
+"B": null
+},
+{
+"day": 3,
+"n": 40,
+"eng": "tip of iceberg",
+"kind": "plain",
+"A": "tip of iceberg",
+"B": null
+},
+{
+"day": 3,
+"n": 41,
+"eng": "demand apology",
+"kind": "plain",
+"A": "demand apology",
+"B": null
+},
+{
+"day": 3,
+"n": 42,
+"eng": "raise a child",
+"kind": "plain",
+"A": "raise a child",
+"B": null
+},
+{
+"day": 3,
+"n": 43,
+"eng": "retire early",
+"kind": "plain",
+"A": "retire early",
+"B": null
+},
+{
+"day": 3,
+"n": 44,
+"eng": "dry soil",
+"kind": "plain",
+"A": "dry soil",
+"B": null
+},
+{
+"day": 3,
+"n": 45,
+"eng": "follow tradition",
+"kind": "plain",
+"A": "follow tradition",
+"B": null
+},
+{
+"day": 3,
+"n": 46,
+"eng": "run the restaurant",
+"kind": "plain",
+"A": "run the restaurant",
+"B": null
+},
+{
+"day": 3,
+"n": 47,
+"eng": "expensive jewelry",
+"kind": "plain",
+"A": "expensive jewelry",
+"B": null
+},
+{
+"day": 3,
+"n": 48,
+"eng": "nature conservation",
+"kind": "plain",
+"A": "nature conservation",
+"B": null
+},
+{
+"day": 3,
+"n": 49,
+"eng": "something positive",
+"kind": "plain",
+"A": "something positive",
+"B": null
+},
+{
+"day": 3,
+"n": 50,
+"eng": "principal theory",
+"kind": "plain",
+"A": "principal theory",
+"B": null
+},
+{
+"day": 4,
+"n": 1,
+"eng": "glacier",
+"kind": "plain",
+"A": "glacier",
+"B": null
+},
+{
+"day": 4,
+"n": 2,
+"eng": "environmental",
+"kind": "forced",
+"A": "[environmental](/ɪnvˌIɹənmˈɛntᵊl/)",
+"B": null
+},
+{
+"day": 4,
+"n": 3,
+"eng": "suggest",
+"kind": "plain",
+"A": "suggest",
+"B": null
+},
+{
+"day": 4,
+"n": 4,
+"eng": "suggestion",
+"kind": "plain",
+"A": "suggestion",
+"B": null
+},
+{
+"day": 4,
+"n": 5,
+"eng": "policy",
+"kind": "plain",
+"A": "policy",
+"B": null
+},
+{
+"day": 4,
+"n": 6,
+"eng": "political",
+"kind": "plain",
+"A": "political",
+"B": null
+},
+{
+"day": 4,
+"n": 7,
+"eng": "politics",
+"kind": "plain",
+"A": "politics",
+"B": null
+},
+{
+"day": 4,
+"n": 8,
+"eng": "starvation",
+"kind": "plain",
+"A": "starvation",
+"B": null
+},
+{
+"day": 4,
+"n": 9,
+"eng": "complicated",
+"kind": "plain",
+"A": "complicated",
+"B": null
+},
+{
+"day": 4,
+"n": 10,
+"eng": "communicate with",
+"kind": "plain",
+"A": "communicate with",
+"B": null
+},
+{
+"day": 4,
+"n": 11,
+"eng": "communicate",
+"kind": "plain",
+"A": "communicate",
+"B": null
+},
+{
+"day": 4,
+"n": 12,
+"eng": "ability",
+"kind": "plain",
+"A": "ability",
+"B": null
+},
+{
+"day": 4,
+"n": 13,
+"eng": "logical",
+"kind": "plain",
+"A": "logical",
+"B": null
+},
+{
+"day": 4,
+"n": 14,
+"eng": "edge",
+"kind": "plain",
+"A": "edge",
+"B": null
+},
+{
+"day": 4,
+"n": 15,
+"eng": "common",
+"kind": "plain",
+"A": "common",
+"B": null
+},
+{
+"day": 4,
+"n": 16,
+"eng": "nomad",
+"kind": "plain",
+"A": "nomad",
+"B": null
+},
+{
+"day": 4,
+"n": 17,
+"eng": "combat",
+"kind": "plain",
+"A": "combat",
+"B": null
+},
+{
+"day": 4,
+"n": 18,
+"eng": "achievement",
+"kind": "plain",
+"A": "achievement",
+"B": null
+},
+{
+"day": 4,
+"n": 19,
+"eng": "introduce",
+"kind": "plain",
+"A": "introduce",
+"B": null
+},
+{
+"day": 4,
+"n": 20,
+"eng": "dialect",
+"kind": "plain",
+"A": "dialect",
+"B": null
+},
+{
+"day": 4,
+"n": 21,
+"eng": "leisurely",
+"kind": "plain",
+"A": "leisurely",
+"B": null
+},
+{
+"day": 4,
+"n": 22,
+"eng": "occasional",
+"kind": "plain",
+"A": "occasional",
+"B": null
+},
+{
+"day": 4,
+"n": 23,
+"eng": "depth",
+"kind": "plain",
+"A": "depth",
+"B": null
+},
+{
+"day": 4,
+"n": 24,
+"eng": "limit",
+"kind": "plain",
+"A": "limit",
+"B": null
+},
+{
+"day": 4,
+"n": 25,
+"eng": "unlimited",
+"kind": "plain",
+"A": "unlimited",
+"B": null
+},
+{
+"day": 4,
+"n": 26,
+"eng": "expert",
+"kind": "plain",
+"A": "expert",
+"B": null
+},
+{
+"day": 4,
+"n": 27,
+"eng": "expertise",
+"kind": "plain",
+"A": "expertise",
+"B": null
+},
+{
+"day": 4,
+"n": 28,
+"eng": "indicate",
+"kind": "plain",
+"A": "indicate",
+"B": null
+},
+{
+"day": 4,
+"n": 29,
+"eng": "valid",
+"kind": "plain",
+"A": "valid",
+"B": null
+},
+{
+"day": 4,
+"n": 30,
+"eng": "previous",
+"kind": "plain",
+"A": "previous",
+"B": null
+},
+{
+"day": 4,
+"n": 31,
+"eng": "pursue",
+"kind": "plain",
+"A": "pursue",
+"B": null
+},
+{
+"day": 4,
+"n": 32,
+"eng": "pursuit",
+"kind": "plain",
+"A": "pursuit",
+"B": null
+},
+{
+"day": 4,
+"n": 33,
+"eng": "short-term memory",
+"kind": "plain",
+"A": "short-term memory",
+"B": null
+},
+{
+"day": 4,
+"n": 34,
+"eng": "long-term memory",
+"kind": "plain",
+"A": "long-term memory",
+"B": null
+},
+{
+"day": 4,
+"n": 35,
+"eng": "average height",
+"kind": "plain",
+"A": "average height",
+"B": null
+},
+{
+"day": 4,
+"n": 36,
+"eng": "emergency room",
+"kind": "plain",
+"A": "emergency room",
+"B": null
+},
+{
+"day": 4,
+"n": 37,
+"eng": "trial and error",
+"kind": "plain",
+"A": "trial and error",
+"B": null
+},
+{
+"day": 4,
+"n": 38,
+"eng": "greenhouse effect",
+"kind": "plain",
+"A": "greenhouse effect",
+"B": null
+},
+{
+"day": 4,
+"n": 39,
+"eng": "flood damage",
+"kind": "plain",
+"A": "flood damage",
+"B": null
+},
+{
+"day": 4,
+"n": 40,
+"eng": "life span",
+"kind": "plain",
+"A": "life span",
+"B": null
+},
+{
+"day": 4,
+"n": 41,
+"eng": "somewhat difficult",
+"kind": "plain",
+"A": "somewhat difficult",
+"B": null
+},
+{
+"day": 4,
+"n": 42,
+"eng": "balanced diet",
+"kind": "plain",
+"A": "balanced diet",
+"B": null
+},
+{
+"day": 4,
+"n": 43,
+"eng": "lazy candidate",
+"kind": "plain",
+"A": "lazy candidate",
+"B": null
+},
+{
+"day": 4,
+"n": 44,
+"eng": "strict discipline",
+"kind": "plain",
+"A": "strict discipline",
+"B": null
+},
+{
+"day": 4,
+"n": 45,
+"eng": "pure delight",
+"kind": "plain",
+"A": "pure delight",
+"B": null
+},
+{
+"day": 4,
+"n": 46,
+"eng": "dry climate",
+"kind": "plain",
+"A": "dry climate",
+"B": null
+},
+{
+"day": 4,
+"n": 47,
+"eng": "basic ingredient",
+"kind": "plain",
+"A": "basic ingredient",
+"B": null
+},
+{
+"day": 4,
+"n": 48,
+"eng": "perceive danger",
+"kind": "plain",
+"A": "perceive danger",
+"B": null
+},
+{
+"day": 4,
+"n": 49,
+"eng": "extreme poverty",
+"kind": "plain",
+"A": "extreme poverty",
+"B": null
+},
+{
+"day": 4,
+"n": 50,
+"eng": "social convention",
+"kind": "plain",
+"A": "social convention",
+"B": null
+},
+{
+"day": 5,
+"n": 1,
+"eng": "origin",
+"kind": "plain",
+"A": "origin",
+"B": null
+},
+{
+"day": 5,
+"n": 2,
+"eng": "original",
+"kind": "plain",
+"A": "original",
+"B": null
+},
+{
+"day": 5,
+"n": 3,
+"eng": "originally",
+"kind": "plain",
+"A": "originally",
+"B": null
+},
+{
+"day": 5,
+"n": 4,
+"eng": "originality",
+"kind": "plain",
+"A": "originality",
+"B": null
+},
+{
+"day": 5,
+"n": 5,
+"eng": "exotic",
+"kind": "plain",
+"A": "exotic",
+"B": null
+},
+{
+"day": 5,
+"n": 6,
+"eng": "criticize",
+"kind": "plain",
+"A": "criticize",
+"B": null
+},
+{
+"day": 5,
+"n": 7,
+"eng": "criticism",
+"kind": "plain",
+"A": "criticism",
+"B": null
+},
+{
+"day": 5,
+"n": 8,
+"eng": "critic",
+"kind": "plain",
+"A": "critic",
+"B": null
+},
+{
+"day": 5,
+"n": 9,
+"eng": "herd",
+"kind": "plain",
+"A": "herd",
+"B": null
+},
+{
+"day": 5,
+"n": 10,
+"eng": "immediately",
+"kind": "plain",
+"A": "immediately",
+"B": null
+},
+{
+"day": 5,
+"n": 11,
+"eng": "immediate",
+"kind": "plain",
+"A": "immediate",
+"B": null
+},
+{
+"day": 5,
+"n": 12,
+"eng": "weird",
+"kind": "plain",
+"A": "weird",
+"B": null
+},
+{
+"day": 5,
+"n": 13,
+"eng": "installation",
+"kind": "forced",
+"A": "[installation](/ˌɪnstəlˈAʃən/)",
+"B": null
+},
+{
+"day": 5,
+"n": 14,
+"eng": "dependent",
+"kind": "forced",
+"A": "[dependent](/dɪpˈɛndᵊnt/)",
+"B": null
+},
+{
+"day": 5,
+"n": 15,
+"eng": "depend on",
+"kind": "plain",
+"A": "depend on",
+"B": null
+},
+{
+"day": 5,
+"n": 16,
+"eng": "employee",
+"kind": "plain",
+"A": "employee",
+"B": null
+},
+{
+"day": 5,
+"n": 17,
+"eng": "employer",
+"kind": "plain",
+"A": "employer",
+"B": null
+},
+{
+"day": 5,
+"n": 18,
+"eng": "employ",
+"kind": "plain",
+"A": "employ",
+"B": null
+},
+{
+"day": 5,
+"n": 19,
+"eng": "amuse",
+"kind": "forced",
+"A": "[amuse](/əmjˈuzz/)",
+"B": null
+},
+{
+"day": 5,
+"n": 20,
+"eng": "frown",
+"kind": "plain",
+"A": "frown",
+"B": null
+},
+{
+"day": 5,
+"n": 21,
+"eng": "shrug",
+"kind": "plain",
+"A": "shrug",
+"B": null
+},
+{
+"day": 5,
+"n": 22,
+"eng": "include",
+"kind": "plain",
+"A": "include",
+"B": null
+},
+{
+"day": 5,
+"n": 23,
+"eng": "exclude",
+"kind": "plain",
+"A": "exclude",
+"B": null
+},
+{
+"day": 5,
+"n": 24,
+"eng": "major",
+"kind": "plain",
+"A": "major",
+"B": null
+},
+{
+"day": 5,
+"n": 25,
+"eng": "majority",
+"kind": "plain",
+"A": "majority",
+"B": null
+},
+{
+"day": 5,
+"n": 26,
+"eng": "exposure",
+"kind": "plain",
+"A": "exposure",
+"B": null
+},
+{
+"day": 5,
+"n": 27,
+"eng": "expose",
+"kind": "plain",
+"A": "expose",
+"B": null
+},
+{
+"day": 5,
+"n": 28,
+"eng": "summit",
+"kind": "plain",
+"A": "summit",
+"B": null
+},
+{
+"day": 5,
+"n": 29,
+"eng": "harmful",
+"kind": "plain",
+"A": "harmful",
+"B": null
+},
+{
+"day": 5,
+"n": 30,
+"eng": "harm",
+"kind": "plain",
+"A": "harm",
+"B": null
+},
+{
+"day": 5,
+"n": 31,
+"eng": "indoor",
+"kind": "plain",
+"A": "indoor",
+"B": null
+},
+{
+"day": 5,
+"n": 32,
+"eng": "indoors",
+"kind": "plain",
+"A": "indoors",
+"B": null
+},
+{
+"day": 5,
+"n": 33,
+"eng": "predict",
+"kind": "plain",
+"A": "predict",
+"B": null
+},
+{
+"day": 5,
+"n": 34,
+"eng": "unpredictable",
+"kind": "plain",
+"A": "unpredictable",
+"B": null
+},
+{
+"day": 5,
+"n": 35,
+"eng": "replace",
+"kind": "forced",
+"A": "[replace](/ɹɪplˈAs/)",
+"B": null
+},
+{
+"day": 5,
+"n": 36,
+"eng": "newspaper article",
+"kind": "plain",
+"A": "newspaper article",
+"B": null
+},
+{
+"day": 5,
+"n": 37,
+"eng": "a sense of humor",
+"kind": "plain",
+"A": "a sense of humor",
+"B": null
+},
+{
+"day": 5,
+"n": 38,
+"eng": "at least",
+"kind": "plain",
+"A": "at least",
+"B": null
+},
+{
+"day": 5,
+"n": 39,
+"eng": "turn out",
+"kind": "plain",
+"A": "turn out",
+"B": null
+},
+{
+"day": 5,
+"n": 40,
+"eng": "be about to",
+"kind": "plain",
+"A": "be about to",
+"B": null
+},
+{
+"day": 5,
+"n": 41,
+"eng": "defeat an enemy",
+"kind": "plain",
+"A": "defeat an enemy",
+"B": null
+},
+{
+"day": 5,
+"n": 42,
+"eng": "aging process",
+"kind": "plain",
+"A": "aging process",
+"B": null
+},
+{
+"day": 5,
+"n": 43,
+"eng": "local custom",
+"kind": "plain",
+"A": "local custom",
+"B": null
+},
+{
+"day": 5,
+"n": 44,
+"eng": "a pair of socks",
+"kind": "plain",
+"A": "a pair of socks",
+"B": null
+},
+{
+"day": 5,
+"n": 45,
+"eng": "rear gate",
+"kind": "plain",
+"A": "rear gate",
+"B": null
+},
+{
+"day": 5,
+"n": 46,
+"eng": "criticize strongly",
+"kind": "plain",
+"A": "criticize strongly",
+"B": null
+},
+{
+"day": 5,
+"n": 47,
+"eng": "observe law",
+"kind": "plain",
+"A": "observe law",
+"B": null
+},
+{
+"day": 5,
+"n": 48,
+"eng": "reasonable price",
+"kind": "plain",
+"A": "reasonable price",
+"B": null
+},
+{
+"day": 5,
+"n": 49,
+"eng": "zealous pupil",
+"kind": "plain",
+"A": "zealous pupil",
+"B": null
+},
+{
+"day": 5,
+"n": 50,
+"eng": "racial prejudice",
+"kind": "plain",
+"A": "racial prejudice",
+"B": null
+},
+{
+"day": 6,
+"n": 1,
+"eng": "fundamentally",
+"kind": "plain",
+"A": "fundamentally",
+"B": null
+},
+{
+"day": 6,
+"n": 2,
+"eng": "mention",
+"kind": "plain",
+"A": "mention",
+"B": null
+},
+{
+"day": 6,
+"n": 3,
+"eng": "classify",
+"kind": "plain",
+"A": "classify",
+"B": null
+},
+{
+"day": 6,
+"n": 4,
+"eng": "compete",
+"kind": "plain",
+"A": "compete",
+"B": null
+},
+{
+"day": 6,
+"n": 5,
+"eng": "clarity",
+"kind": "plain",
+"A": "clarity",
+"B": null
+},
+{
+"day": 6,
+"n": 6,
+"eng": "describe",
+"kind": "forced",
+"A": "[describe](/dɪskɹˈIb/)",
+"B": null
+},
+{
+"day": 6,
+"n": 7,
+"eng": "description",
+"kind": "forced",
+"A": "[description](/dɪskɹˈɪpʃən/)",
+"B": null
+},
+{
+"day": 6,
+"n": 8,
+"eng": "general",
+"kind": "plain",
+"A": "general",
+"B": null
+},
+{
+"day": 6,
+"n": 9,
+"eng": "generally",
+"kind": "plain",
+"A": "generally",
+"B": null
+},
+{
+"day": 6,
+"n": 10,
+"eng": "improve",
+"kind": "plain",
+"A": "improve",
+"B": null
+},
+{
+"day": 6,
+"n": 11,
+"eng": "improvement",
+"kind": "plain",
+"A": "improvement",
+"B": null
+},
+{
+"day": 6,
+"n": 12,
+"eng": "personality",
+"kind": "plain",
+"A": "personality",
+"B": null
+},
+{
+"day": 6,
+"n": 13,
+"eng": "advance",
+"kind": "plain",
+"A": "advance",
+"B": null
+},
+{
+"day": 6,
+"n": 14,
+"eng": "elastic",
+"kind": "forced",
+"A": "[elastic](/ɪlˈæstɪk/)",
+"B": null
+},
+{
+"day": 6,
+"n": 15,
+"eng": "directly",
+"kind": "plain",
+"A": "directly",
+"B": null
+},
+{
+"day": 6,
+"n": 16,
+"eng": "ordinary",
+"kind": "plain",
+"A": "ordinary",
+"B": null
+},
+{
+"day": 6,
+"n": 17,
+"eng": "identify",
+"kind": "plain",
+"A": "identify",
+"B": null
+},
+{
+"day": 6,
+"n": 18,
+"eng": "identity",
+"kind": "plain",
+"A": "identity",
+"B": null
+},
+{
+"day": 6,
+"n": 19,
+"eng": "observe",
+"kind": "plain",
+"A": "observe",
+"B": null
+},
+{
+"day": 6,
+"n": 20,
+"eng": "observation",
+"kind": "plain",
+"A": "observation",
+"B": null
+},
+{
+"day": 6,
+"n": 21,
+"eng": "population",
+"kind": "plain",
+"A": "population",
+"B": null
+},
+{
+"day": 6,
+"n": 22,
+"eng": "recent",
+"kind": "plain",
+"A": "recent",
+"B": null
+},
+{
+"day": 6,
+"n": 23,
+"eng": "recently",
+"kind": "plain",
+"A": "recently",
+"B": null
+},
+{
+"day": 6,
+"n": 24,
+"eng": "extinct",
+"kind": "plain",
+"A": "extinct",
+"B": null
+},
+{
+"day": 6,
+"n": 25,
+"eng": "participant",
+"kind": "plain",
+"A": "participant",
+"B": null
+},
+{
+"day": 6,
+"n": 26,
+"eng": "recover",
+"kind": "forced",
+"A": "[recover](/ɹɪkˈʌvəɹ/)",
+"B": null
+},
+{
+"day": 6,
+"n": 27,
+"eng": "recovery",
+"kind": "forced",
+"A": "[recovery](/ɹɪkˈʌvəɹi/)",
+"B": null
+},
+{
+"day": 6,
+"n": 28,
+"eng": "typical",
+"kind": "plain",
+"A": "typical",
+"B": null
+},
+{
+"day": 6,
+"n": 29,
+"eng": "universal",
+"kind": "plain",
+"A": "universal",
+"B": null
+},
+{
+"day": 6,
+"n": 30,
+"eng": "argue",
+"kind": "plain",
+"A": "argue",
+"B": null
+},
+{
+"day": 6,
+"n": 31,
+"eng": "argument",
+"kind": "plain",
+"A": "argument",
+"B": null
+},
+{
+"day": 6,
+"n": 32,
+"eng": "career",
+"kind": "plain",
+"A": "career",
+"B": null
+},
+{
+"day": 6,
+"n": 33,
+"eng": "chemical",
+"kind": "plain",
+"A": "chemical",
+"B": null
+},
+{
+"day": 6,
+"n": 34,
+"eng": "inspire",
+"kind": "plain",
+"A": "inspire",
+"B": null
+},
+{
+"day": 6,
+"n": 35,
+"eng": "inspiration",
+"kind": "plain",
+"A": "inspiration",
+"B": null
+},
+{
+"day": 6,
+"n": 36,
+"eng": "a war orphan",
+"kind": "plain",
+"A": "a war orphan",
+"B": null
+},
+{
+"day": 6,
+"n": 37,
+"eng": "global warming",
+"kind": "plain",
+"A": "global warming",
+"B": null
+},
+{
+"day": 6,
+"n": 38,
+"eng": "weather forecast",
+"kind": "plain",
+"A": "weather forecast",
+"B": null
+},
+{
+"day": 6,
+"n": 39,
+"eng": "wildlife habitat",
+"kind": "plain",
+"A": "wildlife habitat",
+"B": null
+},
+{
+"day": 6,
+"n": 40,
+"eng": "runny nose",
+"kind": "plain",
+"A": "runny nose",
+"B": null
+},
+{
+"day": 6,
+"n": 41,
+"eng": "neutral nation",
+"kind": "plain",
+"A": "neutral nation",
+"B": null
+},
+{
+"day": 6,
+"n": 42,
+"eng": "natural disaster",
+"kind": "plain",
+"A": "natural disaster",
+"B": null
+},
+{
+"day": 6,
+"n": 43,
+"eng": "heavy rain",
+"kind": "plain",
+"A": "heavy rain",
+"B": null
+},
+{
+"day": 6,
+"n": 44,
+"eng": "local community",
+"kind": "plain",
+"A": "local community",
+"B": null
+},
+{
+"day": 6,
+"n": 45,
+"eng": "weigh the fruit",
+"kind": "plain",
+"A": "weigh the fruit",
+"B": null
+},
+{
+"day": 6,
+"n": 46,
+"eng": "occupy territory",
+"kind": "plain",
+"A": "occupy territory",
+"B": null
+},
+{
+"day": 6,
+"n": 47,
+"eng": "found a company",
+"kind": "plain",
+"A": "found a company",
+"B": null
+},
+{
+"day": 6,
+"n": 48,
+"eng": "specific plan",
+"kind": "plain",
+"A": "specific plan",
+"B": null
+},
+{
+"day": 6,
+"n": 49,
+"eng": "familiar voice",
+"kind": "plain",
+"A": "familiar voice",
+"B": null
+},
+{
+"day": 6,
+"n": 50,
+"eng": "build a reputation",
+"kind": "plain",
+"A": "build a reputation",
+"B": null
+},
+{
+"day": 7,
+"n": 1,
+"eng": "infer",
+"kind": "plain",
+"A": "infer",
+"B": null
+},
+{
+"day": 7,
+"n": 2,
+"eng": "particle",
+"kind": "plain",
+"A": "particle",
+"B": null
+},
+{
+"day": 7,
+"n": 3,
+"eng": "precise",
+"kind": "plain",
+"A": "precise",
+"B": null
+},
+{
+"day": 7,
+"n": 4,
+"eng": "define",
+"kind": "forced",
+"A": "[define](/dɪfˈIn/)",
+"B": null
+},
+{
+"day": 7,
+"n": 5,
+"eng": "definition",
+"kind": "plain",
+"A": "definition",
+"B": null
+},
+{
+"day": 7,
+"n": 6,
+"eng": "evidence",
+"kind": "plain",
+"A": "evidence",
+"B": null
+},
+{
+"day": 7,
+"n": 7,
+"eng": "evident",
+"kind": "plain",
+"A": "evident",
+"B": null
+},
+{
+"day": 7,
+"n": 8,
+"eng": "function",
+"kind": "plain",
+"A": "function",
+"B": null
+},
+{
+"day": 7,
+"n": 9,
+"eng": "functional",
+"kind": "plain",
+"A": "functional",
+"B": null
+},
+{
+"day": 7,
+"n": 10,
+"eng": "tradition",
+"kind": "plain",
+"A": "tradition",
+"B": null
+},
+{
+"day": 7,
+"n": 11,
+"eng": "traditional",
+"kind": "plain",
+"A": "traditional",
+"B": null
+},
+{
+"day": 7,
+"n": 12,
+"eng": "traditionally",
+"kind": "plain",
+"A": "traditionally",
+"B": null
+},
+{
+"day": 7,
+"n": 13,
+"eng": "compare",
+"kind": "plain",
+"A": "compare",
+"B": null
+},
+{
+"day": 7,
+"n": 14,
+"eng": "comparison",
+"kind": "plain",
+"A": "comparison",
+"B": null
+},
+{
+"day": 7,
+"n": 15,
+"eng": "exist",
+"kind": "plain",
+"A": "exist",
+"B": null
+},
+{
+"day": 7,
+"n": 16,
+"eng": "benefit",
+"kind": "plain",
+"A": "benefit",
+"B": null
+},
+{
+"day": 7,
+"n": 17,
+"eng": "advantage",
+"kind": "plain",
+"A": "advantage",
+"B": null
+},
+{
+"day": 7,
+"n": 18,
+"eng": "disadvantage",
+"kind": "plain",
+"A": "disadvantage",
+"B": null
+},
+{
+"day": 7,
+"n": 19,
+"eng": "scholar",
+"kind": "plain",
+"A": "scholar",
+"B": null
+},
+{
+"day": 7,
+"n": 20,
+"eng": "satellite",
+"kind": "plain",
+"A": "satellite",
+"B": null
+},
+{
+"day": 7,
+"n": 21,
+"eng": "determine",
+"kind": "forced",
+"A": "[determine](/dɪtˈɜɹmən/)",
+"B": null
+},
+{
+"day": 7,
+"n": 22,
+"eng": "fear",
+"kind": "plain",
+"A": "fear",
+"B": null
+},
+{
+"day": 7,
+"n": 23,
+"eng": "theory",
+"kind": "plain",
+"A": "theory",
+"B": null
+},
+{
+"day": 7,
+"n": 24,
+"eng": "additional",
+"kind": "plain",
+"A": "additional",
+"B": null
+},
+{
+"day": 7,
+"n": 25,
+"eng": "unique",
+"kind": "plain",
+"A": "unique",
+"B": null
+},
+{
+"day": 7,
+"n": 26,
+"eng": "frightening scene",
+"kind": "plain",
+"A": "frightening scene",
+"B": null
+},
+{
+"day": 7,
+"n": 27,
+"eng": "frightened child",
+"kind": "plain",
+"A": "frightened child",
+"B": null
+},
+{
+"day": 7,
+"n": 28,
+"eng": "accomplish",
+"kind": "plain",
+"A": "accomplish",
+"B": null
+},
+{
+"day": 7,
+"n": 29,
+"eng": "acquire",
+"kind": "plain",
+"A": "acquire",
+"B": null
+},
+{
+"day": 7,
+"n": 30,
+"eng": "normal temperature",
+"kind": "plain",
+"A": "normal temperature",
+"B": null
+},
+{
+"day": 7,
+"n": 31,
+"eng": "harmful insect",
+"kind": "plain",
+"A": "harmful insect",
+"B": null
+},
+{
+"day": 7,
+"n": 32,
+"eng": "missing child",
+"kind": "plain",
+"A": "missing child",
+"B": null
+},
+{
+"day": 7,
+"n": 33,
+"eng": "moral value",
+"kind": "plain",
+"A": "moral value",
+"B": null
+},
+{
+"day": 7,
+"n": 34,
+"eng": "cruel punishment",
+"kind": "plain",
+"A": "cruel punishment",
+"B": null
+},
+{
+"day": 7,
+"n": 35,
+"eng": "make an effort",
+"kind": "plain",
+"A": "make an effort",
+"B": null
+},
+{
+"day": 7,
+"n": 36,
+"eng": "learning process",
+"kind": "plain",
+"A": "learning process",
+"B": null
+},
+{
+"day": 7,
+"n": 37,
+"eng": "generation gap",
+"kind": "plain",
+"A": "generation gap",
+"B": null
+},
+{
+"day": 7,
+"n": 38,
+"eng": "convenience store",
+"kind": "plain",
+"A": "convenience store",
+"B": null
+},
+{
+"day": 7,
+"n": 39,
+"eng": "innocent victim",
+"kind": "plain",
+"A": "innocent victim",
+"B": null
+},
+{
+"day": 7,
+"n": 40,
+"eng": "cultural differences",
+"kind": "plain",
+"A": "cultural differences",
+"B": null
+},
+{
+"day": 7,
+"n": 41,
+"eng": "annual report",
+"kind": "plain",
+"A": "annual report",
+"B": null
+},
+{
+"day": 7,
+"n": 42,
+"eng": "financial reward",
+"kind": "forced",
+"A": "[financial](/fInˈænʃᵊl/) reward",
+"B": null
+},
+{
+"day": 7,
+"n": 43,
+"eng": "massive rock",
+"kind": "plain",
+"A": "massive rock",
+"B": null
+},
+{
+"day": 7,
+"n": 44,
+"eng": "ancient civilization",
+"kind": "plain",
+"A": "ancient civilization",
+"B": null
+},
+{
+"day": 7,
+"n": 45,
+"eng": "opposite direction",
+"kind": "plain",
+"A": "opposite direction",
+"B": null
+},
+{
+"day": 7,
+"n": 46,
+"eng": "research institute",
+"kind": "plain",
+"A": "research institute",
+"B": null
+},
+{
+"day": 7,
+"n": 47,
+"eng": "idle employee",
+"kind": "plain",
+"A": "idle employee",
+"B": null
+},
+{
+"day": 7,
+"n": 48,
+"eng": "attract attention",
+"kind": "plain",
+"A": "attract attention",
+"B": null
+},
+{
+"day": 7,
+"n": 49,
+"eng": "shed blood",
+"kind": "plain",
+"A": "shed blood",
+"B": null
+},
+{
+"day": 7,
+"n": 50,
+"eng": "absorb water",
+"kind": "plain",
+"A": "absorb water",
+"B": null
+},
+{
+"day": 8,
+"n": 1,
+"eng": "bury",
+"kind": "plain",
+"A": "bury",
+"B": null
+},
+{
+"day": 8,
+"n": 2,
+"eng": "area",
+"kind": "plain",
+"A": "area",
+"B": null
+},
+{
+"day": 8,
+"n": 3,
+"eng": "freshwater",
+"kind": "plain",
+"A": "freshwater",
+"B": null
+},
+{
+"day": 8,
+"n": 4,
+"eng": "mammal",
+"kind": "plain",
+"A": "mammal",
+"B": null
+},
+{
+"day": 8,
+"n": 5,
+"eng": "overall",
+"kind": "forced",
+"A": "[overall](/ˈOvəɹˌɔl/)",
+"B": null
+},
+{
+"day": 8,
+"n": 6,
+"eng": "attempt",
+"kind": "plain",
+"A": "attempt",
+"B": null
+},
+{
+"day": 8,
+"n": 7,
+"eng": "distance",
+"kind": "plain",
+"A": "distance",
+"B": null
+},
+{
+"day": 8,
+"n": 8,
+"eng": "distant",
+"kind": "plain",
+"A": "distant",
+"B": null
+},
+{
+"day": 8,
+"n": 9,
+"eng": "refine",
+"kind": "forced",
+"A": "[refine](/ɹɪfˈIn/)",
+"B": null
+},
+{
+"day": 8,
+"n": 10,
+"eng": "wither",
+"kind": "plain",
+"A": "wither",
+"B": null
+},
+{
+"day": 8,
+"n": 11,
+"eng": "task",
+"kind": "plain",
+"A": "task",
+"B": null
+},
+{
+"day": 8,
+"n": 12,
+"eng": "contact",
+"kind": "plain",
+"A": "contact",
+"B": null
+},
+{
+"day": 8,
+"n": 13,
+"eng": "especially",
+"kind": "forced",
+"A": "[especially](/ɪspˈɛʃəli/)",
+"B": null
+},
+{
+"day": 8,
+"n": 14,
+"eng": "poem",
+"kind": "plain",
+"A": "poem",
+"B": null
+},
+{
+"day": 8,
+"n": 15,
+"eng": "poet",
+"kind": "plain",
+"A": "poet",
+"B": null
+},
+{
+"day": 8,
+"n": 16,
+"eng": "durable",
+"kind": "plain",
+"A": "durable",
+"B": null
+},
+{
+"day": 8,
+"n": 17,
+"eng": "element",
+"kind": "plain",
+"A": "element",
+"B": null
+},
+{
+"day": 8,
+"n": 18,
+"eng": "whole",
+"kind": "plain",
+"A": "whole",
+"B": null
+},
+{
+"day": 8,
+"n": 19,
+"eng": "entire",
+"kind": "forced",
+"A": "[entire](/ɪntˈIəɹ/)",
+"B": null
+},
+{
+"day": 8,
+"n": 20,
+"eng": "occur",
+"kind": "plain",
+"A": "occur",
+"B": null
+},
+{
+"day": 8,
+"n": 21,
+"eng": "happen",
+"kind": "plain",
+"A": "happen",
+"B": null
+},
+{
+"day": 8,
+"n": 22,
+"eng": "take place",
+"kind": "plain",
+"A": "take place",
+"B": null
+},
+{
+"day": 8,
+"n": 23,
+"eng": "extract",
+"kind": "forced",
+"A": "[extract](/ɪkstɹˈækt/)",
+"B": null
+},
+{
+"day": 8,
+"n": 24,
+"eng": "encourage",
+"kind": "plain",
+"A": "encourage",
+"B": null
+},
+{
+"day": 8,
+"n": 25,
+"eng": "academic",
+"kind": "plain",
+"A": "academic",
+"B": null
+},
+{
+"day": 8,
+"n": 26,
+"eng": "donate blood",
+"kind": "plain",
+"A": "donate blood",
+"B": null
+},
+{
+"day": 8,
+"n": 27,
+"eng": "cozy room",
+"kind": "plain",
+"A": "cozy room",
+"B": null
+},
+{
+"day": 8,
+"n": 28,
+"eng": "first impression",
+"kind": "plain",
+"A": "first impression",
+"B": null
+},
+{
+"day": 8,
+"n": 29,
+"eng": "trigger",
+"kind": "plain",
+"A": "trigger",
+"B": null
+},
+{
+"day": 8,
+"n": 30,
+"eng": "abolish",
+"kind": "plain",
+"A": "abolish",
+"B": null
+},
+{
+"day": 8,
+"n": 31,
+"eng": "perceive",
+"kind": "plain",
+"A": "perceive",
+"B": null
+},
+{
+"day": 8,
+"n": 32,
+"eng": "perception",
+"kind": "plain",
+"A": "perception",
+"B": null
+},
+{
+"day": 8,
+"n": 33,
+"eng": "curious",
+"kind": "plain",
+"A": "curious",
+"B": null
+},
+{
+"day": 8,
+"n": 34,
+"eng": "curiosity",
+"kind": "plain",
+"A": "curiosity",
+"B": null
+},
+{
+"day": 8,
+"n": 35,
+"eng": "display",
+"kind": "forced",
+"A": "[display](/dɪsplˈA/)",
+"B": null
+},
+{
+"day": 8,
+"n": 36,
+"eng": "crime prevention",
+"kind": "plain",
+"A": "crime prevention",
+"B": null
+},
+{
+"day": 8,
+"n": 37,
+"eng": "plane crash",
+"kind": "plain",
+"A": "plane crash",
+"B": null
+},
+{
+"day": 8,
+"n": 38,
+"eng": "skin disease",
+"kind": "plain",
+"A": "skin disease",
+"B": null
+},
+{
+"day": 8,
+"n": 39,
+"eng": "flea market",
+"kind": "plain",
+"A": "flea market",
+"B": null
+},
+{
+"day": 8,
+"n": 40,
+"eng": "nerve cell",
+"kind": "plain",
+"A": "nerve cell",
+"B": null
+},
+{
+"day": 8,
+"n": 41,
+"eng": "real figure",
+"kind": "plain",
+"A": "real figure",
+"B": null
+},
+{
+"day": 8,
+"n": 42,
+"eng": "wicked wizard",
+"kind": "plain",
+"A": "wicked wizard",
+"B": null
+},
+{
+"day": 8,
+"n": 43,
+"eng": "impulse purchase",
+"kind": "plain",
+"A": "impulse purchase",
+"B": null
+},
+{
+"day": 8,
+"n": 44,
+"eng": "tame the animal",
+"kind": "plain",
+"A": "tame the animal",
+"B": null
+},
+{
+"day": 8,
+"n": 45,
+"eng": "dense fog",
+"kind": "plain",
+"A": "dense fog",
+"B": null
+},
+{
+"day": 8,
+"n": 46,
+"eng": "hidden secret",
+"kind": "plain",
+"A": "hidden secret",
+"B": null
+},
+{
+"day": 8,
+"n": 47,
+"eng": "in danger",
+"kind": "plain",
+"A": "in danger",
+"B": null
+},
+{
+"day": 8,
+"n": 48,
+"eng": "common sense",
+"kind": "plain",
+"A": "common sense",
+"B": null
+},
+{
+"day": 8,
+"n": 49,
+"eng": "essential nutrient",
+"kind": "plain",
+"A": "essential nutrient",
+"B": null
+},
+{
+"day": 8,
+"n": 50,
+"eng": "cold sweat",
+"kind": "plain",
+"A": "cold sweat",
+"B": null
+},
+{
+"day": 9,
+"n": 1,
+"eng": "essential",
+"kind": "forced",
+"A": "[essential](/ɪsˈɛnʧᵊl/)",
+"B": null
+},
+{
+"day": 9,
+"n": 2,
+"eng": "essence",
+"kind": "plain",
+"A": "essence",
+"B": null
+},
+{
+"day": 9,
+"n": 3,
+"eng": "comfortable",
+"kind": "plain",
+"A": "comfortable",
+"B": null
+},
+{
+"day": 9,
+"n": 4,
+"eng": "blurred",
+"kind": "plain",
+"A": "blurred",
+"B": null
+},
+{
+"day": 9,
+"n": 5,
+"eng": "standard",
+"kind": "plain",
+"A": "standard",
+"B": null
+},
+{
+"day": 9,
+"n": 6,
+"eng": "factor",
+"kind": "plain",
+"A": "factor",
+"B": null
+},
+{
+"day": 9,
+"n": 7,
+"eng": "evaporate",
+"kind": "forced",
+"A": "[evaporate](/ɪvˈæpəɹˌAt/)",
+"B": null
+},
+{
+"day": 9,
+"n": 8,
+"eng": "government",
+"kind": "plain",
+"A": "government",
+"B": null
+},
+{
+"day": 9,
+"n": 9,
+"eng": "gravity",
+"kind": "plain",
+"A": "gravity",
+"B": null
+},
+{
+"day": 9,
+"n": 10,
+"eng": "hypothesis",
+"kind": "plain",
+"A": "hypothesis",
+"B": null
+},
+{
+"day": 9,
+"n": 11,
+"eng": "isolation",
+"kind": "plain",
+"A": "isolation",
+"B": null
+},
+{
+"day": 9,
+"n": 12,
+"eng": "spread",
+"kind": "plain",
+"A": "spread",
+"B": null
+},
+{
+"day": 9,
+"n": 13,
+"eng": "suffer from",
+"kind": "plain",
+"A": "suffer from",
+"B": null
+},
+{
+"day": 9,
+"n": 14,
+"eng": "integrate",
+"kind": "plain",
+"A": "integrate",
+"B": null
+},
+{
+"day": 9,
+"n": 15,
+"eng": "assume",
+"kind": "plain",
+"A": "assume",
+"B": null
+},
+{
+"day": 9,
+"n": 16,
+"eng": "increase",
+"kind": "forced",
+"A": "[increase](/ɪnkɹˈis/)",
+"B": null
+},
+{
+"day": 9,
+"n": 17,
+"eng": "decrease",
+"kind": "forced",
+"A": "[decrease](/dɪkɹˈis/)",
+"B": null
+},
+{
+"day": 9,
+"n": 18,
+"eng": "fabric",
+"kind": "plain",
+"A": "fabric",
+"B": null
+},
+{
+"day": 9,
+"n": 19,
+"eng": "relatively",
+"kind": "plain",
+"A": "relatively",
+"B": null
+},
+{
+"day": 9,
+"n": 20,
+"eng": "aspect",
+"kind": "plain",
+"A": "aspect",
+"B": null
+},
+{
+"day": 9,
+"n": 21,
+"eng": "shrink",
+"kind": "plain",
+"A": "shrink",
+"B": null
+},
+{
+"day": 9,
+"n": 22,
+"eng": "purpose",
+"kind": "plain",
+"A": "purpose",
+"B": null
+},
+{
+"day": 9,
+"n": 23,
+"eng": "greasy",
+"kind": "plain",
+"A": "greasy",
+"B": null
+},
+{
+"day": 9,
+"n": 24,
+"eng": "burden",
+"kind": "plain",
+"A": "burden",
+"B": null
+},
+{
+"day": 9,
+"n": 25,
+"eng": "pedestrian",
+"kind": "plain",
+"A": "pedestrian",
+"B": null
+},
+{
+"day": 9,
+"n": 26,
+"eng": "miserable day",
+"kind": "plain",
+"A": "miserable day",
+"B": null
+},
+{
+"day": 9,
+"n": 27,
+"eng": "correlation",
+"kind": "plain",
+"A": "correlation",
+"B": null
+},
+{
+"day": 9,
+"n": 28,
+"eng": "active",
+"kind": "plain",
+"A": "active",
+"B": null
+},
+{
+"day": 9,
+"n": 29,
+"eng": "routine",
+"kind": "plain",
+"A": "routine",
+"B": null
+},
+{
+"day": 9,
+"n": 30,
+"eng": "survey",
+"kind": "forced",
+"A": "[survey](/sˈɜɹvˌA/)",
+"B": null
+},
+{
+"day": 9,
+"n": 31,
+"eng": "gather",
+"kind": "plain",
+"A": "gather",
+"B": null
+},
+{
+"day": 9,
+"n": 32,
+"eng": "regret",
+"kind": "forced",
+"A": "[regret](/ɹɪɡɹˈɛt/)",
+"B": null
+},
+{
+"day": 9,
+"n": 33,
+"eng": "admit",
+"kind": "plain",
+"A": "admit",
+"B": null
+},
+{
+"day": 9,
+"n": 34,
+"eng": "author",
+"kind": "plain",
+"A": "author",
+"B": null
+},
+{
+"day": 9,
+"n": 35,
+"eng": "restrict",
+"kind": "forced",
+"A": "[restrict](/ɹɪstɹˈɪkt/)",
+"B": null
+},
+{
+"day": 9,
+"n": 36,
+"eng": "labor union",
+"kind": "plain",
+"A": "labor union",
+"B": null
+},
+{
+"day": 9,
+"n": 37,
+"eng": "side effect",
+"kind": "plain",
+"A": "side effect",
+"B": null
+},
+{
+"day": 9,
+"n": 38,
+"eng": "parking lot",
+"kind": "plain",
+"A": "parking lot",
+"B": null
+},
+{
+"day": 9,
+"n": 39,
+"eng": "mother tongue",
+"kind": "plain",
+"A": "mother tongue",
+"B": null
+},
+{
+"day": 9,
+"n": 40,
+"eng": "mother nature",
+"kind": "plain",
+"A": "mother nature",
+"B": null
+},
+{
+"day": 9,
+"n": 41,
+"eng": "absorb shock",
+"kind": "plain",
+"A": "absorb shock",
+"B": null
+},
+{
+"day": 9,
+"n": 42,
+"eng": "passive attitude",
+"kind": "plain",
+"A": "passive attitude",
+"B": null
+},
+{
+"day": 9,
+"n": 43,
+"eng": "brilliant invention",
+"kind": "plain",
+"A": "brilliant invention",
+"B": null
+},
+{
+"day": 9,
+"n": 44,
+"eng": "prevent violence",
+"kind": "plain",
+"A": "prevent violence",
+"B": null
+},
+{
+"day": 9,
+"n": 45,
+"eng": "recent research",
+"kind": "plain",
+"A": "recent research",
+"B": null
+},
+{
+"day": 9,
+"n": 46,
+"eng": "rigid rule",
+"kind": "plain",
+"A": "rigid rule",
+"B": null
+},
+{
+"day": 9,
+"n": 47,
+"eng": "half an hour",
+"kind": "plain",
+"A": "half an hour",
+"B": null
+},
+{
+"day": 9,
+"n": 48,
+"eng": "almost opposite",
+"kind": "plain",
+"A": "almost opposite",
+"B": null
+},
+{
+"day": 9,
+"n": 49,
+"eng": "wipe the sweat",
+"kind": "plain",
+"A": "wipe the sweat",
+"B": null
+},
+{
+"day": 9,
+"n": 50,
+"eng": "gain popularity",
+"kind": "plain",
+"A": "gain popularity",
+"B": null
+},
+{
+"day": 10,
+"n": 1,
+"eng": "victim",
+"kind": "plain",
+"A": "victim",
+"B": null
+},
+{
+"day": 10,
+"n": 2,
+"eng": "vital",
+"kind": "plain",
+"A": "vital",
+"B": null
+},
+{
+"day": 10,
+"n": 3,
+"eng": "souvenir",
+"kind": "plain",
+"A": "souvenir",
+"B": null
+},
+{
+"day": 10,
+"n": 4,
+"eng": "eventually",
+"kind": "forced",
+"A": "[eventually](/ɪvˈɛnʧəli/)",
+"B": null
+},
+{
+"day": 10,
+"n": 5,
+"eng": "artificial",
+"kind": "plain",
+"A": "artificial",
+"B": null
+},
+{
+"day": 10,
+"n": 6,
+"eng": "intention",
+"kind": "plain",
+"A": "intention",
+"B": null
+},
+{
+"day": 10,
+"n": 7,
+"eng": "abstract",
+"kind": "forced",
+"A": "[abstract](/ˈæbstɹˌækt/)",
+"B": null
+},
+{
+"day": 10,
+"n": 8,
+"eng": "combine",
+"kind": "forced",
+"A": "[combine](/kəmbˈIn/)",
+"B": null
+},
+{
+"day": 10,
+"n": 9,
+"eng": "sensitive",
+"kind": "plain",
+"A": "sensitive",
+"B": null
+},
+{
+"day": 10,
+"n": 10,
+"eng": "potential",
+"kind": "plain",
+"A": "potential",
+"B": null
+},
+{
+"day": 10,
+"n": 11,
+"eng": "professional",
+"kind": "plain",
+"A": "professional",
+"B": null
+},
+{
+"day": 10,
+"n": 12,
+"eng": "structure",
+"kind": "plain",
+"A": "structure",
+"B": null
+},
+{
+"day": 10,
+"n": 13,
+"eng": "contribution",
+"kind": "plain",
+"A": "contribution",
+"B": null
+},
+{
+"day": 10,
+"n": 14,
+"eng": "industry",
+"kind": "plain",
+"A": "industry",
+"B": null
+},
+{
+"day": 10,
+"n": 15,
+"eng": "anxiety",
+"kind": "plain",
+"A": "anxiety",
+"B": null
+},
+{
+"day": 10,
+"n": 16,
+"eng": "vehicle",
+"kind": "plain",
+"A": "vehicle",
+"B": null
+},
+{
+"day": 10,
+"n": 17,
+"eng": "nearly",
+"kind": "plain",
+"A": "nearly",
+"B": null
+},
+{
+"day": 10,
+"n": 18,
+"eng": "climate",
+"kind": "plain",
+"A": "climate",
+"B": null
+},
+{
+"day": 10,
+"n": 19,
+"eng": "confident",
+"kind": "plain",
+"A": "confident",
+"B": null
+},
+{
+"day": 10,
+"n": 20,
+"eng": "confidence",
+"kind": "plain",
+"A": "confidence",
+"B": null
+},
+{
+"day": 10,
+"n": 21,
+"eng": "confuse",
+"kind": "plain",
+"A": "confuse",
+"B": null
+},
+{
+"day": 10,
+"n": 22,
+"eng": "enable",
+"kind": "plain",
+"A": "enable",
+"B": null
+},
+{
+"day": 10,
+"n": 23,
+"eng": "evolve",
+"kind": "forced",
+"A": "[evolve](/ɪvˈɔlv/)",
+"B": null
+},
+{
+"day": 10,
+"n": 24,
+"eng": "evolution",
+"kind": "plain",
+"A": "evolution",
+"B": null
+},
+{
+"day": 10,
+"n": 25,
+"eng": "equal",
+"kind": "plain",
+"A": "equal",
+"B": null
+},
+{
+"day": 10,
+"n": 26,
+"eng": "good reason",
+"kind": "plain",
+"A": "good reason",
+"B": null
+},
+{
+"day": 10,
+"n": 27,
+"eng": "reason and passion",
+"kind": "plain",
+"A": "reason and passion",
+"B": null
+},
+{
+"day": 10,
+"n": 28,
+"eng": "show courage",
+"kind": "plain",
+"A": "show courage",
+"B": null
+},
+{
+"day": 10,
+"n": 29,
+"eng": "pour a drink",
+"kind": "plain",
+"A": "pour a drink",
+"B": null
+},
+{
+"day": 10,
+"n": 30,
+"eng": "break a rule",
+"kind": "plain",
+"A": "break a rule",
+"B": null
+},
+{
+"day": 10,
+"n": 31,
+"eng": "overcome fear",
+"kind": "plain",
+"A": "overcome fear",
+"B": null
+},
+{
+"day": 10,
+"n": 32,
+"eng": "set a goal",
+"kind": "plain",
+"A": "set a goal",
+"B": null
+},
+{
+"day": 10,
+"n": 33,
+"eng": "obtain knowledge",
+"kind": "plain",
+"A": "obtain knowledge",
+"B": null
+},
+{
+"day": 10,
+"n": 34,
+"eng": "your own fault",
+"kind": "plain",
+"A": "your own fault",
+"B": null
+},
+{
+"day": 10,
+"n": 35,
+"eng": "divide",
+"kind": "forced",
+"A": "[divide](/dɪvˈId/)",
+"B": null
+},
+{
+"day": 10,
+"n": 36,
+"eng": "reside",
+"kind": "forced",
+"A": "[reside](/ɹɪzˈId/)",
+"B": null
+},
+{
+"day": 10,
+"n": 37,
+"eng": "resident",
+"kind": "plain",
+"A": "resident",
+"B": null
+},
+{
+"day": 10,
+"n": 38,
+"eng": "plastic bag",
+"kind": "plain",
+"A": "plastic bag",
+"B": null
+},
+{
+"day": 10,
+"n": 39,
+"eng": "grocery store",
+"kind": "plain",
+"A": "grocery store",
+"B": null
+},
+{
+"day": 10,
+"n": 40,
+"eng": "growth hormone",
+"kind": "plain",
+"A": "growth hormone",
+"B": null
+},
+{
+"day": 10,
+"n": 41,
+"eng": "reject an offer",
+"kind": "forced",
+"A": "[reject](/ɹəʤˈɛkt/) an offer",
+"B": null
+},
+{
+"day": 10,
+"n": 42,
+"eng": "population growth",
+"kind": "plain",
+"A": "population growth",
+"B": null
+},
+{
+"day": 10,
+"n": 43,
+"eng": "breathe deeply",
+"kind": "plain",
+"A": "breathe deeply",
+"B": null
+},
+{
+"day": 10,
+"n": 44,
+"eng": "beyond the horizon",
+"kind": "plain",
+"A": "beyond the horizon",
+"B": null
+},
+{
+"day": 10,
+"n": 45,
+"eng": "melt butter",
+"kind": "plain",
+"A": "melt butter",
+"B": null
+},
+{
+"day": 10,
+"n": 46,
+"eng": "make a big fortune",
+"kind": "plain",
+"A": "make a big fortune",
+"B": null
+},
+{
+"day": 10,
+"n": 47,
+"eng": "public opinion",
+"kind": "plain",
+"A": "public opinion",
+"B": null
+},
+{
+"day": 10,
+"n": 48,
+"eng": "against the law",
+"kind": "plain",
+"A": "against the law",
+"B": null
+},
+{
+"day": 10,
+"n": 49,
+"eng": "keep a promise",
+"kind": "plain",
+"A": "keep a promise",
+"B": null
+},
+{
+"day": 10,
+"n": 50,
+"eng": "break a promise",
+"kind": "plain",
+"A": "break a promise",
+"B": null
+},
+{
+"day": 11,
+"n": 1,
+"eng": "international",
+"kind": "plain",
+"A": "international",
+"B": null
+},
+{
+"day": 11,
+"n": 2,
+"eng": "global",
+"kind": "plain",
+"A": "global",
+"B": null
+},
+{
+"day": 11,
+"n": 3,
+"eng": "domestic",
+"kind": "plain",
+"A": "domestic",
+"B": null
+},
+{
+"day": 11,
+"n": 4,
+"eng": "territory",
+"kind": "plain",
+"A": "territory",
+"B": null
+},
+{
+"day": 11,
+"n": 5,
+"eng": "destination",
+"kind": "plain",
+"A": "destination",
+"B": null
+},
+{
+"day": 11,
+"n": 6,
+"eng": "privilege",
+"kind": "plain",
+"A": "privilege",
+"B": null
+},
+{
+"day": 11,
+"n": 7,
+"eng": "revise",
+"kind": "forced",
+"A": "[revise](/ɹɪvˈIz/)",
+"B": null
+},
+{
+"day": 11,
+"n": 8,
+"eng": "profitable",
+"kind": "plain",
+"A": "profitable",
+"B": null
+},
+{
+"day": 11,
+"n": 9,
+"eng": "specific",
+"kind": "plain",
+"A": "specific",
+"B": null
+},
+{
+"day": 11,
+"n": 10,
+"eng": "motivate",
+"kind": "plain",
+"A": "motivate",
+"B": null
+},
+{
+"day": 11,
+"n": 11,
+"eng": "construct",
+"kind": "forced",
+"A": "[construct](/kənstɹˈʌkt/)",
+"B": null
+},
+{
+"day": 11,
+"n": 12,
+"eng": "construction",
+"kind": "plain",
+"A": "construction",
+"B": null
+},
+{
+"day": 11,
+"n": 13,
+"eng": "desire",
+"kind": "forced",
+"A": "[desire](/dɪzˈIəɹ/)",
+"B": null
+},
+{
+"day": 11,
+"n": 14,
+"eng": "merchant",
+"kind": "plain",
+"A": "merchant",
+"B": null
+},
+{
+"day": 11,
+"n": 15,
+"eng": "available",
+"kind": "plain",
+"A": "available",
+"B": null
+},
+{
+"day": 11,
+"n": 16,
+"eng": "belief",
+"kind": "forced",
+"A": "[belief](/bɪlˈif/)",
+"B": null
+},
+{
+"day": 11,
+"n": 17,
+"eng": "concept",
+"kind": "plain",
+"A": "concept",
+"B": null
+},
+{
+"day": 11,
+"n": 18,
+"eng": "context",
+"kind": "plain",
+"A": "context",
+"B": null
+},
+{
+"day": 11,
+"n": 19,
+"eng": "indifferent",
+"kind": "plain",
+"A": "indifferent",
+"B": null
+},
+{
+"day": 11,
+"n": 20,
+"eng": "ignore",
+"kind": "plain",
+"A": "ignore",
+"B": null
+},
+{
+"day": 11,
+"n": 21,
+"eng": "ignorance",
+"kind": "plain",
+"A": "ignorance",
+"B": null
+},
+{
+"day": 11,
+"n": 22,
+"eng": "proper",
+"kind": "plain",
+"A": "proper",
+"B": null
+},
+{
+"day": 11,
+"n": 23,
+"eng": "outcome",
+"kind": "plain",
+"A": "outcome",
+"B": null
+},
+{
+"day": 11,
+"n": 24,
+"eng": "refuse",
+"kind": "forced",
+"A": "[refuse](/ɹɪfjˈuz/)",
+"B": null
+},
+{
+"day": 11,
+"n": 25,
+"eng": "spoil",
+"kind": "plain",
+"A": "spoil",
+"B": null
+},
+{
+"day": 11,
+"n": 26,
+"eng": "injury",
+"kind": "plain",
+"A": "injury",
+"B": null
+},
+{
+"day": 11,
+"n": 27,
+"eng": "injured",
+"kind": "plain",
+"A": "injured",
+"B": null
+},
+{
+"day": 11,
+"n": 28,
+"eng": "injure",
+"kind": "plain",
+"A": "injure",
+"B": null
+},
+{
+"day": 11,
+"n": 29,
+"eng": "journey",
+"kind": "plain",
+"A": "journey",
+"B": null
+},
+{
+"day": 11,
+"n": 30,
+"eng": "laboratory",
+"kind": "plain",
+"A": "laboratory",
+"B": null
+},
+{
+"day": 11,
+"n": 31,
+"eng": "monitor",
+"kind": "plain",
+"A": "monitor",
+"B": null
+},
+{
+"day": 11,
+"n": 32,
+"eng": "disturb",
+"kind": "forced",
+"A": "[disturb](/dɪstˈɜɹb/)",
+"B": null
+},
+{
+"day": 11,
+"n": 33,
+"eng": "migrate",
+"kind": "plain",
+"A": "migrate",
+"B": null
+},
+{
+"day": 11,
+"n": 34,
+"eng": "out of order",
+"kind": "plain",
+"A": "out of order",
+"B": null
+},
+{
+"day": 11,
+"n": 35,
+"eng": "bare feet",
+"kind": "plain",
+"A": "bare feet",
+"B": null
+},
+{
+"day": 11,
+"n": 36,
+"eng": "chilly weather",
+"kind": "plain",
+"A": "chilly weather",
+"B": null
+},
+{
+"day": 11,
+"n": 37,
+"eng": "additional cost",
+"kind": "plain",
+"A": "additional cost",
+"B": null
+},
+{
+"day": 11,
+"n": 38,
+"eng": "regular price",
+"kind": "plain",
+"A": "regular price",
+"B": null
+},
+{
+"day": 11,
+"n": 39,
+"eng": "do harm",
+"kind": "plain",
+"A": "do harm",
+"B": null
+},
+{
+"day": 11,
+"n": 40,
+"eng": "own a store",
+"kind": "plain",
+"A": "own a store",
+"B": null
+},
+{
+"day": 11,
+"n": 41,
+"eng": "purpose of life",
+"kind": "plain",
+"A": "purpose of life",
+"B": null
+},
+{
+"day": 11,
+"n": 42,
+"eng": "disappear from view",
+"kind": "plain",
+"A": "disappear from view",
+"B": null
+},
+{
+"day": 11,
+"n": 43,
+"eng": "death rate",
+"kind": "plain",
+"A": "death rate",
+"B": null
+},
+{
+"day": 11,
+"n": 44,
+"eng": "prove my innocence",
+"kind": "plain",
+"A": "prove my innocence",
+"B": null
+},
+{
+"day": 11,
+"n": 45,
+"eng": "cooperate closely",
+"kind": "plain",
+"A": "cooperate closely",
+"B": null
+},
+{
+"day": 11,
+"n": 46,
+"eng": "heavy atmosphere",
+"kind": "plain",
+"A": "heavy atmosphere",
+"B": null
+},
+{
+"day": 11,
+"n": 47,
+"eng": "apply for a job",
+"kind": "plain",
+"A": "apply for a job",
+"B": null
+},
+{
+"day": 11,
+"n": 48,
+"eng": "cultural heritage",
+"kind": "plain",
+"A": "cultural heritage",
+"B": null
+},
+{
+"day": 11,
+"n": 49,
+"eng": "acquire knowledge",
+"kind": "plain",
+"A": "acquire knowledge",
+"B": null
+},
+{
+"day": 11,
+"n": 50,
+"eng": "within this month",
+"kind": "plain",
+"A": "within this month",
+"B": null
+},
+{
+"day": 12,
+"n": 1,
+"eng": "raise",
+"kind": "plain",
+"A": "raise",
+"B": null
+},
+{
+"day": 12,
+"n": 2,
+"eng": "release",
+"kind": "forced",
+"A": "[release](/ɹɪlˈis/)",
+"B": null
+},
+{
+"day": 12,
+"n": 3,
+"eng": "solution",
+"kind": "plain",
+"A": "solution",
+"B": null
+},
+{
+"day": 12,
+"n": 4,
+"eng": "object",
+"kind": "forced",
+"A": "[object](/ˈɑbʤəkt/)",
+"B": null
+},
+{
+"day": 12,
+"n": 5,
+"eng": "objective",
+"kind": "plain",
+"A": "objective",
+"B": null
+},
+{
+"day": 12,
+"n": 6,
+"eng": "practice",
+"kind": "plain",
+"A": "practice",
+"B": null
+},
+{
+"day": 12,
+"n": 7,
+"eng": "produce",
+"kind": "forced",
+"A": "[produce](/pɹədˈus/)",
+"B": null
+},
+{
+"day": 12,
+"n": 8,
+"eng": "matter",
+"kind": "plain",
+"A": "matter",
+"B": null
+},
+{
+"day": 12,
+"n": 9,
+"eng": "critical",
+"kind": "plain",
+"A": "critical",
+"B": null
+},
+{
+"day": 12,
+"n": 10,
+"eng": "original",
+"kind": "plain",
+"A": "original",
+"B": null
+},
+{
+"day": 12,
+"n": 11,
+"eng": "general",
+"kind": "plain",
+"A": "general",
+"B": null
+},
+{
+"day": 12,
+"n": 12,
+"eng": "fit",
+"kind": "plain",
+"A": "fit",
+"B": null
+},
+{
+"day": 12,
+"n": 13,
+"eng": "apply",
+"kind": "plain",
+"A": "apply",
+"B": null
+},
+{
+"day": 12,
+"n": 14,
+"eng": "application",
+"kind": "plain",
+"A": "application",
+"B": null
+},
+{
+"day": 12,
+"n": 15,
+"eng": "approach",
+"kind": "plain",
+"A": "approach",
+"B": null
+},
+{
+"day": 12,
+"n": 16,
+"eng": "surface",
+"kind": "plain",
+"A": "surface",
+"B": null
+},
+{
+"day": 12,
+"n": 17,
+"eng": "realize",
+"kind": "plain",
+"A": "realize",
+"B": null
+},
+{
+"day": 12,
+"n": 18,
+"eng": "reach",
+"kind": "plain",
+"A": "reach",
+"B": null
+},
+{
+"day": 12,
+"n": 19,
+"eng": "reflect",
+"kind": "forced",
+"A": "[reflect](/ɹɪflˈɛkt/)",
+"B": null
+},
+{
+"day": 12,
+"n": 20,
+"eng": "rule",
+"kind": "plain",
+"A": "rule",
+"B": null
+},
+{
+"day": 12,
+"n": 21,
+"eng": "ruler",
+"kind": "plain",
+"A": "ruler",
+"B": null
+},
+{
+"day": 12,
+"n": 22,
+"eng": "patient",
+"kind": "plain",
+"A": "patient",
+"B": null
+},
+{
+"day": 12,
+"n": 23,
+"eng": "adopt",
+"kind": "plain",
+"A": "adopt",
+"B": null
+},
+{
+"day": 12,
+"n": 24,
+"eng": "adapt",
+"kind": "plain",
+"A": "adapt",
+"B": null
+},
+{
+"day": 12,
+"n": 25,
+"eng": "notice",
+"kind": "plain",
+"A": "notice",
+"B": null
+},
+{
+"day": 12,
+"n": 26,
+"eng": "material",
+"kind": "plain",
+"A": "material",
+"B": null
+},
+{
+"day": 12,
+"n": 27,
+"eng": "recognize",
+"kind": "plain",
+"A": "recognize",
+"B": null
+},
+{
+"day": 12,
+"n": 28,
+"eng": "subject",
+"kind": "forced",
+"A": "[subject](/sˈʌbʤɛkt/)",
+"B": null
+},
+{
+"day": 12,
+"n": 29,
+"eng": "rough",
+"kind": "plain",
+"A": "rough",
+"B": null
+},
+{
+"day": 12,
+"n": 30,
+"eng": "contribute to",
+"kind": "plain",
+"A": "contribute to",
+"B": null
+},
+{
+"day": 12,
+"n": 31,
+"eng": "current",
+"kind": "plain",
+"A": "current",
+"B": null
+},
+{
+"day": 12,
+"n": 32,
+"eng": "article",
+"kind": "plain",
+"A": "article",
+"B": null
+},
+{
+"day": 12,
+"n": 33,
+"eng": "treat",
+"kind": "plain",
+"A": "treat",
+"B": null
+},
+{
+"day": 12,
+"n": 34,
+"eng": "shift",
+"kind": "plain",
+"A": "shift",
+"B": null
+},
+{
+"day": 12,
+"n": 35,
+"eng": "appreciate",
+"kind": "plain",
+"A": "appreciate",
+"B": null
+},
+{
+"day": 12,
+"n": 36,
+"eng": "exercise",
+"kind": "plain",
+"A": "exercise",
+"B": null
+},
+{
+"day": 12,
+"n": 37,
+"eng": "rate",
+"kind": "plain",
+"A": "rate",
+"B": null
+},
+{
+"day": 12,
+"n": 38,
+"eng": "overlook",
+"kind": "forced",
+"A": "[overlook](/ˌOvəɹlˈʊk/)",
+"B": null
+},
+{
+"day": 12,
+"n": 39,
+"eng": "sort",
+"kind": "plain",
+"A": "sort",
+"B": null
+},
+{
+"day": 12,
+"n": 40,
+"eng": "novel",
+"kind": "plain",
+"A": "novel",
+"B": null
+},
+{
+"day": 12,
+"n": 41,
+"eng": "settle",
+"kind": "plain",
+"A": "settle",
+"B": null
+},
+{
+"day": 12,
+"n": 42,
+"eng": "figure",
+"kind": "plain",
+"A": "figure",
+"B": null
+},
+{
+"day": 12,
+"n": 43,
+"eng": "feature",
+"kind": "plain",
+"A": "feature",
+"B": null
+},
+{
+"day": 12,
+"n": 44,
+"eng": "capital",
+"kind": "plain",
+"A": "capital",
+"B": null
+},
+{
+"day": 12,
+"n": 45,
+"eng": "operation",
+"kind": "plain",
+"A": "operation",
+"B": null
+},
+{
+"day": 12,
+"n": 46,
+"eng": "bear",
+"kind": "plain",
+"A": "bear",
+"B": null
+},
+{
+"day": 12,
+"n": 47,
+"eng": "arrange",
+"kind": "plain",
+"A": "arrange",
+"B": null
+},
+{
+"day": 12,
+"n": 48,
+"eng": "block",
+"kind": "plain",
+"A": "block",
+"B": null
+},
+{
+"day": 12,
+"n": 49,
+"eng": "observe",
+"kind": "plain",
+"A": "observe",
+"B": null
+},
+{
+"day": 12,
+"n": 50,
+"eng": "term",
+"kind": "plain",
+"A": "term",
+"B": null
+}
+]

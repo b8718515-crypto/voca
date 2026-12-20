@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5b4bd0">
+<title>엘보카 초등심화 2회차 발음 듣기 · 엘영어학원</title>
+<link rel="stylesheet" href="../../assets/app.css">
+</head>
+<body>
+
+<header class="top">
+  <img class="logo" src="../../assets/logo.png" alt="엘영어학원">
+  <div class="book">엘보카 초등심화</div>
+  <h1><b>2회차</b> 원어민 발음 듣기</h1>
+  <p class="meta">50단어 · 약 3분 · 단어마다 2번씩</p>
+</header>
+<section class="player" aria-label="재생">
+  <button type="button" id="play" class="play">▶ 전체 듣기</button>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <div class="row">
+    <span id="pos" class="pos">0 / 50</span>
+    <div class="speed" role="group" aria-label="빠르기">
+      <button type="button" data-rate="0.8">느리게</button><button type="button" data-rate="1" class="on">보통</button>
+    </div>
+  </div>
+  <p class="tip">단어를 누르면 그 단어만 다시 들려줘요.</p>
+</section>
+<ol class="words" id="words">
+<li><button type="button" data-i="0" aria-label="Korea 듣기"><span class="n">1</span><span class="en">Korea</span><span class="ko">한국</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="1" aria-label="Korean 듣기"><span class="n">2</span><span class="en">Korean</span><span class="ko">한국의, 한국인, 한국어</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="2" aria-label="China 듣기"><span class="n">3</span><span class="en">China</span><span class="ko">중국</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="3" aria-label="Chinese 듣기"><span class="n">4</span><span class="en">Chinese</span><span class="ko">중국의, 중국인, 중국어</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="4" aria-label="Japan 듣기"><span class="n">5</span><span class="en">Japan</span><span class="ko">일본</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="5" aria-label="Japanese 듣기"><span class="n">6</span><span class="en">Japanese</span><span class="ko">일본의, 일본인, 일본어</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="6" aria-label="Spain 듣기"><span class="n">7</span><span class="en">Spain</span><span class="ko">스페인</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="7" aria-label="Spanish 듣기"><span class="n">8</span><span class="en">Spanish</span><span class="ko">스페인의, 스페인사람, 스페인어</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="8" aria-label="France 듣기"><span class="n">9</span><span class="en">France</span><span class="ko">프랑스</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="9" aria-label="French 듣기"><span class="n">10</span><span class="en">French</span><span class="ko">프랑스의, 프랑스인, 프랑스어</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="10" aria-label="Germany 듣기"><span class="n">11</span><span class="en">Germany</span><span class="ko">독일</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="11" aria-label="German 듣기"><span class="n">12</span><span class="en">German</span><span class="ko">독일의, 독일인, 독일어</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="12" aria-label="America 듣기"><span class="n">13</span><span class="en">America</span><span class="ko">미국</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="13" aria-label="American 듣기"><span class="n">14</span><span class="en">American</span><span class="ko">미국의, 미국인</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="14" aria-label="Canada 듣기"><span class="n">15</span><span class="en">Canada</span><span class="ko">캐나다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="15" aria-label="Canadian 듣기"><span class="n">16</span><span class="en">Canadian</span><span class="ko">캐나다의, 캐나다인</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="16" aria-label="peel 듣기"><span class="n">17</span><span class="en">peel</span><span class="ko">껍질을 벗기다/깎다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="17" aria-label="stir 듣기"><span class="n">18</span><span class="en">stir</span><span class="ko">휘젓다, 섞다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="18" aria-label="chop 듣기"><span class="n">19</span><span class="en">chop</span><span class="ko">토막으로 썰다, 잘게 썰다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="19" aria-label="second 듣기"><span class="n">20</span><span class="en">second</span><span class="ko">초(시간단위), 두번째의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="20" aria-label="minute 듣기"><span class="n">21</span><span class="en">minute</span><span class="ko">분(시간단위), 미세한</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="21" aria-label="hour 듣기"><span class="n">22</span><span class="en">hour</span><span class="ko">시, 한 시간</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="22" aria-label="o&#x27;clock 듣기"><span class="n">23</span><span class="en">o&#x27;clock</span><span class="ko">~시(정각) *소문자o</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="23" aria-label="finger 듣기"><span class="n">24</span><span class="en">finger</span><span class="ko">손가락</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="24" aria-label="toe 듣기"><span class="n">25</span><span class="en">toe</span><span class="ko">발가락</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="25" aria-label="borrow 듣기"><span class="n">26</span><span class="en">borrow</span><span class="ko">(다른 사람으로부터) 빌리다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="26" aria-label="lend 듣기"><span class="n">27</span><span class="en">lend</span><span class="ko">(다른 사람에게) 빌려주다</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="27" aria-label="certain 듣기"><span class="n">28</span><span class="en">certain</span><span class="ko">확실한, 어떤</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="28" aria-label="department store 듣기"><span class="n">29</span><span class="en">department store</span><span class="ko">백화점</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="29" aria-label="accident 듣기"><span class="n">30</span><span class="en">accident</span><span class="ko">사고 (교통 사고할 때 &#x27;사고&#x27;)</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="30" aria-label="probably 듣기"><span class="n">31</span><span class="en">probably</span><span class="ko">아마도</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="31" aria-label="opportunity 듣기"><span class="n">32</span><span class="en">opportunity</span><span class="ko">기회</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="32" aria-label="past 듣기"><span class="n">33</span><span class="en">past</span><span class="ko">과거</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="33" aria-label="present 듣기"><span class="n">34</span><span class="en">present</span><span class="ko">현재</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="34" aria-label="future 듣기"><span class="n">35</span><span class="en">future</span><span class="ko">미래</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="35" aria-label="awful 듣기"><span class="n">36</span><span class="en">awful</span><span class="ko">끔찍한, 지독한</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="36" aria-label="thing 듣기"><span class="n">37</span><span class="en">thing</span><span class="ko">것, 물건</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="37" aria-label="stuff 듣기"><span class="n">38</span><span class="en">stuff</span><span class="ko">물건</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="38" aria-label="hundreds of 듣기"><span class="n">39</span><span class="en">hundreds of</span><span class="ko">수백의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="39" aria-label="how old 듣기"><span class="n">40</span><span class="en">how old</span><span class="ko">몇살의</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="40" aria-label="how tall 듣기"><span class="n">41</span><span class="en">how tall</span><span class="ko">얼마나 키 큰/높은</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="41" aria-label="how long 듣기"><span class="n">42</span><span class="en">how long</span><span class="ko">얼마나 긴/오래</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="42" aria-label="how far 듣기"><span class="n">43</span><span class="en">how far</span><span class="ko">얼마나 먼</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="43" aria-label="how often 듣기"><span class="n">44</span><span class="en">how often</span><span class="ko">얼마나 자주</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="44" aria-label="how much 듣기"><span class="n">45</span><span class="en">how much</span><span class="ko">얼마(의)</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="45" aria-label="to begin with 듣기"><span class="n">46</span><span class="en">to begin with</span><span class="ko">우선, 먼저</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="46" aria-label="at the same time 듣기"><span class="n">47</span><span class="en">at the same time</span><span class="ko">동시에</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="47" aria-label="for the first time 듣기"><span class="n">48</span><span class="en">for the first time</span><span class="ko">처음으로</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="48" aria-label="for a while 듣기"><span class="n">49</span><span class="en">for a while</span><span class="ko">한동안</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="49" aria-label="instead of 듣기"><span class="n">50</span><span class="en">instead of</span><span class="ko">~대신에</span><span class="spk" aria-hidden="true"></span></button></li>
+</ol>
+<nav class="nav"><a href="../1/">◀ 1회차</a><a href="../">전체 회차</a><a href="../3/">3회차 ▶</a></nav>
+<footer>엘영어학원 · 엘보카 초등심화<br><small>발음은 AI 음성으로 만들었어요.</small></footer>
+<audio id="all" src="all.mp3" preload="metadata"></audio>
+<audio id="one" preload="none"></audio>
+<script>window.DATA = {"title": "엘보카 초등심화 2회차", "duration": 181.6, "cues": [{"n": 1, "s": 0.6, "e": 2.524}, {"n": 2, "s": 4.124, "e": 6.149}, {"n": 3, "s": 7.749, "e": 9.536}, {"n": 4, "s": 11.136, "e": 13.324}, {"n": 5, "s": 14.924, "e": 16.885}, {"n": 6, "s": 18.485, "e": 20.798}, {"n": 7, "s": 22.398, "e": 24.512}, {"n": 8, "s": 26.112, "e": 28.304}, {"n": 9, "s": 29.904, "e": 31.79}, {"n": 10, "s": 33.39, "e": 35.209}, {"n": 11, "s": 36.809, "e": 38.73}, {"n": 12, "s": 40.33, "e": 42.153}, {"n": 13, "s": 43.753, "e": 45.817}, {"n": 14, "s": 47.417, "e": 49.524}, {"n": 15, "s": 51.124, "e": 53.035}, {"n": 16, "s": 54.635, "e": 56.912}, {"n": 17, "s": 58.512, "e": 60.245}, {"n": 18, "s": 61.845, "e": 63.741}, {"n": 19, "s": 65.341, "e": 66.917}, {"n": 20, "s": 68.517, "e": 70.395}, {"n": 21, "s": 71.995, "e": 73.746}, {"n": 22, "s": 75.346, "e": 77.087}, {"n": 23, "s": 78.687, "e": 80.623}, {"n": 24, "s": 82.223, "e": 84.045}, {"n": 25, "s": 85.645, "e": 87.375}, {"n": 26, "s": 88.975, "e": 90.761}, {"n": 27, "s": 92.361, "e": 94.102}, {"n": 28, "s": 95.702, "e": 97.649}, {"n": 29, "s": 99.249, "e": 101.924}, {"n": 30, "s": 103.524, "e": 105.57}, {"n": 31, "s": 107.17, "e": 109.188}, {"n": 32, "s": 110.788, "e": 113.113}, {"n": 33, "s": 114.713, "e": 116.596}, {"n": 34, "s": 118.196, "e": 119.94}, {"n": 35, "s": 121.54, "e": 123.517}, {"n": 36, "s": 125.117, "e": 126.908}, {"n": 37, "s": 128.508, "e": 130.239}, {"n": 38, "s": 131.839, "e": 133.715}, {"n": 39, "s": 135.315, "e": 137.712}, {"n": 40, "s": 139.312, "e": 141.383}, {"n": 41, "s": 142.983, "e": 145.065}, {"n": 42, "s": 146.665, "e": 148.846}, {"n": 43, "s": 150.446, "e": 152.575}, {"n": 44, "s": 154.175, "e": 156.413}, {"n": 45, "s": 158.013, "e": 160.131}, {"n": 46, "s": 161.731, "e": 164.132}, {"n": 47, "s": 165.732, "e": 168.376}, {"n": 48, "s": 169.976, "e": 172.564}, {"n": 49, "s": 174.164, "e": 176.294}, {"n": 50, "s": 177.894, "e": 180.002}]};</script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

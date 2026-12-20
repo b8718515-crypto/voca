@@ -1,0 +1,200 @@
+{
+ "code": "es",
+ "name": "엘보카 초등심화",
+ "total": 600,
+ "same_text": 583,
+ "same_sound": 15,
+ "remaining": [
+  {
+   "day": 1,
+   "n": 50,
+   "eng": "fine dust",
+   "kind": "plain",
+   "method": "long:0",
+   "judge": "no",
+   "heard": [
+    "Find dust.",
+    "Find dust."
+   ],
+   "sec": 0.88,
+   "tried": [
+    "long:0=Find dust.",
+    "long2:0=Find dust.",
+    "tail:0=Find dust.",
+    "tail2:0=Find dust.",
+    "long:1=Find dust.",
+    "long2:1=Find dust.",
+    "tail:1=Find dust.",
+    "long:2=Find dust.",
+    "cap:0=Find dust.",
+    "long2:2=Find dust.",
+    "long:3=Find dust."
+   ]
+  },
+  {
+   "day": 10,
+   "n": 13,
+   "eng": "blond",
+   "kind": "plain",
+   "method": "long:0",
+   "judge": "no",
+   "heard": [
+    "Blonde",
+    "Blonde"
+   ],
+   "sec": 0.56,
+   "tried": [
+    "long:0=Blonde",
+    "long2:0=Blonde",
+    "tail:0=Blonde",
+    "tail2:0=Blonde",
+    "long:1=Blonde",
+    "long2:1=Blonde",
+    "tail:1=Blonde",
+    "long:2=Blonde",
+    "cap:0=Blonde",
+    "long2:2=Blonde",
+    "long:3=Blonde"
+   ]
+  }
+ ],
+ "other_method": {
+  "4-22 be tired of": "long2:0",
+  "5-1 pleased": "long2:0",
+  "8-18 raw": "long2:0",
+  "9-15 hill": "long2:0",
+  "10-6 except": "tail2:0",
+  "10-8 than": "long2:0",
+  "11-45 both A and B": "tail:0",
+  "11-46 neither A nor B": "tail:0",
+  "11-47 either A or B": "tail:0",
+  "11-48 not only A but also B": "tail:0",
+  "11-49 B as well as A": "tail:0",
+  "11-50 not A but B": "tail:0"
+ },
+ "sound_list": [
+  [
+   "2-20",
+   "second",
+   "2nd"
+  ],
+  [
+   "2-23",
+   "o'clock",
+   "A clock."
+  ],
+  [
+   "3-4",
+   "prey",
+   "Pray."
+  ],
+  [
+   "5-14",
+   "aloud",
+   "Allowed."
+  ],
+  [
+   "8-11",
+   "main",
+   "Maine"
+  ],
+  [
+   "8-27",
+   "extroverted",
+   "Extraverted."
+  ],
+  [
+   "9-5",
+   "gym",
+   "Jim"
+  ],
+  [
+   "10-2",
+   "whether",
+   "weather"
+  ],
+  [
+   "10-3",
+   "affect",
+   "Effect."
+  ],
+  [
+   "10-22",
+   "piece",
+   "Peace."
+  ],
+  [
+   "11-7",
+   "waist",
+   "Waste."
+  ],
+  [
+   "11-19",
+   "fare",
+   "Fair."
+  ],
+  [
+   "11-31",
+   "warn",
+   "worn"
+  ],
+  [
+   "11-34",
+   "lack",
+   "LAC"
+  ],
+  [
+   "12-3",
+   "wear",
+   "Where?"
+  ]
+ ],
+ "two_forms": [
+  "12-46 record"
+ ],
+ "forced": [
+  "1-1 refrigerator",
+  "1-20 reporter",
+  "1-33 decide",
+  "1-34 determine",
+  "1-36 respect",
+  "1-39 discuss",
+  "2-21 minute",
+  "2-34 present",
+  "3-13 reduce",
+  "3-19 receipt",
+  "3-21 report",
+  "3-34 relax",
+  "3-35 relaxed",
+  "4-23 set a record",
+  "4-34 be absent from",
+  "5-38 develop",
+  "5-39 development",
+  "6-8 exit",
+  "6-12 escape",
+  "6-16 resemble",
+  "6-19 emotion",
+  "6-20 emotional",
+  "6-25 delay",
+  "6-26 discover",
+  "6-27 discovery",
+  "7-13 disease",
+  "8-3 absent",
+  "8-50 especially",
+  "9-28 describe",
+  "9-31 require",
+  "10-3 affect",
+  "10-4 effect",
+  "10-8 than",
+  "10-24 desert",
+  "10-25 dessert",
+  "10-33 import",
+  "11-20 reward",
+  "11-21 rewarding",
+  "11-22 repair",
+  "11-36 researcher",
+  "11-38 detailed",
+  "12-1 subject",
+  "12-41 close"
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "code": "ms",
+ "name": "엘보카 중등심화",
+ "total": 600,
+ "same_text": 585,
+ "same_sound": 12,
+ "remaining": [
+  {
+   "day": 1,
+   "n": 9,
+   "eng": "tend to",
+   "kind": "plain",
+   "method": "long:0",
+   "judge": "no",
+   "heard": [
+    "10-2",
+    "10-2"
+   ],
+   "sec": 0.7,
+   "tried": [
+    "long:0=10-2",
+    "long2:0=10-2",
+    "tail:0=10-2",
+    "tail2:0=10-2",
+    "long:1=10-2",
+    "long2:1=10-2",
+    "tail:1=10-2",
+    "long:2=10-2",
+    "cap:0=10-2",
+    "long2:2=10-2",
+    "long:3=10-2"
+   ]
+  },
+  {
+   "day": 3,
+   "n": 38,
+   "eng": "infect",
+   "kind": "plain",
+   "method": "long:0",
+   "judge": "no",
+   "heard": [
+    "In fact,",
+    "In fact,"
+   ],
+   "sec": 0.67,
+   "tried": [
+    "long:0=In fact,",
+    "long2:0=In fact,",
+    "tail:0=In fact,",
+    "tail2:0=In fact,",
+    "long:1=In fact,",
+    "long2:1=In fact,",
+    "tail:1=In fact,",
+    "long:2=In fact,",
+    "cap:0=In fact,",
+    "long2:2=In fact,",
+    "long:3=In fact,"
+   ]
+  },
+  {
+   "day": 6,
+   "n": 36,
+   "eng": "futile",
+   "kind": "plain",
+   "method": "long:0",
+   "judge": "no",
+   "heard": [
+    "Feudal.",
+    "Feudal"
+   ],
+   "sec": 0.58,
+   "tried": [
+    "long:0=Feudal",
+    "long2:0=Feudal",
+    "tail:0=feudal",
+    "tail2:0=Feudal",
+    "long:1=Feudal",
+    "long2:1=Feudal",
+    "tail:1=Feudal",
+    "long:2=Feudal",
+    "cap:0=Feudal",
+    "long2:2=Feudal",
+    "long:3=Feudal"
+   ]
+  }
+ ],
+ "other_method": {
+  "1-21 organize": "long2:0",
+  "2-28 mere": "long2:2",
+  "5-15 notorious": "long2:0",
+  "7-12 dependent": "long2:0"
+ },
+ "sound_list": [
+  [
+   "1-1",
+   "seem",
+   "SEAM"
+  ],
+  [
+   "1-5",
+   "vary",
+   "Very."
+  ],
+  [
+   "2-28",
+   "mere",
+   "MIR"
+  ],
+  [
+   "4-15",
+   "principle",
+   "Principal."
+  ],
+  [
+   "5-2",
+   "innate",
+   "In eight."
+  ],
+  [
+   "5-7",
+   "aisle",
+   "I'll"
+  ],
+  [
+   "6-28",
+   "endanger",
+   "in danger."
+  ],
+  [
+   "6-37",
+   "numb",
+   "num"
+  ],
+  [
+   "7-39",
+   "foe",
+   "faux"
+  ],
+  [
+   "7-41",
+   "forefather",
+   "For father."
+  ],
+  [
+   "9-36",
+   "sight",
+   "Site."
+  ],
+  [
+   "10-6",
+   "roam",
+   "Rome"
+  ]
+ ],
+ "two_forms": [
+  "2-15 separate",
+  "7-38 ally",
+  "8-9 conflict",
+  "10-8 estimate",
+  "12-10 content",
+  "12-15 deliberate",
+  "12-21 resume"
+ ],
+ "forced": [
+  "1-14 require",
+  "1-15 requirement",
+  "1-39 relieve",
+  "1-40 relieved",
+  "1-41 relief",
+  "1-42 efficiency",
+  "1-43 efficient",
+  "1-48 impress",
+  "1-49 impressive",
+  "2-2 regarding",
+  "2-5 associate",
+  "2-7 diversity",
+  "2-8 diverse",
+  "2-23 depress",
+  "2-24 depression",
+  "2-25 depressed",
+  "2-41 belongings",
+  "3-21 overweight",
+  "3-23 embarrassed",
+  "3-24 resist",
+  "3-45 deprive",
+  "3-47 deprived",
+  "4-2 physician",
+  "4-18 religion",
+  "4-26 status",
+  "5-3 inherent",
+  "5-9 deteriorate",
+  "5-16 renowned",
+  "5-20 essential",
+  "6-5 compliment",
+  "6-6 obstacle",
+  "6-10 distinct",
+  "6-11 disturb",
+  "6-14 distract",
+  "6-22 conserve",
+  "6-40 ridiculous",
+  "7-12 dependent",
+  "7-42 descendant",
+  "8-12 appropriate",
+  "8-16 evaluate",
+  "8-17 financial",
+  "8-22 emit",
+  "8-33 emerge",
+  "8-36 conduct",
+  "8-42 decline",
+  "8-45 intimate",
+  "9-20 distinguish",
+  "9-35 severe",
+  "9-40 revise",
+  "10-27 embrace",
+  "10-44 retire",
+  "11-4 negotiate",
+  "11-5 democracy",
+  "11-9 distribute",
+  "11-20 retrieve",
+  "12-2 degree",
+  "12-12 secure",
+  "12-22 dismiss",
+  "12-38 provided that"
+ ]
+}

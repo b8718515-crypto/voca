@@ -1,6 +1,7 @@
 """교재 PDF 모든 쪽에 로고(왼쪽 위) + 회차별 발음 듣기 QR(오른쪽 위)을 넣는다.
 
-사용: python -I make_pdf.py <pdf> <logo.png> <font.ttf> <pylib> <base_url> <out.pdf> <preview_dir> [shift_pt]
+사용: python -I make_pdf.py <pdf> <logo.png> <font.ttf> <pylib> <base_url> <out.pdf> <preview_dir> [shift_pt] [gap_pt]
+  shift_pt: 페이지 내용을 아래로 내리는 양(쪽번호가 바닥에서 12pt 안쪽에 남게), gap_pt: QR과 표 사이 틈
   base_url 예: https://elenglish.github.io/voca/ms/   → 1쪽 QR = base_url + "1/"
 """
 import os
@@ -8,6 +9,7 @@ import sys
 
 pdf_in, logo_path, font_path, pylib, base_url, out_pdf, preview_dir = sys.argv[1:8]
 shift = float(sys.argv[8]) if len(sys.argv) > 8 else 14.0
+gap = float(sys.argv[9]) if len(sys.argv) > 9 else 5.0
 sys.path.insert(0, pylib)
 
 import pymupdf  # noqa: E402
@@ -38,7 +40,7 @@ def measure(page):
 
 geo = [measure(p) for p in src]
 # 모든 쪽 QR 크기를 같게: 표가 가장 높이 시작하는 쪽에 맞춘다
-qr_bottom = min(g[2] for g in geo) + shift - 5
+qr_bottom = min(g[2] for g in geo) + shift - gap
 qr_size = qr_bottom - PRINT_TOP
 
 font = pymupdf.Font(fontfile=font_path)
@@ -118,4 +120,5 @@ for pno, page in enumerate(chk):
     print(f"{pno+1}쪽: {'OK' if ok else '실패'}  {urls[pno]}  (읽음: {got[1]})")
     if pno in (0, len(chk) - 1):
         pix.save(os.path.join(preview_dir, f"final_p{pno+1}.png"))
-print(f"QR {qr_size*mm:.1f}mm, 쪽수 {len(chk)}, 실패 {bad}, 파일 {os.path.getsize(out_pdf)//1024}KB")
+low = max(b[3] for pg in chk for b in pg.get_text("blocks") if b[4].strip())
+print(f"QR {qr_size*mm:.1f}mm, 쪽수 {len(chk)}, 실패 {bad}, 맨 아래 글자 {low:.0f}pt(바닥까지 {(H-low)*mm:.1f}mm), 파일 {os.path.getsize(out_pdf)//1024}KB")

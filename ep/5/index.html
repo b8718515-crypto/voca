@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5b4bd0">
+<title>엘보카 초등필수 5회차 발음 듣기 · 엘영어학원</title>
+<link rel="stylesheet" href="../../assets/app.css">
+</head>
+<body>
+
+<header class="top">
+  <img class="logo" src="../../assets/logo.png" alt="엘영어학원">
+  <div class="book">엘보카 초등필수</div>
+  <h1><b>5회차</b> 원어민 발음 듣기</h1>
+  <p class="meta">50단어 · 약 3분 · 단어마다 2번씩</p>
+</header>
+<section class="player" aria-label="재생">
+  <button type="button" id="play" class="play">▶ 전체 듣기</button>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <div class="row">
+    <span id="pos" class="pos">0 / 50</span>
+    <div class="speed" role="group" aria-label="빠르기">
+      <button type="button" data-rate="0.8">느리게</button><button type="button" data-rate="1" class="on">보통</button>
+    </div>
+  </div>
+  <p class="tip">단어를 누르면 그 단어만 다시 들려줘요.</p>
+</section>
+<ol class="words" id="words">
+<li><button type="button" data-i="0" aria-label="family 듣기"><span class="n">1</span><span class="en">family</span><span class="ko">가족</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="1" aria-label="son 듣기"><span class="n">2</span><span class="en">son</span><span class="ko">아들</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="2" aria-label="daughter 듣기"><span class="n">3</span><span class="en">daughter</span><span class="ko">딸</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="3" aria-label="brother 듣기"><span class="n">4</span><span class="en">brother</span><span class="ko">남자형제, 형, 오빠, 남동생</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="4" aria-label="sister 듣기"><span class="n">5</span><span class="en">sister</span><span class="ko">여자형제, 언니, 누나, 여동생</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="5" aria-label="mother 듣기"><span class="n">6</span><span class="en">mother</span><span class="ko">엄마</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="6" aria-label="father 듣기"><span class="n">7</span><span class="en">father</span><span class="ko">아빠</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="7" aria-label="parent 듣기"><span class="n">8</span><span class="en">parent</span><span class="ko">부모</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="8" aria-label="child 듣기"><span class="n">9</span><span class="en">child</span><span class="ko">아이</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="9" aria-label="children 듣기"><span class="n">10</span><span class="en">children</span><span class="ko">아이들</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="10" aria-label="husband 듣기"><span class="n">11</span><span class="en">husband</span><span class="ko">남편</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="11" aria-label="wife 듣기"><span class="n">12</span><span class="en">wife</span><span class="ko">아내</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="12" aria-label="grandfather 듣기"><span class="n">13</span><span class="en">grandfather</span><span class="ko">할아버지</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="13" aria-label="grandmother 듣기"><span class="n">14</span><span class="en">grandmother</span><span class="ko">할머니</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="14" aria-label="aunt 듣기"><span class="n">15</span><span class="en">aunt</span><span class="ko">이모, 고모</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="15" aria-label="uncle 듣기"><span class="n">16</span><span class="en">uncle</span><span class="ko">이모부, 고모부, 삼촌</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="16" aria-label="cousin 듣기"><span class="n">17</span><span class="en">cousin</span><span class="ko">사촌</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="17" aria-label="nephew 듣기"><span class="n">18</span><span class="en">nephew</span><span class="ko">남자 조카</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="18" aria-label="niece 듣기"><span class="n">19</span><span class="en">niece</span><span class="ko">여자 조카</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="19" aria-label="job 듣기"><span class="n">20</span><span class="en">job</span><span class="ko">직업, 일</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="20" aria-label="soldier 듣기"><span class="n">21</span><span class="en">soldier</span><span class="ko">군인</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="21" aria-label="doctor 듣기"><span class="n">22</span><span class="en">doctor</span><span class="ko">의사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="22" aria-label="teacher 듣기"><span class="n">23</span><span class="en">teacher</span><span class="ko">선생님</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="23" aria-label="nurse 듣기"><span class="n">24</span><span class="en">nurse</span><span class="ko">간호사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="24" aria-label="singer 듣기"><span class="n">25</span><span class="en">singer</span><span class="ko">가수</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="25" aria-label="student 듣기"><span class="n">26</span><span class="en">student</span><span class="ko">학생</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="26" aria-label="firefighter 듣기"><span class="n">27</span><span class="en">firefighter</span><span class="ko">소방관</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="27" aria-label="dentist 듣기"><span class="n">28</span><span class="en">dentist</span><span class="ko">치과의사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="28" aria-label="chef 듣기"><span class="n">29</span><span class="en">chef</span><span class="ko">요리사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="29" aria-label="writer 듣기"><span class="n">30</span><span class="en">writer</span><span class="ko">작가</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="30" aria-label="farmer 듣기"><span class="n">31</span><span class="en">farmer</span><span class="ko">농부</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="31" aria-label="artist 듣기"><span class="n">32</span><span class="en">artist</span><span class="ko">예술가, 화가</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="32" aria-label="police officer 듣기"><span class="n">33</span><span class="en">police officer</span><span class="ko">경찰관</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="33" aria-label="judge 듣기"><span class="n">34</span><span class="en">judge</span><span class="ko">판사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="34" aria-label="pilot 듣기"><span class="n">35</span><span class="en">pilot</span><span class="ko">파일럿, 비행기조종사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="35" aria-label="businessman 듣기"><span class="n">36</span><span class="en">businessman</span><span class="ko">사업가</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="36" aria-label="carpenter 듣기"><span class="n">37</span><span class="en">carpenter</span><span class="ko">목수</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="37" aria-label="lawyer 듣기"><span class="n">38</span><span class="en">lawyer</span><span class="ko">변호사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="38" aria-label="engineer 듣기"><span class="n">39</span><span class="en">engineer</span><span class="ko">기술자</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="39" aria-label="president 듣기"><span class="n">40</span><span class="en">president</span><span class="ko">대통령</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="40" aria-label="scientist 듣기"><span class="n">41</span><span class="en">scientist</span><span class="ko">과학자</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="41" aria-label="vet 듣기"><span class="n">42</span><span class="en">vet</span><span class="ko">수의사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="42" aria-label="astronaut 듣기"><span class="n">43</span><span class="en">astronaut</span><span class="ko">우주비행사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="43" aria-label="director 듣기"><span class="n">44</span><span class="en">director</span><span class="ko">감독</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="44" aria-label="professor 듣기"><span class="n">45</span><span class="en">professor</span><span class="ko">교수</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="45" aria-label="designer 듣기"><span class="n">46</span><span class="en">designer</span><span class="ko">디자이너</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="46" aria-label="magician 듣기"><span class="n">47</span><span class="en">magician</span><span class="ko">마술사</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="47" aria-label="friend 듣기"><span class="n">48</span><span class="en">friend</span><span class="ko">친구</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="48" aria-label="library 듣기"><span class="n">49</span><span class="en">library</span><span class="ko">도서관</span><span class="spk" aria-hidden="true"></span></button></li>
+<li><button type="button" data-i="49" aria-label="guitar 듣기"><span class="n">50</span><span class="en">guitar</span><span class="ko">기타</span><span class="spk" aria-hidden="true"></span></button></li>
+</ol>
+<nav class="nav"><a href="../4/">◀ 4회차</a><a href="../">전체 회차</a><a href="../6/">6회차 ▶</a></nav>
+<footer>엘영어학원 · 엘보카 초등필수<br><small>발음은 AI 음성으로 만들었어요.</small></footer>
+<audio id="all" src="all.mp3" preload="metadata"></audio>
+<audio id="one" preload="none"></audio>
+<script>window.DATA = {"title": "엘보카 초등필수 5회차", "duration": 177.89, "cues": [{"n": 1, "s": 0.6, "e": 2.639}, {"n": 2, "s": 4.239, "e": 5.977}, {"n": 3, "s": 7.577, "e": 9.297}, {"n": 4, "s": 10.897, "e": 12.585}, {"n": 5, "s": 14.185, "e": 16.109}, {"n": 6, "s": 17.709, "e": 19.381}, {"n": 7, "s": 20.981, "e": 22.826}, {"n": 8, "s": 24.426, "e": 26.294}, {"n": 9, "s": 27.894, "e": 29.745}, {"n": 10, "s": 31.345, "e": 33.34}, {"n": 11, "s": 34.94, "e": 36.871}, {"n": 12, "s": 38.471, "e": 40.309}, {"n": 13, "s": 41.909, "e": 44.213}, {"n": 14, "s": 45.813, "e": 47.937}, {"n": 15, "s": 49.537, "e": 51.088}, {"n": 16, "s": 52.688, "e": 54.477}, {"n": 17, "s": 56.077, "e": 57.977}, {"n": 18, "s": 59.577, "e": 61.612}, {"n": 19, "s": 63.212, "e": 64.935}, {"n": 20, "s": 66.535, "e": 68.2}, {"n": 21, "s": 69.8, "e": 71.885}, {"n": 22, "s": 73.485, "e": 75.213}, {"n": 23, "s": 76.813, "e": 78.711}, {"n": 24, "s": 80.311, "e": 82.127}, {"n": 25, "s": 83.727, "e": 85.597}, {"n": 26, "s": 87.197, "e": 89.249}, {"n": 27, "s": 90.849, "e": 93.182}, {"n": 28, "s": 94.782, "e": 96.812}, {"n": 29, "s": 98.412, "e": 100.207}, {"n": 30, "s": 101.807, "e": 103.593}, {"n": 31, "s": 105.193, "e": 106.963}, {"n": 32, "s": 108.563, "e": 110.5}, {"n": 33, "s": 112.1, "e": 114.695}, {"n": 34, "s": 116.295, "e": 118.048}, {"n": 35, "s": 119.648, "e": 121.44}, {"n": 36, "s": 123.04, "e": 125.503}, {"n": 37, "s": 127.103, "e": 129.191}, {"n": 38, "s": 130.791, "e": 132.571}, {"n": 39, "s": 134.171, "e": 136.268}, {"n": 40, "s": 137.868, "e": 139.852}, {"n": 41, "s": 141.452, "e": 143.887}, {"n": 42, "s": 145.487, "e": 147.194}, {"n": 43, "s": 148.794, "e": 150.896}, {"n": 44, "s": 152.496, "e": 154.48}, {"n": 45, "s": 156.08, "e": 158.132}, {"n": 46, "s": 159.732, "e": 161.632}, {"n": 47, "s": 163.232, "e": 165.509}, {"n": 48, "s": 167.109, "e": 168.91}, {"n": 49, "s": 170.51, "e": 172.668}, {"n": 50, "s": 174.268, "e": 176.287}]};</script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>
